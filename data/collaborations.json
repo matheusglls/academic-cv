@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:46:25.160Z",
+  "generated_at": "2026-11-30T17:50:31.219Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -40,6 +40,12 @@
       "works": 12
     },
     {
+      "id": "https://openalex.org/A5046645039|marcon",
+      "openalex_id": "https://openalex.org/A5046645039",
+      "name": "Matheus Marcon",
+      "works": 11
+    },
+    {
       "id": "https://openalex.org/A5031597903|benvenutti",
       "openalex_id": "https://openalex.org/A5031597903",
       "name": "Radharani Benvenutti",
@@ -65,12 +71,6 @@
     {
       "id": "verified:leonardo|bastos",
       "name": "Leonardo Marensi Bastos",
-      "works": 9
-    },
-    {
-      "id": "https://openalex.org/A5046645039|marcon",
-      "openalex_id": "https://openalex.org/A5046645039",
-      "name": "Matheus Marcon",
       "works": 9
     },
     {
@@ -127,7 +127,7 @@
     },
     {
       "id": "verified:amanda|alves",
-      "name": "Amanda Patelli Alves",
+      "name": "Amanda Patelli-Alves",
       "works": 4
     },
     {
@@ -211,6 +211,12 @@
       "id": "https://openalex.org/A5158737806|bruck",
       "openalex_id": "https://openalex.org/A5158737806",
       "name": "Samara M. Bruck",
+      "works": 3
+    },
+    {
+      "id": "https://openalex.org/A5064423792|becker",
+      "openalex_id": "https://openalex.org/A5064423792",
+      "name": "Sofia Z. Becker",
       "works": 3
     },
     {
@@ -347,12 +353,6 @@
       "works": 2
     },
     {
-      "id": "https://openalex.org/A5144222817|marcon",
-      "openalex_id": "https://openalex.org/A5144222817",
-      "name": "Matheus Marcon",
-      "works": 2
-    },
-    {
       "id": "verified:michael|andrades",
       "name": "Michael Andrades",
       "works": 2
@@ -382,12 +382,6 @@
     {
       "id": "verified:rosa|almeida",
       "name": "Rosa Maria M. de Almeida",
-      "works": 2
-    },
-    {
-      "id": "https://openalex.org/A5064423792|becker",
-      "openalex_id": "https://openalex.org/A5064423792",
-      "name": "Sofia Z. Becker",
       "works": 2
     },
     {
@@ -1911,12 +1905,6 @@
       "works": 1
     },
     {
-      "id": "https://openalex.org/A5103118926|becker",
-      "openalex_id": "https://openalex.org/A5103118926",
-      "name": "Sofia Z. Becker",
-      "works": 1
-    },
-    {
       "id": "verified:sofia|becker",
       "name": "Sofia Z. Becker",
       "works": 1
@@ -2102,11 +2090,6 @@
       "works": 11
     },
     {
-      "source": "verified:angelo|piato",
-      "target": "verified:radharani|benvenutti",
-      "works": 10
-    },
-    {
       "source": "https://openalex.org/A5031597903|benvenutti",
       "target": "https://openalex.org/A5038381567|piato",
       "works": 10
@@ -2114,6 +2097,11 @@
     {
       "source": "https://openalex.org/A5019385803|herrmann",
       "target": "https://openalex.org/A5031597903|benvenutti",
+      "works": 10
+    },
+    {
+      "source": "verified:angelo|piato",
+      "target": "verified:radharani|benvenutti",
       "works": 10
     },
     {
@@ -2192,16 +2180,6 @@
       "works": 5
     },
     {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5090033511|reis",
-      "works": 5
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5090033511|reis",
-      "works": 5
-    },
-    {
       "source": "https://openalex.org/A5003172677|chitolina",
       "target": "https://openalex.org/A5019385803|herrmann",
       "works": 5
@@ -2209,6 +2187,16 @@
     {
       "source": "https://openalex.org/A5003172677|chitolina",
       "target": "https://openalex.org/A5038381567|piato",
+      "works": 5
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5090033511|reis",
+      "works": 5
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5090033511|reis",
       "works": 5
     },
     {
@@ -2227,16 +2215,6 @@
       "works": 5
     },
     {
-      "source": "verified:matheus|marcon",
-      "target": "verified:radharani|benvenutti",
-      "works": 4
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:matheus|marcon",
-      "works": 4
-    },
-    {
       "source": "verified:angelo|piato",
       "target": "verified:thailana|buss",
       "works": 4
@@ -2244,6 +2222,16 @@
     {
       "source": "https://openalex.org/A5007179372|sachett",
       "target": "https://openalex.org/A5046645039|marcon",
+      "works": 4
+    },
+    {
+      "source": "verified:matheus|marcon",
+      "target": "verified:radharani|benvenutti",
+      "works": 4
+    },
+    {
+      "source": "verified:ana|herrmann",
+      "target": "verified:matheus|marcon",
       "works": 4
     },
     {
@@ -2267,13 +2255,28 @@
       "works": 4
     },
     {
-      "source": "https://openalex.org/A5007179372|sachett",
-      "target": "https://openalex.org/A5090033511|reis",
+      "source": "verified:bruno|arbo",
+      "target": "verified:daniela|muller",
       "works": 4
     },
     {
-      "source": "https://openalex.org/A5031597903|benvenutti",
-      "target": "https://openalex.org/A5090033511|reis",
+      "source": "verified:ana|herrmann",
+      "target": "verified:bruno|arbo",
+      "works": 4
+    },
+    {
+      "source": "verified:daniela|muller",
+      "target": "verified:leonardo|bastos",
+      "works": 4
+    },
+    {
+      "source": "verified:amanda|alves",
+      "target": "verified:ana|herrmann",
+      "works": 4
+    },
+    {
+      "source": "verified:greicy|conterato",
+      "target": "verified:radharani|benvenutti",
       "works": 4
     },
     {
@@ -2287,28 +2290,23 @@
       "works": 4
     },
     {
-      "source": "verified:greicy|conterato",
-      "target": "verified:radharani|benvenutti",
+      "source": "https://openalex.org/A5007179372|sachett",
+      "target": "https://openalex.org/A5090033511|reis",
       "works": 4
     },
     {
-      "source": "verified:amanda|alves",
-      "target": "verified:ana|herrmann",
+      "source": "https://openalex.org/A5031597903|benvenutti",
+      "target": "https://openalex.org/A5090033511|reis",
       "works": 4
     },
     {
-      "source": "verified:bruno|arbo",
+      "source": "https://openalex.org/A5046645039|marcon",
+      "target": "https://openalex.org/A5089351637|arbo",
+      "works": 4
+    },
+    {
+      "source": "https://openalex.org/A5046645039|marcon",
       "target": "verified:daniela|muller",
-      "works": 4
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:bruno|arbo",
-      "works": 4
-    },
-    {
-      "source": "verified:daniela|muller",
-      "target": "verified:leonardo|bastos",
       "works": 4
     },
     {
@@ -2325,11 +2323,6 @@
       "source": "https://openalex.org/A5135653932|piato",
       "target": "https://openalex.org/A5144224471|herrmann",
       "works": 4
-    },
-    {
-      "source": "verified:angelo|piato",
-      "target": "verified:matheus|marcon",
-      "works": 3
     },
     {
       "source": "https://openalex.org/A5003434038|aguiar",
@@ -2352,6 +2345,11 @@
       "works": 3
     },
     {
+      "source": "verified:ana|herrmann",
+      "target": "verified:mariana|abreu",
+      "works": 3
+    },
+    {
       "source": "verified:carlos|reis",
       "target": "verified:radharani|benvenutti",
       "works": 3
@@ -2359,6 +2357,11 @@
     {
       "source": "verified:radharani|benvenutti",
       "target": "verified:rafael|chitolina",
+      "works": 3
+    },
+    {
+      "source": "verified:angelo|piato",
+      "target": "verified:matheus|marcon",
       "works": 3
     },
     {
@@ -2387,18 +2390,8 @@
       "works": 3
     },
     {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5031597903|benvenutti",
-      "works": 3
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5007179372|sachett",
-      "works": 3
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:mariana|abreu",
+      "source": "verified:amanda|alves",
+      "target": "verified:leonardo|bastos",
       "works": 3
     },
     {
@@ -2412,8 +2405,13 @@
       "works": 3
     },
     {
-      "source": "verified:amanda|alves",
-      "target": "verified:leonardo|bastos",
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5031597903|benvenutti",
+      "works": 3
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5007179372|sachett",
       "works": 3
     },
     {
@@ -2424,6 +2422,11 @@
     {
       "source": "verified:angelo|piato",
       "target": "verified:francisco|villarroel",
+      "works": 3
+    },
+    {
+      "source": "https://openalex.org/A5046645039|marcon",
+      "target": "https://openalex.org/A5116933759|cancelliero",
       "works": 3
     },
     {
@@ -2559,91 +2562,6 @@
     {
       "source": "https://openalex.org/A5003434038|aguiar",
       "target": "https://openalex.org/A5046645039|marcon",
-      "works": 2
-    },
-    {
-      "source": "verified:leonardo|bastos",
-      "target": "verified:radharani|benvenutti",
-      "works": 2
-    },
-    {
-      "source": "verified:rafael|chitolina",
-      "target": "verified:thailana|buss",
-      "works": 2
-    },
-    {
-      "source": "verified:carlos|reis",
-      "target": "verified:thailana|buss",
-      "works": 2
-    },
-    {
-      "source": "verified:radharani|benvenutti",
-      "target": "verified:thailana|buss",
-      "works": 2
-    },
-    {
-      "source": "verified:maria|calcagnotto",
-      "target": "verified:radharani|benvenutti",
-      "works": 2
-    },
-    {
-      "source": "verified:maria|calcagnotto",
-      "target": "verified:thailana|buss",
-      "works": 2
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:franciele|giongo",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5090033511|reis",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5019870433|bastos",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5040662413|zanona",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5040662413|zanona",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5159767137|alves",
-      "target": "verified:daniela|muller",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5159767137|alves",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "verified:daniela|muller",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5092349084|buss",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5092349084|buss",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5130662721|herrmann",
       "works": 2
     },
     {
@@ -3707,6 +3625,111 @@
       "works": 2
     },
     {
+      "source": "verified:leonardo|bastos",
+      "target": "verified:radharani|benvenutti",
+      "works": 2
+    },
+    {
+      "source": "verified:rafael|chitolina",
+      "target": "verified:thailana|buss",
+      "works": 2
+    },
+    {
+      "source": "verified:carlos|reis",
+      "target": "verified:thailana|buss",
+      "works": 2
+    },
+    {
+      "source": "verified:radharani|benvenutti",
+      "target": "verified:thailana|buss",
+      "works": 2
+    },
+    {
+      "source": "verified:maria|calcagnotto",
+      "target": "verified:radharani|benvenutti",
+      "works": 2
+    },
+    {
+      "source": "verified:maria|calcagnotto",
+      "target": "verified:thailana|buss",
+      "works": 2
+    },
+    {
+      "source": "verified:ana|herrmann",
+      "target": "verified:franciele|giongo",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5040662413|zanona",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5040662413|zanona",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5159767137|alves",
+      "target": "verified:daniela|muller",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5159767137|alves",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "verified:daniela|muller",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5092349084|buss",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5092349084|buss",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5130662721|herrmann",
+      "works": 2
+    },
+    {
+      "source": "verified:bruno|arbo",
+      "target": "verified:mariana|abreu",
+      "works": 2
+    },
+    {
+      "source": "verified:leonardo|bastos",
+      "target": "verified:mariana|abreu",
+      "works": 2
+    },
+    {
+      "source": "verified:daniela|muller",
+      "target": "verified:mariana|abreu",
+      "works": 2
+    },
+    {
+      "source": "verified:bruno|arbo",
+      "target": "verified:leonardo|bastos",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5019870433|bastos",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5090033511|reis",
+      "works": 2
+    },
+    {
       "source": "verified:danielle|bruno",
       "target": "verified:radharani|benvenutti",
       "works": 2
@@ -4562,26 +4585,6 @@
       "works": 2
     },
     {
-      "source": "verified:bruno|arbo",
-      "target": "verified:mariana|abreu",
-      "works": 2
-    },
-    {
-      "source": "verified:leonardo|bastos",
-      "target": "verified:mariana|abreu",
-      "works": 2
-    },
-    {
-      "source": "verified:daniela|muller",
-      "target": "verified:mariana|abreu",
-      "works": 2
-    },
-    {
-      "source": "verified:bruno|arbo",
-      "target": "verified:leonardo|bastos",
-      "works": 2
-    },
-    {
       "source": "https://openalex.org/A5028506689|strogulski",
       "target": "https://openalex.org/A5031597903|benvenutti",
       "works": 2
@@ -4652,21 +4655,6 @@
       "works": 2
     },
     {
-      "source": "https://openalex.org/A5046645039|marcon",
-      "target": "https://openalex.org/A5089351637|arbo",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5046645039|marcon",
-      "target": "https://openalex.org/A5116933759|cancelliero",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5046645039|marcon",
-      "target": "verified:daniela|muller",
-      "works": 2
-    },
-    {
       "source": "https://openalex.org/A5038381567|piato",
       "target": "https://openalex.org/A5135682745|villarroel",
       "works": 2
@@ -4693,11 +4681,6 @@
     },
     {
       "source": "https://openalex.org/A5089351637|arbo",
-      "target": "https://openalex.org/A5144222817|marcon",
-      "works": 2
-    },
-    {
-      "source": "https://openalex.org/A5089351637|arbo",
       "target": "https://openalex.org/A5144224471|herrmann",
       "works": 2
     },
@@ -4707,13 +4690,13 @@
       "works": 2
     },
     {
-      "source": "https://openalex.org/A5144222817|marcon",
-      "target": "verified:daniela|muller",
+      "source": "https://openalex.org/A5046645039|marcon",
+      "target": "https://openalex.org/A5144224471|herrmann",
       "works": 2
     },
     {
       "source": "https://openalex.org/A5046553132|zurchimitten",
-      "target": "https://openalex.org/A5144222817|marcon",
+      "target": "https://openalex.org/A5046645039|marcon",
       "works": 2
     },
     {
@@ -4775,26 +4758,6 @@
       "source": "https://openalex.org/A5064423792|becker",
       "target": "https://openalex.org/A5158740778|herrmann",
       "works": 2
-    },
-    {
-      "source": "verified:anna|mello",
-      "target": "verified:radharani|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "verified:anna|mello",
-      "target": "verified:matheus|marcon",
-      "works": 1
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:anna|mello",
-      "works": 1
-    },
-    {
-      "source": "verified:angelo|piato",
-      "target": "verified:anna|mello",
-      "works": 1
     },
     {
       "source": "verified:barbara|fontana",
@@ -11139,506 +11102,6 @@
     {
       "source": "verified:allan|kalueff",
       "target": "verified:matthew|parker",
-      "works": 1
-    },
-    {
-      "source": "verified:nayne|donzelli",
-      "target": "verified:radharani|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "verified:matheus|marcon",
-      "target": "verified:nayne|donzelli",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:leonardo|bastos",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:radharani|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:angelo|piato",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:ana|herrmann",
-      "works": 1
-    },
-    {
-      "source": "verified:nathan|strogulski",
-      "target": "verified:radharani|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "verified:adrieli|sachett",
-      "target": "verified:matheus|marcon",
-      "works": 1
-    },
-    {
-      "source": "verified:adrieli|sachett",
-      "target": "verified:nathan|strogulski",
-      "works": 1
-    },
-    {
-      "source": "verified:adrieli|sachett",
-      "target": "verified:carlos|reis",
-      "works": 1
-    },
-    {
-      "source": "verified:adrieli|sachett",
-      "target": "verified:rafael|chitolina",
-      "works": 1
-    },
-    {
-      "source": "verified:matheus|marcon",
-      "target": "verified:nathan|strogulski",
-      "works": 1
-    },
-    {
-      "source": "verified:carlos|reis",
-      "target": "verified:matheus|marcon",
-      "works": 1
-    },
-    {
-      "source": "verified:matheus|marcon",
-      "target": "verified:rafael|chitolina",
-      "works": 1
-    },
-    {
-      "source": "verified:carlos|reis",
-      "target": "verified:nathan|strogulski",
-      "works": 1
-    },
-    {
-      "source": "verified:nathan|strogulski",
-      "target": "verified:rafael|chitolina",
-      "works": 1
-    },
-    {
-      "source": "verified:angelo|piato",
-      "target": "verified:nathan|strogulski",
-      "works": 1
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:nathan|strogulski",
-      "works": 1
-    },
-    {
-      "source": "verified:franciele|giongo",
-      "target": "verified:radharani|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "verified:adrieli|sachett",
-      "target": "verified:franciele|giongo",
-      "works": 1
-    },
-    {
-      "source": "verified:franciele|giongo",
-      "target": "verified:leonardo|bastos",
-      "works": 1
-    },
-    {
-      "source": "verified:adriane|rosa",
-      "target": "verified:franciele|giongo",
-      "works": 1
-    },
-    {
-      "source": "verified:adriane|rosa",
-      "target": "verified:radharani|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "verified:adrieli|sachett",
-      "target": "verified:leonardo|bastos",
-      "works": 1
-    },
-    {
-      "source": "verified:adriane|rosa",
-      "target": "verified:adrieli|sachett",
-      "works": 1
-    },
-    {
-      "source": "verified:adriane|rosa",
-      "target": "verified:leonardo|bastos",
-      "works": 1
-    },
-    {
-      "source": "verified:adriane|rosa",
-      "target": "verified:ana|herrmann",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5007179372|sachett",
-      "target": "https://openalex.org/A5019870433|bastos",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5031597903|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003434038|aguiar",
-      "target": "https://openalex.org/A5090033511|reis",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003434038|aguiar",
-      "target": "https://openalex.org/A5019870433|bastos",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5040662413|zanona",
-      "target": "https://openalex.org/A5090033511|reis",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5090033511|reis",
-      "target": "https://openalex.org/A5103118926|becker",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5040662413|zanona",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5103118926|becker",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5040662413|zanona",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5103118926|becker",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5040662413|zanona",
-      "target": "https://openalex.org/A5103118926|becker",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5103118926|becker",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5103118926|becker",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5040662413|zanona",
-      "target": "https://openalex.org/A5104214342|marconi",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5040662413|zanona",
-      "target": "https://openalex.org/A5117907374|lazzarotto",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5040662413|zanona",
-      "target": "https://openalex.org/A5077079258|calcagnotto",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5104214342|marconi",
-      "target": "https://openalex.org/A5117907374|lazzarotto",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5104214342|marconi",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5104214342|marconi",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5077079258|calcagnotto",
-      "target": "https://openalex.org/A5104214342|marconi",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5117907374|lazzarotto",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5117907374|lazzarotto",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5077079258|calcagnotto",
-      "target": "https://openalex.org/A5117907374|lazzarotto",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5077079258|calcagnotto",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5077079258|calcagnotto",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5120840035|neves",
-      "target": "https://openalex.org/A5159767137|alves",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5120840035|neves",
-      "target": "verified:daniela|muller",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5120840035|neves",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5092349084|buss",
-      "target": "https://openalex.org/A5120840035|neves",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5120840035|neves",
-      "target": "https://openalex.org/A5130662721|herrmann",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5120840035|neves",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5092349084|buss",
-      "target": "https://openalex.org/A5159767137|alves",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5130662721|herrmann",
-      "target": "https://openalex.org/A5159767137|alves",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5159767137|alves",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5092349084|buss",
-      "target": "verified:daniela|muller",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5130662721|herrmann",
-      "target": "verified:daniela|muller",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "verified:daniela|muller",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5130662721|herrmann",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5092349084|buss",
-      "target": "https://openalex.org/A5130662721|herrmann",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5007179372|sachett",
-      "target": "https://openalex.org/A5021112412|linazzi",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5021112412|linazzi",
-      "target": "https://openalex.org/A5031597903|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5021112412|linazzi",
-      "target": "https://openalex.org/A5046645039|marcon",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003434038|aguiar",
-      "target": "https://openalex.org/A5021112412|linazzi",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5021112412|linazzi",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5021112412|linazzi",
-      "target": "https://openalex.org/A5038381567|piato",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5111237216|oliveira",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5111237216|oliveira",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5009585091|portela",
-      "target": "https://openalex.org/A5111237216|oliveira",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5092349084|buss",
-      "target": "https://openalex.org/A5111237216|oliveira",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5063045675|gusso",
-      "target": "https://openalex.org/A5111237216|oliveira",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5043340356|gomez",
-      "target": "https://openalex.org/A5111237216|oliveira",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5111237216|oliveira",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5111237216|oliveira",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5009585091|portela",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5092349084|buss",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5063045675|gusso",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5003172677|chitolina",
-      "target": "https://openalex.org/A5043340356|gomez",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5009585091|portela",
-      "target": "https://openalex.org/A5019870433|bastos",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5063045675|gusso",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5043340356|gomez",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5009585091|portela",
-      "target": "https://openalex.org/A5092349084|buss",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5009585091|portela",
-      "target": "https://openalex.org/A5063045675|gusso",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5009585091|portela",
-      "target": "https://openalex.org/A5043340356|gomez",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5009585091|portela",
-      "target": "https://openalex.org/A5019385803|herrmann",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5009585091|portela",
-      "target": "https://openalex.org/A5038381567|piato",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5063045675|gusso",
-      "target": "https://openalex.org/A5092349084|buss",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5043340356|gomez",
-      "target": "https://openalex.org/A5092349084|buss",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5092349084|buss",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5043340356|gomez",
-      "target": "https://openalex.org/A5063045675|gusso",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5063045675|gusso",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5063045675|gusso",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5043340356|gomez",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5038381567|piato",
-      "target": "https://openalex.org/A5043340356|gomez",
       "works": 1
     },
     {
@@ -121352,198 +120815,288 @@
       "works": 1
     },
     {
-      "source": "verified:luiza|behrens",
-      "target": "verified:mailton|vasconcelos",
+      "source": "verified:nayne|donzelli",
+      "target": "verified:radharani|benvenutti",
       "works": 1
     },
     {
-      "source": "verified:lucas|souza",
-      "target": "verified:mailton|vasconcelos",
+      "source": "verified:matheus|marcon",
+      "target": "verified:nayne|donzelli",
       "works": 1
     },
     {
-      "source": "verified:klaus|miczek",
-      "target": "verified:mailton|vasconcelos",
-      "works": 1
-    },
-    {
-      "source": "verified:dirson|stein",
-      "target": "verified:luiza|behrens",
-      "works": 1
-    },
-    {
-      "source": "verified:dirson|stein",
-      "target": "verified:lucas|souza",
-      "works": 1
-    },
-    {
-      "source": "verified:dirson|stein",
-      "target": "verified:klaus|miczek",
-      "works": 1
-    },
-    {
-      "source": "verified:luane|landau",
-      "target": "verified:luiza|behrens",
-      "works": 1
-    },
-    {
-      "source": "verified:luane|landau",
-      "target": "verified:lucas|souza",
-      "works": 1
-    },
-    {
-      "source": "verified:klaus|miczek",
-      "target": "verified:luane|landau",
-      "works": 1
-    },
-    {
-      "source": "verified:lucas|souza",
-      "target": "verified:luiza|behrens",
-      "works": 1
-    },
-    {
-      "source": "verified:klaus|miczek",
-      "target": "verified:luiza|behrens",
-      "works": 1
-    },
-    {
-      "source": "verified:luiza|behrens",
-      "target": "verified:rosa|almeida",
-      "works": 1
-    },
-    {
-      "source": "verified:klaus|miczek",
-      "target": "verified:lucas|souza",
-      "works": 1
-    },
-    {
-      "source": "verified:lucas|souza",
-      "target": "verified:rosa|almeida",
-      "works": 1
-    },
-    {
-      "source": "verified:klaus|miczek",
-      "target": "verified:rosa|almeida",
-      "works": 1
-    },
-    {
-      "source": "verified:amanda|silva",
+      "source": "verified:alana|panzenhagen",
       "target": "verified:leonardo|bastos",
       "works": 1
     },
     {
-      "source": "verified:amanda|silva",
-      "target": "verified:rafael|chitolina",
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:radharani|benvenutti",
       "works": 1
     },
     {
-      "source": "verified:amanda|silva",
-      "target": "verified:carlos|reis",
-      "works": 1
-    },
-    {
-      "source": "verified:amanda|silva",
-      "target": "verified:domingos|nunes",
-      "works": 1
-    },
-    {
-      "source": "verified:amanda|silva",
-      "target": "verified:elaine|elisabetsky",
-      "works": 1
-    },
-    {
-      "source": "verified:amanda|silva",
-      "target": "verified:ana|herrmann",
-      "works": 1
-    },
-    {
-      "source": "verified:amanda|silva",
-      "target": "verified:maria|calcagnotto",
-      "works": 1
-    },
-    {
-      "source": "verified:amanda|silva",
+      "source": "verified:alana|panzenhagen",
       "target": "verified:angelo|piato",
       "works": 1
     },
     {
-      "source": "verified:leonardo|bastos",
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:ana|herrmann",
+      "works": 1
+    },
+    {
+      "source": "verified:nathan|strogulski",
+      "target": "verified:radharani|benvenutti",
+      "works": 1
+    },
+    {
+      "source": "verified:adrieli|sachett",
+      "target": "verified:matheus|marcon",
+      "works": 1
+    },
+    {
+      "source": "verified:adrieli|sachett",
+      "target": "verified:nathan|strogulski",
+      "works": 1
+    },
+    {
+      "source": "verified:adrieli|sachett",
+      "target": "verified:carlos|reis",
+      "works": 1
+    },
+    {
+      "source": "verified:adrieli|sachett",
+      "target": "verified:rafael|chitolina",
+      "works": 1
+    },
+    {
+      "source": "verified:matheus|marcon",
+      "target": "verified:nathan|strogulski",
+      "works": 1
+    },
+    {
+      "source": "verified:carlos|reis",
+      "target": "verified:matheus|marcon",
+      "works": 1
+    },
+    {
+      "source": "verified:matheus|marcon",
       "target": "verified:rafael|chitolina",
       "works": 1
     },
     {
       "source": "verified:carlos|reis",
-      "target": "verified:leonardo|bastos",
+      "target": "verified:nathan|strogulski",
       "works": 1
     },
     {
-      "source": "verified:domingos|nunes",
-      "target": "verified:leonardo|bastos",
-      "works": 1
-    },
-    {
-      "source": "verified:elaine|elisabetsky",
-      "target": "verified:leonardo|bastos",
-      "works": 1
-    },
-    {
-      "source": "verified:leonardo|bastos",
-      "target": "verified:maria|calcagnotto",
-      "works": 1
-    },
-    {
-      "source": "verified:domingos|nunes",
+      "source": "verified:nathan|strogulski",
       "target": "verified:rafael|chitolina",
-      "works": 1
-    },
-    {
-      "source": "verified:elaine|elisabetsky",
-      "target": "verified:rafael|chitolina",
-      "works": 1
-    },
-    {
-      "source": "verified:carlos|reis",
-      "target": "verified:domingos|nunes",
-      "works": 1
-    },
-    {
-      "source": "verified:carlos|reis",
-      "target": "verified:elaine|elisabetsky",
-      "works": 1
-    },
-    {
-      "source": "verified:domingos|nunes",
-      "target": "verified:elaine|elisabetsky",
-      "works": 1
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:domingos|nunes",
-      "works": 1
-    },
-    {
-      "source": "verified:domingos|nunes",
-      "target": "verified:maria|calcagnotto",
       "works": 1
     },
     {
       "source": "verified:angelo|piato",
-      "target": "verified:domingos|nunes",
+      "target": "verified:nathan|strogulski",
       "works": 1
     },
     {
       "source": "verified:ana|herrmann",
-      "target": "verified:elaine|elisabetsky",
+      "target": "verified:nathan|strogulski",
       "works": 1
     },
     {
-      "source": "verified:elaine|elisabetsky",
-      "target": "verified:maria|calcagnotto",
+      "source": "verified:franciele|giongo",
+      "target": "verified:radharani|benvenutti",
+      "works": 1
+    },
+    {
+      "source": "verified:adrieli|sachett",
+      "target": "verified:franciele|giongo",
+      "works": 1
+    },
+    {
+      "source": "verified:franciele|giongo",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:adriane|rosa",
+      "target": "verified:franciele|giongo",
+      "works": 1
+    },
+    {
+      "source": "verified:adriane|rosa",
+      "target": "verified:radharani|benvenutti",
+      "works": 1
+    },
+    {
+      "source": "verified:adrieli|sachett",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:adriane|rosa",
+      "target": "verified:adrieli|sachett",
+      "works": 1
+    },
+    {
+      "source": "verified:adriane|rosa",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:adriane|rosa",
+      "target": "verified:ana|herrmann",
+      "works": 1
+    },
+    {
+      "source": "verified:anna|mello",
+      "target": "verified:radharani|benvenutti",
+      "works": 1
+    },
+    {
+      "source": "verified:anna|mello",
+      "target": "verified:matheus|marcon",
+      "works": 1
+    },
+    {
+      "source": "verified:ana|herrmann",
+      "target": "verified:anna|mello",
       "works": 1
     },
     {
       "source": "verified:angelo|piato",
-      "target": "verified:elaine|elisabetsky",
+      "target": "verified:anna|mello",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040662413|zanona",
+      "target": "https://openalex.org/A5104214342|marconi",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040662413|zanona",
+      "target": "https://openalex.org/A5117907374|lazzarotto",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040662413|zanona",
+      "target": "https://openalex.org/A5077079258|calcagnotto",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5104214342|marconi",
+      "target": "https://openalex.org/A5117907374|lazzarotto",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5104214342|marconi",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5104214342|marconi",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5077079258|calcagnotto",
+      "target": "https://openalex.org/A5104214342|marconi",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5117907374|lazzarotto",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5117907374|lazzarotto",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5077079258|calcagnotto",
+      "target": "https://openalex.org/A5117907374|lazzarotto",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5077079258|calcagnotto",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5077079258|calcagnotto",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5120840035|neves",
+      "target": "https://openalex.org/A5159767137|alves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5120840035|neves",
+      "target": "verified:daniela|muller",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5120840035|neves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5092349084|buss",
+      "target": "https://openalex.org/A5120840035|neves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5120840035|neves",
+      "target": "https://openalex.org/A5130662721|herrmann",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5120840035|neves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5092349084|buss",
+      "target": "https://openalex.org/A5159767137|alves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5130662721|herrmann",
+      "target": "https://openalex.org/A5159767137|alves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5159767137|alves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5092349084|buss",
+      "target": "verified:daniela|muller",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5130662721|herrmann",
+      "target": "verified:daniela|muller",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "verified:daniela|muller",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5130662721|herrmann",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5092349084|buss",
+      "target": "https://openalex.org/A5130662721|herrmann",
       "works": 1
     },
     {
@@ -121694,6 +121247,436 @@
     {
       "source": "verified:ana|herrmann",
       "target": "verified:dirson|stein",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5007179372|sachett",
+      "target": "https://openalex.org/A5021112412|linazzi",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5021112412|linazzi",
+      "target": "https://openalex.org/A5031597903|benvenutti",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5021112412|linazzi",
+      "target": "https://openalex.org/A5046645039|marcon",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003434038|aguiar",
+      "target": "https://openalex.org/A5021112412|linazzi",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5021112412|linazzi",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5021112412|linazzi",
+      "target": "https://openalex.org/A5038381567|piato",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5111237216|oliveira",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5111237216|oliveira",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5009585091|portela",
+      "target": "https://openalex.org/A5111237216|oliveira",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5092349084|buss",
+      "target": "https://openalex.org/A5111237216|oliveira",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5063045675|gusso",
+      "target": "https://openalex.org/A5111237216|oliveira",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5043340356|gomez",
+      "target": "https://openalex.org/A5111237216|oliveira",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5111237216|oliveira",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5111237216|oliveira",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5009585091|portela",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5092349084|buss",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5063045675|gusso",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5043340356|gomez",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5009585091|portela",
+      "target": "https://openalex.org/A5019870433|bastos",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5063045675|gusso",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5043340356|gomez",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5009585091|portela",
+      "target": "https://openalex.org/A5092349084|buss",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5009585091|portela",
+      "target": "https://openalex.org/A5063045675|gusso",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5009585091|portela",
+      "target": "https://openalex.org/A5043340356|gomez",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5009585091|portela",
+      "target": "https://openalex.org/A5019385803|herrmann",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5009585091|portela",
+      "target": "https://openalex.org/A5038381567|piato",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5063045675|gusso",
+      "target": "https://openalex.org/A5092349084|buss",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5043340356|gomez",
+      "target": "https://openalex.org/A5092349084|buss",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5092349084|buss",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5043340356|gomez",
+      "target": "https://openalex.org/A5063045675|gusso",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5063045675|gusso",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5063045675|gusso",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5043340356|gomez",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5043340356|gomez",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040662413|zanona",
+      "target": "https://openalex.org/A5090033511|reis",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5064423792|becker",
+      "target": "https://openalex.org/A5090033511|reis",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5040662413|zanona",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5064423792|becker",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5040662413|zanona",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003172677|chitolina",
+      "target": "https://openalex.org/A5064423792|becker",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040662413|zanona",
+      "target": "https://openalex.org/A5064423792|becker",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5064423792|becker",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5038381567|piato",
+      "target": "https://openalex.org/A5064423792|becker",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5007179372|sachett",
+      "target": "https://openalex.org/A5019870433|bastos",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019870433|bastos",
+      "target": "https://openalex.org/A5031597903|benvenutti",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003434038|aguiar",
+      "target": "https://openalex.org/A5090033511|reis",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5003434038|aguiar",
+      "target": "https://openalex.org/A5019870433|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:amanda|silva",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:amanda|silva",
+      "target": "verified:rafael|chitolina",
+      "works": 1
+    },
+    {
+      "source": "verified:amanda|silva",
+      "target": "verified:carlos|reis",
+      "works": 1
+    },
+    {
+      "source": "verified:amanda|silva",
+      "target": "verified:domingos|nunes",
+      "works": 1
+    },
+    {
+      "source": "verified:amanda|silva",
+      "target": "verified:elaine|elisabetsky",
+      "works": 1
+    },
+    {
+      "source": "verified:amanda|silva",
+      "target": "verified:ana|herrmann",
+      "works": 1
+    },
+    {
+      "source": "verified:amanda|silva",
+      "target": "verified:maria|calcagnotto",
+      "works": 1
+    },
+    {
+      "source": "verified:amanda|silva",
+      "target": "verified:angelo|piato",
+      "works": 1
+    },
+    {
+      "source": "verified:leonardo|bastos",
+      "target": "verified:rafael|chitolina",
+      "works": 1
+    },
+    {
+      "source": "verified:carlos|reis",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:domingos|nunes",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:elaine|elisabetsky",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:leonardo|bastos",
+      "target": "verified:maria|calcagnotto",
+      "works": 1
+    },
+    {
+      "source": "verified:domingos|nunes",
+      "target": "verified:rafael|chitolina",
+      "works": 1
+    },
+    {
+      "source": "verified:elaine|elisabetsky",
+      "target": "verified:rafael|chitolina",
+      "works": 1
+    },
+    {
+      "source": "verified:carlos|reis",
+      "target": "verified:domingos|nunes",
+      "works": 1
+    },
+    {
+      "source": "verified:carlos|reis",
+      "target": "verified:elaine|elisabetsky",
+      "works": 1
+    },
+    {
+      "source": "verified:domingos|nunes",
+      "target": "verified:elaine|elisabetsky",
+      "works": 1
+    },
+    {
+      "source": "verified:ana|herrmann",
+      "target": "verified:domingos|nunes",
+      "works": 1
+    },
+    {
+      "source": "verified:domingos|nunes",
+      "target": "verified:maria|calcagnotto",
+      "works": 1
+    },
+    {
+      "source": "verified:angelo|piato",
+      "target": "verified:domingos|nunes",
+      "works": 1
+    },
+    {
+      "source": "verified:ana|herrmann",
+      "target": "verified:elaine|elisabetsky",
+      "works": 1
+    },
+    {
+      "source": "verified:elaine|elisabetsky",
+      "target": "verified:maria|calcagnotto",
+      "works": 1
+    },
+    {
+      "source": "verified:angelo|piato",
+      "target": "verified:elaine|elisabetsky",
+      "works": 1
+    },
+    {
+      "source": "verified:luiza|behrens",
+      "target": "verified:mailton|vasconcelos",
+      "works": 1
+    },
+    {
+      "source": "verified:lucas|souza",
+      "target": "verified:mailton|vasconcelos",
+      "works": 1
+    },
+    {
+      "source": "verified:klaus|miczek",
+      "target": "verified:mailton|vasconcelos",
+      "works": 1
+    },
+    {
+      "source": "verified:dirson|stein",
+      "target": "verified:luiza|behrens",
+      "works": 1
+    },
+    {
+      "source": "verified:dirson|stein",
+      "target": "verified:lucas|souza",
+      "works": 1
+    },
+    {
+      "source": "verified:dirson|stein",
+      "target": "verified:klaus|miczek",
+      "works": 1
+    },
+    {
+      "source": "verified:luane|landau",
+      "target": "verified:luiza|behrens",
+      "works": 1
+    },
+    {
+      "source": "verified:luane|landau",
+      "target": "verified:lucas|souza",
+      "works": 1
+    },
+    {
+      "source": "verified:klaus|miczek",
+      "target": "verified:luane|landau",
+      "works": 1
+    },
+    {
+      "source": "verified:lucas|souza",
+      "target": "verified:luiza|behrens",
+      "works": 1
+    },
+    {
+      "source": "verified:klaus|miczek",
+      "target": "verified:luiza|behrens",
+      "works": 1
+    },
+    {
+      "source": "verified:luiza|behrens",
+      "target": "verified:rosa|almeida",
+      "works": 1
+    },
+    {
+      "source": "verified:klaus|miczek",
+      "target": "verified:lucas|souza",
+      "works": 1
+    },
+    {
+      "source": "verified:lucas|souza",
+      "target": "verified:rosa|almeida",
+      "works": 1
+    },
+    {
+      "source": "verified:klaus|miczek",
+      "target": "verified:rosa|almeida",
       "works": 1
     },
     {
@@ -123223,7 +123206,7 @@
     },
     {
       "source": "https://openalex.org/A5019870433|bastos",
-      "target": "https://openalex.org/A5144222817|marcon",
+      "target": "https://openalex.org/A5046645039|marcon",
       "works": 1
     },
     {
@@ -123252,28 +123235,23 @@
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5138295106|abreu",
-      "target": "https://openalex.org/A5144222817|marcon",
+      "source": "https://openalex.org/A5046645039|marcon",
+      "target": "https://openalex.org/A5138295106|abreu",
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5144222817|marcon",
-      "target": "https://openalex.org/A5144224471|herrmann",
+      "source": "https://openalex.org/A5046645039|marcon",
+      "target": "https://openalex.org/A5110532759|frohlich",
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5110532759|frohlich",
-      "target": "https://openalex.org/A5144222817|marcon",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5144222817|marcon",
+      "source": "https://openalex.org/A5046645039|marcon",
       "target": "https://openalex.org/A5144223538|silva",
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5047791202|moraes",
-      "target": "https://openalex.org/A5144222817|marcon",
+      "source": "https://openalex.org/A5046645039|marcon",
+      "target": "https://openalex.org/A5047791202|moraes",
       "works": 1
     },
     {
@@ -123397,7 +123375,7 @@
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5144222817|marcon",
+      "source": "https://openalex.org/A5046645039|marcon",
       "target": "https://openalex.org/A5147188820|amaral",
       "works": 1
     },
@@ -123432,28 +123410,23 @@
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5144222817|marcon",
+      "source": "https://openalex.org/A5046645039|marcon",
       "target": "https://openalex.org/A5144233315|abreu",
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5091551715|campos",
-      "target": "https://openalex.org/A5144222817|marcon",
+      "source": "https://openalex.org/A5046645039|marcon",
+      "target": "https://openalex.org/A5091551715|campos",
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5144222817|marcon",
+      "source": "https://openalex.org/A5046645039|marcon",
       "target": "https://openalex.org/A5147154587|herrmann",
       "works": 1
     },
     {
       "source": "https://openalex.org/A5034837789|rosa",
-      "target": "https://openalex.org/A5144222817|marcon",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5116933759|cancelliero",
-      "target": "https://openalex.org/A5144222817|marcon",
+      "target": "https://openalex.org/A5046645039|marcon",
       "works": 1
     },
     {
@@ -123553,11 +123526,6 @@
     },
     {
       "source": "https://openalex.org/A5116933759|cancelliero",
-      "target": "https://openalex.org/A5144224471|herrmann",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5046645039|marcon",
       "target": "https://openalex.org/A5144224471|herrmann",
       "works": 1
     },

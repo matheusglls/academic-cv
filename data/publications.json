@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:46:25.121Z",
+  "generated_at": "2026-11-30T17:50:31.189Z",
   "outputs": [
     {
       "id": "https://openalex.org/W7235698182",
@@ -392,7 +392,7 @@
       "year": 2025,
       "type": "Protocol",
       "title": "Gelatin coating of microscope slides for zebrafish brain tissue sections v1",
-      "authors": "Francisco Fuentealba-Villarroel, Gabriela Otarão Rosa, Amanda Patelli-Alves, leonardo bastos, Matheus Gallas‐Lopes, Denise M Zancan, Ana P Herrmann, Ângelo Piato",
+      "authors": "Francisco Fuentealba-Villarroel, Gabriela Otarão Rosa, Amanda Patelli-Alves, leonardo bastos, Matheus Gallas‐Lopes, Denise Maria Zancan, Ana P Herrmann, Ângelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.e6nvw4rpzlmk/v1",
       "doi": "10.17504/protocols.io.e6nvw4rpzlmk/v1"
@@ -502,7 +502,7 @@
       "year": 2025,
       "type": "Journal article",
       "title": "Housing and husbandry factors affecting zebrafish novel tank test responses: a global multi-laboratory study",
-      "authors": "Courtney Hillman, Barbara Dotto Fontana, Tamara G. Amstislavskaya, Maria A. Gorbunova, Stefani Altenhofen, Karissa Barthelson, Leonardo M. Bastos, João V Borba, Carla Denise Bonan, Caroline H. Brennan, Amaury Farías-Cea, Austin H. Cooper, Jamie Corcoran, Eduardo Ronconi Dondossola, Luis M Martinez-Duran, Matheus Gallas‐Lopes, David S. Galstyan, Ella O. Garcia, Ewan Gerken, Robert Hindges, Justin W. Kenney, Maxim A. Kleshchev, Tatiana O. Kolesnikova, Adele Leggieri, Sergey L. Khatsko, Michael T. Lardelli, Guilherme Lodetti, Giulia Lombardelli, Ana Carolina Luchiari, Stefani M Portela, Violeta Medan, Lirane M. Moutinho, Evgeny V. Nekhoroshev, Bárbara Dutra Petersen, Maureen L. Petrunich-Rutherford, Ângelo Piato, Maurizio Porfiri, Emily Read, Cássio M Resmim, Eduardo Pacheco Rico, Denis Broock Rosemberg, Murilo S. de Abreu, Catia A Salazar, Thailana Stahlhofer-Buss, Júlia Robert de Sousa Teixeira, Ana Maria Valentim, Alexander V. Zhdanov, Patricio Iturriaga‐Vásquez, Xian Wang, Ryan Y. Wong, Allan V. Kalueff, Matthew O. Parker",
+      "authors": "Courtney Hillman, Barbara Dotto Fontana, Tamara G. Amstislavskaya, Maria A. Gorbunova, Stefani Altenhofen, Karissa Barthelson, Leonardo M. Bastos, João V Borba, Carla Denise Bonan, Caroline H. Brennan, Amaury Farías-Cea, Austin H. Cooper, Jamie Corcoran, Eduardo Ronconi Dondossola, Luis M Martinez-Duran, Matheus Gallas‐Lopes, David S. Galstyan, Ella O. Garcia, Ewan Gerken, Robert Hindges, Justin W. Kenney, Maxim A. Kleshchev, Tatiana O. Kolesnikova, Adele Leggieri, Sergey L. Khatsko, Michael T. Lardelli, Guilherme Lodetti, Giulia Lombardelli, Ana Carolina Luchiari, Stefani M Portela, Violeta Medan, Lirane M. Moutinho, Evgeny V. Nekhoroshev, Bárbara Dutra Petersen, Maureen L. Petrunich-Rutherford, Ângelo Piato, Maurizio Porfiri, Emily Read, Cássio M Resmim, Eduardo Pacheco Rico, Denis Broock Rosemberg, Murilo S. de Abreu, Catia A Salazar, Thailana Stahlhofer-Buss, Júlia Robert de Sousa Teixeira, Ana Maria Valentim, Alexander Zhdanov, Patricio Iturriaga‐Vásquez, Xian Wang, Ryan Y. Wong, Allan V. Kalueff, Matthew O. Parker",
       "venue": "Lab Animal",
       "url": "https://doi.org/10.1038/s41684-025-01548-x",
       "doi": "10.1038/s41684-025-01548-x"
