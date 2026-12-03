@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:44:53.065Z",
+  "generated_at": "2026-12-03T05:55:53.241Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -124198,7 +124198,15 @@
       "works": 1
     },
     {
-      "code": "FR",
+      "code": "CZ",
+      "works": 1
+    },
+    {
+      "code": "PL",
+      "works": 1
+    },
+    {
+      "code": "MD",
       "works": 1
     }
   ]
