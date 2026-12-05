@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:36:04.231Z",
+  "generated_at": "2026-12-05T14:55:43.151Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -1993,8 +1993,8 @@
       "works": 1
     },
     {
-      "id": "verified:tharcisio|junior",
-      "name": "Tharcisio Citrangulo Tortelli Junior",
+      "id": "verified:tharcisio|tortelli",
+      "name": "Tharcisio Citrangulo Tortelli",
       "works": 1
     },
     {
@@ -3546,7 +3546,7 @@
     },
     {
       "source": "verified:julia|barros",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 2
     },
     {
@@ -12106,7 +12106,7 @@
     },
     {
       "source": "verified:olavo|amaral",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -13146,7 +13146,7 @@
     },
     {
       "source": "verified:clarissa|carneiro",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -14181,7 +14181,7 @@
     },
     {
       "source": "verified:kleber|neves",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -15211,7 +15211,7 @@
     },
     {
       "source": "verified:ana|sampaio",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -16236,7 +16236,7 @@
     },
     {
       "source": "verified:bruna|gomes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -17246,7 +17246,7 @@
     },
     {
       "source": "verified:mariana|abreu",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -18261,7 +18261,7 @@
     },
     {
       "source": "verified:pedro|tan",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -19271,7 +19271,7 @@
     },
     {
       "source": "verified:gabriel|mota",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -20276,7 +20276,7 @@
     },
     {
       "source": "verified:ricardo|goulart",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -21276,7 +21276,7 @@
     },
     {
       "source": "verified:nathalia|fernandes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -22271,7 +22271,7 @@
     },
     {
       "source": "verified:jimmy|linhares",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -23261,7 +23261,7 @@
     },
     {
       "source": "verified:adriana|ibelli",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -24246,7 +24246,7 @@
     },
     {
       "source": "verified:adriano|sebollela",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -25226,7 +25226,7 @@
     },
     {
       "source": "verified:adriano|andricopulo",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -26201,7 +26201,7 @@
     },
     {
       "source": "verified:adryano|carvalho",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -27171,7 +27171,7 @@
     },
     {
       "source": "verified:airton|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -28136,7 +28136,7 @@
     },
     {
       "source": "verified:alana|souza",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -29096,7 +29096,7 @@
     },
     {
       "source": "verified:alessandra|lima",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -30051,7 +30051,7 @@
     },
     {
       "source": "verified:alessandra|sousa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -31001,7 +31001,7 @@
     },
     {
       "source": "verified:alexander|birbrair",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -31946,7 +31946,7 @@
     },
     {
       "source": "verified:alexandre|borbely",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -32886,7 +32886,7 @@
     },
     {
       "source": "verified:aline|machado",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -33821,7 +33821,7 @@
     },
     {
       "source": "verified:alinne|costa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -34751,7 +34751,7 @@
     },
     {
       "source": "verified:aliny|vasconcelos",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -35676,7 +35676,7 @@
     },
     {
       "source": "verified:alvaro|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -36596,7 +36596,7 @@
     },
     {
       "source": "verified:amanda|souza",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -37501,7 +37501,7 @@
     },
     {
       "source": "verified:ana|herrmann",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -38411,7 +38411,7 @@
     },
     {
       "source": "verified:ana|bastos",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -39316,7 +39316,7 @@
     },
     {
       "source": "verified:ana|nunes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -40216,7 +40216,7 @@
     },
     {
       "source": "verified:ana|castrucci",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -41111,7 +41111,7 @@
     },
     {
       "source": "verified:ana|paula",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -42001,7 +42001,7 @@
     },
     {
       "source": "verified:ana|waltrick",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -42886,7 +42886,7 @@
     },
     {
       "source": "verified:andre|macedo",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -43766,7 +43766,7 @@
     },
     {
       "source": "verified:andre|mecawi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -44641,7 +44641,7 @@
     },
     {
       "source": "verified:andrelson|rinaldi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -45511,7 +45511,7 @@
     },
     {
       "source": "verified:andres|canedo",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -46376,7 +46376,7 @@
     },
     {
       "source": "verified:anna|vidigal",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -47236,7 +47236,7 @@
     },
     {
       "source": "verified:anna|marcal",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -48091,7 +48091,7 @@
     },
     {
       "source": "verified:antonio|monteiro",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -48941,7 +48941,7 @@
     },
     {
       "source": "verified:beatriz|rocha",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -49786,7 +49786,7 @@
     },
     {
       "source": "verified:bianca|pachane",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -50626,7 +50626,7 @@
     },
     {
       "source": "verified:brenda|andrade",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -51461,7 +51461,7 @@
     },
     {
       "source": "verified:bruna|casali",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -52291,7 +52291,7 @@
     },
     {
       "source": "verified:bruno|popik",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -53116,7 +53116,7 @@
     },
     {
       "source": "verified:camila|souza",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -53936,7 +53936,7 @@
     },
     {
       "source": "verified:camila|santos",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -54751,7 +54751,7 @@
     },
     {
       "source": "verified:camilla|goncalves",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -55561,7 +55561,7 @@
     },
     {
       "source": "verified:camilla|nascimento",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -56366,7 +56366,7 @@
     },
     {
       "source": "verified:carla|verissimo",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -57166,7 +57166,7 @@
     },
     {
       "source": "verified:carlos|girardi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -57961,7 +57961,7 @@
     },
     {
       "source": "verified:carmen|penido",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -58751,7 +58751,7 @@
     },
     {
       "source": "verified:carolina|batista",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -59536,7 +59536,7 @@
     },
     {
       "source": "verified:carolina|girardi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -60316,7 +60316,7 @@
     },
     {
       "source": "verified:carolina|pedrosa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -61091,7 +61091,7 @@
     },
     {
       "source": "verified:carolina|panis",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -61861,7 +61861,7 @@
     },
     {
       "source": "verified:caroline|picoli",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -62626,7 +62626,7 @@
     },
     {
       "source": "verified:cristiane|furini",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -63386,7 +63386,7 @@
     },
     {
       "source": "verified:daniel|caetano",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -64141,7 +64141,7 @@
     },
     {
       "source": "verified:daniel|gelain",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -64891,7 +64891,7 @@
     },
     {
       "source": "verified:daniela|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -65636,7 +65636,7 @@
     },
     {
       "source": "verified:daniele|aguiar",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -66376,7 +66376,7 @@
     },
     {
       "source": "verified:debora|goncalves",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -67111,7 +67111,7 @@
     },
     {
       "source": "verified:debora|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -67841,7 +67841,7 @@
     },
     {
       "source": "verified:demetrius|araujo",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -68566,7 +68566,7 @@
     },
     {
       "source": "verified:deoclecio|junior",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -69286,7 +69286,7 @@
     },
     {
       "source": "verified:dilza|campos",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -70001,7 +70001,7 @@
     },
     {
       "source": "verified:eduarda|nachtigall",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -70711,7 +70711,7 @@
     },
     {
       "source": "verified:eloiza|tanabe",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -71416,7 +71416,7 @@
     },
     {
       "source": "verified:erika|kioshima",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -72116,7 +72116,7 @@
     },
     {
       "source": "verified:fabio|seiva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -72811,7 +72811,7 @@
     },
     {
       "source": "verified:fabio|mendes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -73501,7 +73501,7 @@
     },
     {
       "source": "verified:fabio|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -74186,7 +74186,7 @@
     },
     {
       "source": "verified:fabricio|moreira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -74866,7 +74866,7 @@
     },
     {
       "source": "verified:felipe|vanz",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -75541,7 +75541,7 @@
     },
     {
       "source": "verified:felipe|leser",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -76211,7 +76211,7 @@
     },
     {
       "source": "verified:fernanda|ferrao",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -76876,7 +76876,7 @@
     },
     {
       "source": "verified:fernanda|lotz",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -77536,7 +77536,7 @@
     },
     {
       "source": "verified:fernanda|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -78191,7 +78191,7 @@
     },
     {
       "source": "verified:flavia|bloise",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -78841,7 +78841,7 @@
     },
     {
       "source": "verified:flavia|lima",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -79486,7 +79486,7 @@
     },
     {
       "source": "verified:flavio|lara",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -80126,7 +80126,7 @@
     },
     {
       "source": "verified:franciana|volpato",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -80761,7 +80761,7 @@
     },
     {
       "source": "verified:francieli|stefanello",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -81391,7 +81391,7 @@
     },
     {
       "source": "verified:francisca|vitorino",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -82016,7 +82016,7 @@
     },
     {
       "source": "verified:francisco|fonseca",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -82636,7 +82636,7 @@
     },
     {
       "source": "verified:gabriel|furtado",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -83251,7 +83251,7 @@
     },
     {
       "source": "verified:gilda|neves",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -83861,7 +83861,7 @@
     },
     {
       "source": "verified:giovanna|zanetti",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -84466,7 +84466,7 @@
     },
     {
       "source": "verified:giulia|cancelliero",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -85066,7 +85066,7 @@
     },
     {
       "source": "verified:graziele|pisani",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -85661,7 +85661,7 @@
     },
     {
       "source": "verified:guilherme|casagrande",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -86251,7 +86251,7 @@
     },
     {
       "source": "verified:gustavo|boas",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -86836,7 +86836,7 @@
     },
     {
       "source": "verified:heitor|cruz",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -87416,7 +87416,7 @@
     },
     {
       "source": "verified:helena|borges",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -87991,7 +87991,7 @@
     },
     {
       "source": "verified:heloisa|araujo",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -88561,7 +88561,7 @@
     },
     {
       "source": "verified:helvecio|povoa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -89126,7 +89126,7 @@
     },
     {
       "source": "verified:hilana|brunel",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -89686,7 +89686,7 @@
     },
     {
       "source": "verified:hugo|bayer",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -90241,7 +90241,7 @@
     },
     {
       "source": "verified:igor|baptista",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -90791,7 +90791,7 @@
     },
     {
       "source": "verified:isabel|werle",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -91336,7 +91336,7 @@
     },
     {
       "source": "verified:isabela|divino",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -91876,7 +91876,7 @@
     },
     {
       "source": "verified:isabela|jardim",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -92411,7 +92411,7 @@
     },
     {
       "source": "verified:janaina|zanoveli",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -92941,7 +92941,7 @@
     },
     {
       "source": "verified:jane|peixoto",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -93466,7 +93466,7 @@
     },
     {
       "source": "verified:jaqueline|rinaldi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -93986,7 +93986,7 @@
     },
     {
       "source": "verified:jeane|ferreira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -94501,7 +94501,7 @@
     },
     {
       "source": "verified:jeferson|franco",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -95011,7 +95011,7 @@
     },
     {
       "source": "verified:jeronimo|rugani",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -95516,7 +95516,7 @@
     },
     {
       "source": "verified:joao|cruz",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -96016,7 +96016,7 @@
     },
     {
       "source": "verified:jociane|myskiw",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -96511,7 +96511,7 @@
     },
     {
       "source": "verified:jorge|quillfeldt",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -97001,7 +97001,7 @@
     },
     {
       "source": "verified:jose|costa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -97491,7 +97491,7 @@
     },
     {
       "source": "verified:julia|cunha",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -97971,7 +97971,7 @@
     },
     {
       "source": "verified:julia|ayub",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -98446,7 +98446,7 @@
     },
     {
       "source": "verified:julia|freitas",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -98916,7 +98916,7 @@
     },
     {
       "source": "verified:juliana|roson",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -99381,7 +99381,7 @@
     },
     {
       "source": "verified:karen|borbely",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -99841,7 +99841,7 @@
     },
     {
       "source": "verified:karina|asensi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -100296,7 +100296,7 @@
     },
     {
       "source": "verified:karina|queiroz",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -100746,7 +100746,7 @@
     },
     {
       "source": "verified:karoline|rodrigues",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -101191,7 +101191,7 @@
     },
     {
       "source": "verified:kellyne|vieira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -101631,7 +101631,7 @@
     },
     {
       "source": "verified:ketlyn|guerra",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -102066,7 +102066,7 @@
     },
     {
       "source": "verified:keyla|pires",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -102496,7 +102496,7 @@
     },
     {
       "source": "verified:lays|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -102921,7 +102921,7 @@
     },
     {
       "source": "verified:leandro|bertoglio",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -103341,7 +103341,7 @@
     },
     {
       "source": "verified:leonardo|assis",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -103756,7 +103756,7 @@
     },
     {
       "source": "verified:leticia|lery",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -104166,7 +104166,7 @@
     },
     {
       "source": "verified:leticia|vasconcelos",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -104571,7 +104571,7 @@
     },
     {
       "source": "verified:leticia|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -104971,7 +104971,7 @@
     },
     {
       "source": "verified:lorena|siqueira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -105366,7 +105366,7 @@
     },
     {
       "source": "verified:lucas|alvares",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -105756,7 +105756,7 @@
     },
     {
       "source": "verified:lucas|falcione",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -106141,7 +106141,7 @@
     },
     {
       "source": "verified:lucas|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -106521,7 +106521,7 @@
     },
     {
       "source": "verified:lucas|vieira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -106896,7 +106896,7 @@
     },
     {
       "source": "verified:lucianne|madeira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -107266,7 +107266,7 @@
     },
     {
       "source": "verified:luis|nunes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -107631,7 +107631,7 @@
     },
     {
       "source": "verified:luiz|chuffa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -107991,7 +107991,7 @@
     },
     {
       "source": "verified:luiza|behrens",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -108346,7 +108346,7 @@
     },
     {
       "source": "verified:marcos|esteca",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -108696,7 +108696,7 @@
     },
     {
       "source": "verified:maria|felipe",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -109041,7 +109041,7 @@
     },
     {
       "source": "verified:maria|moraes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -109381,7 +109381,7 @@
     },
     {
       "source": "verified:maria|pereira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -109716,7 +109716,7 @@
     },
     {
       "source": "verified:mariana|silveira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -110046,7 +110046,7 @@
     },
     {
       "source": "verified:mariana|duarte",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -110371,7 +110371,7 @@
     },
     {
       "source": "verified:marimelia|porcionatto",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -110691,7 +110691,7 @@
     },
     {
       "source": "verified:marisa|salvi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -111006,7 +111006,7 @@
     },
     {
       "source": "verified:maryana|clavero",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -111316,7 +111316,7 @@
     },
     {
       "source": "verified:mateus|ferreira",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -111621,7 +111621,7 @@
     },
     {
       "source": "verified:matheus|moura",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -111921,7 +111921,7 @@
     },
     {
       "source": "verified:mauro|isoldi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -112216,7 +112216,7 @@
     },
     {
       "source": "verified:mayara|mundim",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -112506,7 +112506,7 @@
     },
     {
       "source": "verified:michael|andrades",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -112791,7 +112791,7 @@
     },
     {
       "source": "verified:micheline|donato",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -113071,7 +113071,7 @@
     },
     {
       "source": "verified:milena|barboza",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -113346,7 +113346,7 @@
     },
     {
       "source": "verified:miliane|fagundes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -113616,7 +113616,7 @@
     },
     {
       "source": "verified:miriane|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -113881,7 +113881,7 @@
     },
     {
       "source": "verified:monica|ledur",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -114141,7 +114141,7 @@
     },
     {
       "source": "verified:morgana|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -114396,7 +114396,7 @@
     },
     {
       "source": "verified:munira|baqui",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -114646,7 +114646,7 @@
     },
     {
       "source": "verified:mychelle|souza",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -114891,7 +114891,7 @@
     },
     {
       "source": "verified:natalia|iorio",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -115131,7 +115131,7 @@
     },
     {
       "source": "verified:natalia|bellini",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -115366,7 +115366,7 @@
     },
     {
       "source": "verified:nathalia|pedra",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -115596,7 +115596,7 @@
     },
     {
       "source": "verified:nauana|somensi",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -115821,7 +115821,7 @@
     },
     {
       "source": "verified:nicia|soares",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -116041,7 +116041,7 @@
     },
     {
       "source": "verified:nicolly|nunes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -116256,7 +116256,7 @@
     },
     {
       "source": "verified:nivea|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -116466,7 +116466,7 @@
     },
     {
       "source": "verified:pablinny|carvalho",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -116671,7 +116671,7 @@
     },
     {
       "source": "verified:paola|cappelletti",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -116871,7 +116871,7 @@
     },
     {
       "source": "verified:patricia|garcez",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -117066,7 +117066,7 @@
     },
     {
       "source": "verified:patricia|martins",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -117256,7 +117256,7 @@
     },
     {
       "source": "verified:patricia|brito",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -117441,7 +117441,7 @@
     },
     {
       "source": "verified:paulo|lauar",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -117621,7 +117621,7 @@
     },
     {
       "source": "verified:priscila|amorim",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -117796,7 +117796,7 @@
     },
     {
       "source": "verified:rafael|chitolina",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -117966,7 +117966,7 @@
     },
     {
       "source": "verified:raiana|barbosa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -118131,7 +118131,7 @@
     },
     {
       "source": "verified:raul|cordova",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -118291,7 +118291,7 @@
     },
     {
       "source": "verified:regina|goldenberg",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -118446,7 +118446,7 @@
     },
     {
       "source": "verified:rejane|tavares",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -118596,7 +118596,7 @@
     },
     {
       "source": "verified:renata|saito",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -118741,7 +118741,7 @@
     },
     {
       "source": "verified:renata|krogh",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -118881,7 +118881,7 @@
     },
     {
       "source": "verified:roberto|andreatini",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119016,7 +119016,7 @@
     },
     {
       "source": "verified:roberto|almeida",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119146,7 +119146,7 @@
     },
     {
       "source": "verified:rodrigo|menezes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119271,7 +119271,7 @@
     },
     {
       "source": "verified:rodrigo|rorato",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119391,7 +119391,7 @@
     },
     {
       "source": "verified:roger|chammas",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119506,7 +119506,7 @@
     },
     {
       "source": "verified:rosangela|andrade",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119616,7 +119616,7 @@
     },
     {
       "source": "verified:roselia|spanevello",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119721,7 +119721,7 @@
     },
     {
       "source": "verified:rosiane|costa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119821,7 +119821,7 @@
     },
     {
       "source": "verified:rubens|neto",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -119916,7 +119916,7 @@
     },
     {
       "source": "verified:sabrina|reis",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120006,7 +120006,7 @@
     },
     {
       "source": "verified:scheila|kraus",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120091,7 +120091,7 @@
     },
     {
       "source": "verified:silvana|silva",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120171,7 +120171,7 @@
     },
     {
       "source": "verified:simone|duarte",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120246,7 +120246,7 @@
     },
     {
       "source": "verified:stevens|rehen",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120316,7 +120316,7 @@
     },
     {
       "source": "verified:sylvana|noronha",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120381,7 +120381,7 @@
     },
     {
       "source": "verified:tania|carvalho",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120441,7 +120441,7 @@
     },
     {
       "source": "verified:tanira|prieto",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120496,7 +120496,7 @@
     },
     {
       "source": "verified:tatiane|fagundes",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120546,7 +120546,7 @@
     },
     {
       "source": "verified:thabatta|nakamura",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120591,7 +120591,7 @@
     },
     {
       "source": "verified:thadeu|costa",
-      "target": "verified:tharcisio|junior",
+      "target": "verified:tharcisio|tortelli",
       "works": 1
     },
     {
@@ -120635,42 +120635,42 @@
       "works": 1
     },
     {
-      "source": "verified:tharcisio|junior",
+      "source": "verified:tharcisio|tortelli",
       "target": "verified:thays|luz",
       "works": 1
     },
     {
-      "source": "verified:tharcisio|junior",
+      "source": "verified:tharcisio|tortelli",
       "target": "verified:thiago|silva",
       "works": 1
     },
     {
-      "source": "verified:tharcisio|junior",
+      "source": "verified:tharcisio|tortelli",
       "target": "verified:tiago|santos",
       "works": 1
     },
     {
-      "source": "verified:tharcisio|junior",
+      "source": "verified:tharcisio|tortelli",
       "target": "verified:vanessa|beijamini",
       "works": 1
     },
     {
-      "source": "verified:tharcisio|junior",
+      "source": "verified:tharcisio|tortelli",
       "target": "verified:victoria|monteiro",
       "works": 1
     },
     {
-      "source": "verified:tharcisio|junior",
+      "source": "verified:tharcisio|tortelli",
       "target": "verified:vinicius|wippel",
       "works": 1
     },
     {
-      "source": "verified:tharcisio|junior",
+      "source": "verified:tharcisio|tortelli",
       "target": "verified:viviane|valenca",
       "works": 1
     },
     {
-      "source": "verified:tharcisio|junior",
+      "source": "verified:tharcisio|tortelli",
       "target": "verified:wanessa|altei",
       "works": 1
     },
@@ -124195,6 +124195,14 @@
     },
     {
       "code": "CN",
+      "works": 1
+    },
+    {
+      "code": "PL",
+      "works": 1
+    },
+    {
+      "code": "MD",
       "works": 1
     },
     {
