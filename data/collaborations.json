@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:55:19.151Z",
+  "generated_at": "2026-12-08T17:28:20.551Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -2095,6 +2095,16 @@
       "works": 10
     },
     {
+      "source": "https://openalex.org/A5031597903|benvenutti",
+      "target": "https://openalex.org/A5038381567|piato",
+      "works": 10
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5031597903|benvenutti",
+      "works": 10
+    },
+    {
       "source": "verified:adrieli|sachett",
       "target": "verified:greicy|conterato",
       "works": 10
@@ -2110,24 +2120,9 @@
       "works": 10
     },
     {
-      "source": "https://openalex.org/A5031597903|benvenutti",
-      "target": "https://openalex.org/A5038381567|piato",
-      "works": 10
-    },
-    {
-      "source": "https://openalex.org/A5019385803|herrmann",
-      "target": "https://openalex.org/A5031597903|benvenutti",
-      "works": 10
-    },
-    {
       "source": "verified:ana|herrmann",
       "target": "verified:leonardo|bastos",
       "works": 8
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:daniela|muller",
-      "works": 7
     },
     {
       "source": "https://openalex.org/A5038381567|piato",
@@ -2142,6 +2137,11 @@
     {
       "source": "https://openalex.org/A5019385803|herrmann",
       "target": "https://openalex.org/A5046645039|marcon",
+      "works": 7
+    },
+    {
+      "source": "verified:ana|herrmann",
+      "target": "verified:daniela|muller",
       "works": 7
     },
     {
@@ -121065,26 +121065,6 @@
       "works": 1
     },
     {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:leonardo|bastos",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:radharani|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:angelo|piato",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:ana|herrmann",
-      "works": 1
-    },
-    {
       "source": "verified:nathan|strogulski",
       "target": "verified:radharani|benvenutti",
       "works": 1
@@ -121142,6 +121122,26 @@
     {
       "source": "verified:ana|herrmann",
       "target": "verified:nathan|strogulski",
+      "works": 1
+    },
+    {
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:radharani|benvenutti",
+      "works": 1
+    },
+    {
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:angelo|piato",
+      "works": 1
+    },
+    {
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:ana|herrmann",
       "works": 1
     },
     {
