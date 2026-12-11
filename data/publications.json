@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-10T21:38:54.572Z",
+  "generated_at": "2026-12-11T22:41:09.137Z",
   "outputs": [
+    {
+      "id": "epmc:43166850",
+      "date": "2026-12-10",
+      "year": 2026,
+      "type": "Journal article",
+      "title": "Modulation of social behavior in adult zebrafish (Danio rerio): a systematic review and meta-analysis.",
+      "authors": "Müller DV, Gallas-Lopes M, Abreu MB, Arbo BD, Bastos LM, Fröhlich NT, Marcon M, Moraes IB, da Silva LCCP, Zurchimitten GDR, Herrmann AP.",
+      "venue": "Prog Neuropsychopharmacol Biol Psychiatry",
+      "url": "https://doi.org/10.1016/j.pnpbp.2026.112043",
+      "doi": "10.1016/j.pnpbp.2026.112043"
+    },
     {
       "id": "https://openalex.org/W7235698182",
       "date": "2026-11-17",
@@ -132,17 +143,6 @@
       "venue": "MetArXiv (OSF Preprints)",
       "url": "https://doi.org/10.31222/osf.io/8y4pn_v1",
       "doi": "10.31222/osf.io/8y4pn_v1"
-    },
-    {
-      "id": "https://openalex.org/W7134876771",
-      "date": "2026-07-28",
-      "year": 2026,
-      "type": "Preprint",
-      "title": "BRISA-AI: comparing large language models and human scores for screening and study selection in preclinical systematic reviews",
-      "authors": "Ana P. Herrmann, Olavo Bohrer Amaral, Francisco Marques da Silva Neto, Matheus Gallas‐Lopes",
-      "venue": "OSF Preprints (OSF Preprints)",
-      "url": "https://osf.io/fqe85",
-      "doi": ""
     },
     {
       "id": "https://openalex.org/W7172233890",
@@ -307,17 +307,6 @@
       "authors": "Matheus Gallas-Lopes",
       "venue": "Open Science Framework",
       "url": "https://osf.io/rzju8/",
-      "doi": ""
-    },
-    {
-      "id": "https://openalex.org/W7172235005",
-      "date": "2026-01-17",
-      "year": 2026,
-      "type": "Preprint",
-      "title": "Evaluation of the effects of geraniol in the unpredictable chronic stress protocol in adult zebrafish",
-      "authors": "Leonardo M. Bastos, Ana P. Herrmann, Amanda Patelli-Alves, Alana R O Mendes, Francisco Fuentealba-Villarroel, Matheus Gallas‐Lopes, Angelo Piato",
-      "venue": "OSF Preprints (OSF Preprints)",
-      "url": "https://osf.io/r74pe",
       "doi": ""
     },
     {
@@ -525,9 +514,9 @@
       "type": "Preprint",
       "title": "Estimating the replicability of Brazilian biomedical science",
       "authors": "Olavo B. Amaral, Clarissa F. D. Carneiro, Kleber Neves, Ana Paula Wasilewska‐Sampaio, Bruna Valério‐Gomes, Mariana Boechat de Abreu, Pedro Batista Tan, Gabriel Paz Souza Mota, Ricardo Netto Goulart, Nathalia Raquel de Souza Fernandes, João Neto Cruz Linhares, A. M. G. Ibelli, Adriano Silva Sebollela, Adriano Defini Andricopulo, Adryano Augustto Valladão de Carvalho, Airton Pereira e Silva, A. Souza, Aryelle Almeida Lima, Alessandra Mara de Sousa, Alexander Birbrair, Alexandre Urban Borbely, Ana Manuel Dantas Machado, Alinne C. Costa, Aliny Pereira de Vasconcelos, Alvaro Henrique Bernardo de Lima Silva, Amanda de Souza, Ana Paula Herrmann, Ana Paula, Ana Carolina Caetano Nunes, Ana Maria de Lauro Castrucci, Ana Paula, Ana Paula Farias Waltrick, André Gustavo Ferreira Macedo, André S. Mecawi, Andrelson W. Rinaldi, Andrés Delgado Cañedo, Anna Paula Perin Vidigal, Anna Paula Marçal, Antonio Martins Monteiro, Beatriz G. S. Rocha, Bianca Cruz Pachane, Brenda da Silva Andrade, Bruna Carla Casali, Bruno Popik, Camila Pasquini de Souza, Camila da Silva dos Santos, Camilla M. Gonçalves, Camilla Ribeiro Barroso do Nascimento, C Veríssimo, Carlos Eduardo Neves Girardi, Carmen Penido, Carolina Batista, Carolina Saibro Girardi, Carolina da S. G. Pedrosa, Carolina Panis, Caroline C. Picoli, Cristiane Regina Guerino Furini, Daniel Sturza Lucas Caetano, Daniel Pens Gelain, Daniela Costa Silva, Daniele Cristina de Aguiar, Débora Aguirre Gonçalves, Débora Santos da Silva, Demétrius A. M. Araújo, Deoclécio Alves Chianca, Dilza Balteiro Pereira de Campos, Eduarda Godfried Nachtigall, Eloiza Lopes Lira Tanabe, Érika Seki Kioshima, Fábio Rodrigues Ferreira Seiva, Fábio A. Mendes, Fabio Jorge Moreira da Silva, Fabrício A. Moreira, Felipe Vanz, Felipe Saceanu Leser, Fernanda M. Ferrão, Fernanda Nogueira Lotz, Fernanda Cacilda Santos Silva, Flávia Fonseca Bloise, Flávia Regina Souza Lima, Flávio Alves Lara, Franciana Aparecida Volpato Bellaver, Francieli Moro Stefanello, Francisca N. de Luna Vitorino, Francisco Noé da Fonseca, Gabriel Vasata Furtado, Gilda Angela Neves, Giovanna Zanetti, Giulia Scarcella Cancelliero, Graziéle Fernanda Deriggi Pisani, Guilherme Curi Aiub Casagrande, Gustavo Roberto Villas Boas, Heitor Roque Oliveira Alvez da Cruz, Helena L. Borges, Heloísa Sobreiro Selistre-de-Araújo, Helvécio Cardoso Corrêa Póvoa, Hilana dos Santos Sena Brunel, Hugo Bayer, Igor L. Baptista, Isabel Werle",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
-      "url": "https://doi.org/10.1101/2025.04.02.645026",
-      "doi": "10.1101/2025.04.02.645026"
+      "venue": "eLife",
+      "url": "https://doi.org/10.7554/elife.111001",
+      "doi": "10.7554/elife.111001"
     },
     {
       "id": "osf:shf24",
