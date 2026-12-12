@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:41:09.137Z",
+  "generated_at": "2026-12-12T21:18:16.564Z",
   "outputs": [
     {
       "id": "epmc:43166850",
@@ -13,17 +13,6 @@
       "doi": "10.1016/j.pnpbp.2026.112043"
     },
     {
-      "id": "https://openalex.org/W7235698182",
-      "date": "2026-11-17",
-      "year": 2026,
-      "type": "Data / code",
-      "title": "R verification code and outputs for a commentary on Grieve et al. (2024)",
-      "authors": "Matheus Gallas‐Lopes",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "url": "https://doi.org/10.5281/zenodo.24297556",
-      "doi": "10.5281/zenodo.24297556"
-    },
-    {
       "id": "epmc:43012078",
       "date": "2026-11-11",
       "year": 2026,
@@ -35,56 +24,45 @@
       "doi": "10.1098/rsos.260257"
     },
     {
-      "id": "https://openalex.org/W7225165364",
+      "id": "crossref:10.64898/2026.10.29.762878",
       "date": "2026-11-03",
       "year": 2026,
       "type": "Preprint",
       "title": "Unpredictable chronic stress redistributes novelty-evoked exploratory space use and yields method-dependent identification of resilient-like archetypes in zebrafish",
-      "authors": "Francisco Fuentealba-Villarroel, Leonardo M. Bastos, Matheus Gallas‐Lopes, Ana Paula Herrmann, Denise Maria Zancan, Ângelo Piato",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "authors": "F. Fuentealba-Villarroel, L.M. Bastos, M. Gallas-Lopes, A.P. Herrmann, D. Zancan, A. Piato",
+      "venue": "",
       "url": "https://doi.org/10.64898/2026.10.29.762878",
       "doi": "10.64898/2026.10.29.762878"
     },
     {
-      "id": "https://openalex.org/W7222478227",
-      "date": "2026-10-16",
-      "year": 2026,
-      "type": "Data / code",
-      "title": "Unpredictable chronic stress redistributes novelty-evoked exploratory space use and yields method-dependent identification of resilient-like archetypes in zebrafish",
-      "authors": "Francisco Fuentealba-Villarroel, Leonardo M. Bastos, Matheus Gallas‐Lopes, Ana Paula Herrmann, Denise Maria Zancan, Ângelo Piato",
-      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-      "url": "https://doi.org/10.5281/zenodo.23425598",
-      "doi": "10.5281/zenodo.23425598"
-    },
-    {
-      "id": "https://openalex.org/W7213414709",
+      "id": "crossref:10.31222/osf.io/cyu3m_v1",
       "date": "2026-09-16",
       "year": 2026,
       "type": "Preprint",
       "title": "Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews",
-      "authors": "Charis Wong, Malcolm Robert Macleod, Harris Khalid, Florence Do, Kat Stefanska, Mohammed Abomostafa, Gemma Dalgety, Leonor Rodríguez, Matheus Gallas‐Lopes, Stephen Malden, Kaitlyn Hair, Gillian L. Currie, Yvonne Shum Yee Khor, Nadia Soliman, Khrystyna Stotska",
-      "venue": "MetArXiv (OSF Preprints)",
+      "authors": "Charis Wong, Malcolm Robert Macleod, Harris Khalid, Florence Do, Kat Stefanska, Mohammed Abomostafa, Gemma Dalgety, Leonor Rodriguez, Matheus Gallas-Lopes, Stephen Malden, Kaitlyn Hair, Gillian Currie, Yvonne Shum Yee Khor, Nadia Soliman, Khrystyna Stotska",
+      "venue": "",
       "url": "https://doi.org/10.31222/osf.io/cyu3m_v1",
       "doi": "10.31222/osf.io/cyu3m_v1"
     },
     {
-      "id": "https://openalex.org/W7211947154",
+      "id": "crossref:10.31222/osf.io/cdqtu_v1",
       "date": "2026-09-08",
       "year": 2026,
       "type": "Preprint",
       "title": "Replicating a preclinical systematic review and meta-analysis: a case study of the antidepressant-like effects of minocycline in rodents",
-      "authors": "Matheus Gallas‐Lopes, Dagobert Müller, Bruno Dutra Arbo, Ângelo Piato, Ana Paula Herrmann",
-      "venue": "MetArXiv (OSF Preprints)",
+      "authors": "Matheus Gallas-Lopes, Daniela Varisco Müller, Bruno Dutra Arbo, Angelo Piato, Ana Paula Herrmann",
+      "venue": "",
       "url": "https://doi.org/10.31222/osf.io/cdqtu_v1",
       "doi": "10.31222/osf.io/cdqtu_v1"
     },
     {
-      "id": "https://openalex.org/W7203655525",
+      "id": "crossref:10.17504/protocols.io.bp2l6od95lqe/v1",
       "date": "2026-08-17",
       "year": 2026,
       "type": "Protocol",
       "title": "Extraction of Whole-Body Cortisol from Adult Zebrafish (Danio rerio) and Quantification by ELISA v1",
-      "authors": "Francisco Fuentealba-Villarroel, Dagobert Müller, Leonardo M. Bastos, Matheus Gallas‐Lopes, A. Pimenta Alves, Ana P. Herrmann, Murilo S. de Abreu, Ângelo Piato",
+      "authors": "Francisco Fuentealba-Villarroel, Daniela V. Müller, Leonardo Marensi Bastos, Matheus Gallas-Lopes, Amanda Patelli Alves, Ana P. Herrmann, Murilo Sander de Abreu, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.bp2l6od95lqe/v1",
       "doi": "10.17504/protocols.io.bp2l6od95lqe/v1"
@@ -123,59 +101,26 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W7197040318",
-      "date": "2026-08-03",
-      "year": 2026,
-      "type": "Preregistration",
-      "title": "Effects of gonadectomy in an animal model of Parkinson’s disease: experiment preregistration",
-      "authors": "Estéfani Marin, Matheus Gallas‐Lopes, Laura Scherer Pires, Maria Manoela Rezende Severo, Manuela Zanini Laurindo, Bruno Dutra Arbo",
-      "venue": "",
-      "url": "https://doi.org/10.17605/osf.io/xu9tv",
-      "doi": "10.17605/osf.io/xu9tv"
-    },
-    {
-      "id": "https://openalex.org/W7171854380",
+      "id": "crossref:10.31222/osf.io/8y4pn_v1",
       "date": "2026-07-30",
       "year": 2026,
       "type": "Preprint",
       "title": "How reproducible are preclinical systematic reviews? Evidence from a multi-team challenge",
-      "authors": "Fiona Jane Ramage, Kaitlyn Hair, Matheus Gallas‐Lopes, Aileen MacLellan, Sofija Vojvodić, Maria Economou, Francesca Tinsdeall, Bruno Dutra Arbo, María Arroyo-Araujo, Alexandra Bannach‐Brown, Dean Ferguson, Daria Gramenitskaya, Ana Paula Herrmann, Matthew Strider Jeffers, Dagobert Müller, Ângelo Piato, Torsten Rackoll, Wimonchat Tangamornsuksan, Manoj Mathew Lalu, Malcolm Robert Macleod, Kimberley Elaine Wever, Sarah McCann",
-      "venue": "MetArXiv (OSF Preprints)",
+      "authors": "Fiona Jane Ramage, Kaitlyn Hair, Matheus Gallas-Lopes, Aileen MacLellan, Sofija Vojvodic, Maria Economou, Francesca Tinsdeall, Bruno Dutra Arbo, María Arroyo-Araujo, Alexandra Bannach-Brown, Dean Ferguson, Daria Gramenitskaya, Ana Paula Herrmann, Matthew Strider Jeffers, Daniela Varisco Müller, Angelo Piato, Torsten Rackoll, Wimonchat Tangamornsuksan, Manoj Mathew Lalu, Malcolm Robert Macleod, Kimberley E. Wever, Sarah McCann",
+      "venue": "",
       "url": "https://doi.org/10.31222/osf.io/8y4pn_v1",
       "doi": "10.31222/osf.io/8y4pn_v1"
     },
     {
-      "id": "https://openalex.org/W7172233890",
-      "date": "2026-07-25",
+      "id": "crossref:10.64898/2026.05.28.728488",
+      "date": "2026-05-29",
       "year": 2026,
       "type": "Preprint",
-      "title": "Behavioral effects of ketamine in Drosophila melanogaster",
-      "authors": "Ana P. Herrmann, Tâmie Duarte, Matheus Gallas‐Lopes, Gabriela Resmini Ramalho, Régis Adriel Zanette",
-      "venue": "OSF Preprints (OSF Preprints)",
-      "url": "https://osf.io/thzce",
-      "doi": ""
-    },
-    {
-      "id": "https://openalex.org/W7172239087",
-      "date": "2026-06-08",
-      "year": 2026,
-      "type": "Preprint",
-      "title": "Modulation of social behavior in adult zebrafish (Danio rerio): a systematic review and meta-analysis",
-      "authors": "Bruno Dutra Arbo, Leonardo M. Bastos, Matheus Marcon, Mariana Abreu, Dagobert Müller, Matheus Gallas‐Lopes, Ana P. Herrmann, Nicole Taís Fröhlich, Gabriel Zurchimitten, Luiz Cesar Cavalcanti Pereira da Silva, Izabela Barbosa Moraes",
-      "venue": "OSF Preprints (OSF Preprints)",
-      "url": "https://osf.io/h4v3k",
-      "doi": ""
-    },
-    {
-      "id": "https://openalex.org/W7162831846",
-      "date": "2026-05-27",
-      "year": 2026,
-      "type": "Preprint",
-      "title": "A systematic review and meta-analysis on the effects of acute stress in adult zebrafish (Danio rerio)",
-      "authors": "Ana P. Herrmann, Amanda Patelli-Alves, Dagobert Müller, Matheus Gallas‐Lopes, Angelo Piato",
-      "venue": "OSF Preprints (OSF Preprints)",
-      "url": "https://osf.io/bkcm5",
-      "doi": ""
+      "title": "Modulation of social behavior in adult zebrafish ( Danio rerio ): a systematic review and meta-analysis",
+      "authors": "Daniela V. Müller, Matheus Gallas-Lopes, Mariana B. Abreu, Bruno D. Arbo, Leonardo M. Bastos, Nicole T. Fröhlich, Matheus Marcon, Izabela B. Moraes, Luiz Cesar C. P. da Silva, Gabriel da R. Zurchimitten, Ana P. Herrmann",
+      "venue": "",
+      "url": "https://doi.org/10.64898/2026.05.28.728488",
+      "doi": "10.64898/2026.05.28.728488"
     },
     {
       "id": "osf:bvzq8",
@@ -200,13 +145,13 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W7161238391",
+      "id": "crossref:10.64898/2026.05.13.724847",
       "date": "2026-05-15",
       "year": 2026,
       "type": "Preprint",
       "title": "Effects of NMDA antagonists on social behaviour: a systematic review and meta-analysis of preclinical studies",
-      "authors": "Matheus Gallas‐Lopes, Mariana B. Abreu, Michael Andrades, Bruno Dutra Arbo, Leonardo M. Bastos, Tainah C. Caetano, Daniela Virote Kassick Müller, A. Pimenta Alves, Daniel Alves Rosa, Dirson João Stein, Ana P. Herrmann",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "authors": "Matheus Gallas-Lopes, Mariana B. Abreu, Michael Andrades, Bruno D. Arbo, Leonardo M. Bastos, Tainah C. Caetano, Daniela V. Muller, Amanda Patelli-Alves, Daniel A. Rosa, Dirson J. Stein, Ana P. Herrmann",
+      "venue": "",
       "url": "https://doi.org/10.64898/2026.05.13.724847",
       "doi": "10.64898/2026.05.13.724847"
     },
@@ -255,13 +200,13 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W7155557663",
+      "id": "epmc:42030073",
       "date": "2026-04-01",
       "year": 2026,
       "type": "Journal article",
-      "title": "A Standardized Unpredictable Chronic Stress Protocol for Adult Zebrafish",
-      "authors": "Matheus Gallas‐Lopes, Ana P. Herrmann, Ângelo Piato",
-      "venue": "Current Protocols",
+      "title": "A Standardized Unpredictable Chronic Stress Protocol for Adult Zebrafish.",
+      "authors": "Gallas-Lopes M, Herrmann AP, Piato A.",
+      "venue": "Curr Protoc",
       "url": "https://doi.org/10.1002/cpz1.70376",
       "doi": "10.1002/cpz1.70376"
     },
@@ -277,26 +222,15 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W7140805368",
+      "id": "epmc:41903864",
       "date": "2026-03-26",
       "year": 2026,
       "type": "Journal article",
-      "title": "Unpredictable chronic stress fails to induce robust changes in zebrafish social behavior",
-      "authors": "Nathali A. Neves, Matheus Gallas‐Lopes, Amanda Patelli-Alves, Dagobert Müller, Leonardo M. Bastos, Thailana Stahlhofer-Buss, Ana P. Herrmann, Ângelo Piato",
-      "venue": "Neuroscience Letters",
+      "title": "Unpredictable chronic stress fails to induce robust changes in zebrafish social behavior.",
+      "authors": "Neves NA, Gallas-Lopes M, Patelli-Alves A, Müller DV, Bastos LM, Stahlhofer-Buss T, Herrmann AP, Piato A.",
+      "venue": "Neurosci Lett",
       "url": "https://doi.org/10.1016/j.neulet.2026.138594",
       "doi": "10.1016/j.neulet.2026.138594"
-    },
-    {
-      "id": "https://openalex.org/W7172240329",
-      "date": "2026-03-09",
-      "year": 2026,
-      "type": "Preprint",
-      "title": "Panorama of preclinical systematic reviews conducted by researchers in Brazil",
-      "authors": "Bruno Dutra Arbo, Olavo Bohrer Amaral, Matheus Marcon, Mariana Abreu, Dagobert Müller, Pedro Lucas Neves Iozzo Campos, Matheus Gallas‐Lopes, Ana P. Herrmann, Gabriel Zurchimitten, Daniel Alves Rosa, Giulia Scarcella Cancelliero",
-      "venue": "OSF Preprints (OSF Preprints)",
-      "url": "https://osf.io/e4k63",
-      "doi": ""
     },
     {
       "id": "osf:rzju8",
@@ -321,24 +255,13 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W7129095804",
-      "date": "2026-01-01",
-      "year": 2026,
-      "type": "Preregistration",
-      "title": "Performance of Large Language Models in Title and Abstract Screening of Preclinical Systematic Reviews - Study Registration",
-      "authors": "Francisco Marques da Silva Neto, Matheus Gallas‐Lopes, Ana P. Herrmann, Olavo Bohrer Amaral",
-      "venue": "",
-      "url": "https://doi.org/10.17605/osf.io/rzju8",
-      "doi": "10.17605/osf.io/rzju8"
-    },
-    {
-      "id": "https://openalex.org/W7168250897",
+      "id": "crossref:10.2139/ssrn.7109989",
       "date": "2026-01-01",
       "year": 2026,
       "type": "Preprint",
       "title": "Epileptogenesis desynchronizes transcriptomic rhythms by inhibiting the hippocampal circadian clock",
-      "authors": "Radharani Benvenutti, Tammy Strickland, Danielle Bruno, Matheus Gallas‐Lopes, Melissa A. B. Oliveira, Morten Trillingsgaard Venø, Estela M. Bruxel, Arielle Ramsook, Aditi Wadgaonkar, Yiyue Jiang, Amaya Sanz‐Rodriguez, Lasse Sinkkonen, Marina K. M. Alvim, Clarissa Lin Yasuda, Fábio Rogério, Fernando Cendes, David Clifford Henshall, Annie M. Curtis, Katja Kobow, Íscia Lopes‐Cendes, Cristina Ruedell Reschke",
-      "venue": "SSRN Electronic Journal",
+      "authors": "Radharani Benvenutti, Tammy Strickland, Danielle C. F. Bruno, Matheus Gallas-Lopes, Melissa A. B. Oliveira, Morten T. Venø, Estela Maria Bruxel, Arielle Ramsook, Aditi Wadgaonkar, Yiyue Jiang, Amaya Sanz-Rodriguez, Lasse Sinkkonen, Marina K.M. Alvim, Clarissa L. Yasuda, Fabio Rogerio, Fernando Cendes, David C. Henshall, Annie M. Curtis, Katja Kobow, Iscia Lopes-Cendes, Cristina R. Reschke",
+      "venue": "",
       "url": "https://doi.org/10.2139/ssrn.7109989",
       "doi": "10.2139/ssrn.7109989"
     },
@@ -365,23 +288,23 @@
       "doi": "10.64898/2025.12.15.694431"
     },
     {
-      "id": "https://openalex.org/W4417216202",
+      "id": "crossref:10.17504/protocols.io.4r3l21dp4g1y/v1",
       "date": "2025-12-04",
       "year": 2025,
       "type": "Protocol",
       "title": "TRIzol-Based RNA Extraction in Adult Zebrafish v1",
-      "authors": "Francisco Fuentealba-Villarroel, Gabriela Otarão Rosa, Stefani M Portela, Sara Hartke, Matheus Gallas‐Lopes, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Francisco Fuentealba-Villarroel, Gabriela Otarão Rosa, Stéfani Malet Portela, Sara Hartke, Matheus Gallas-Lopes, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.4r3l21dp4g1y/v1",
       "doi": "10.17504/protocols.io.4r3l21dp4g1y/v1"
     },
     {
-      "id": "https://openalex.org/W7108450340",
+      "id": "crossref:10.17504/protocols.io.e6nvw4rpzlmk/v1",
       "date": "2025-11-17",
       "year": 2025,
       "type": "Protocol",
       "title": "Gelatin coating of microscope slides for zebrafish brain tissue sections v1",
-      "authors": "Francisco Fuentealba-Villarroel, Gabriela Otarão Rosa, Amanda Patelli-Alves, leonardo bastos, Matheus Gallas‐Lopes, Denise Maria Zancan, Ana P Herrmann, Ângelo Piato",
+      "authors": "Francisco Fuentealba-Villarroel, Gabriela Otarão Rosa, Amanda Patelli-Alves, leonardo bastos, Matheus Gallas-Lopes, Denise M Zancan, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.e6nvw4rpzlmk/v1",
       "doi": "10.17504/protocols.io.e6nvw4rpzlmk/v1"
@@ -398,17 +321,6 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W7105902772",
-      "date": "2025-11-14",
-      "year": 2025,
-      "type": "Preregistration",
-      "title": "Sleep and circadian disturbances in Dravet Syndrome: a scoping review of clinical and preclinical evidence - Study Registration",
-      "authors": "Radharani Benvenutti, Matheus Gallas‐Lopes, Carolann McDonald, Rachel Fitzsimons, Nicola Kehoe, Ana P. Herrmann, Susan Byrne, Norman Delanty, Cristina R. Reschke",
-      "venue": "",
-      "url": "https://doi.org/10.17605/osf.io/c45en",
-      "doi": "10.17605/osf.io/c45en"
-    },
-    {
       "id": "crossref:10.22541/au.176168551.13528027/v1",
       "date": "2025-10-28",
       "year": 2025,
@@ -420,13 +332,13 @@
       "doi": "10.22541/au.176168551.13528027/v1"
     },
     {
-      "id": "https://openalex.org/W4415555747",
+      "id": "epmc:41167164",
       "date": "2025-10-26",
       "year": 2025,
       "type": "Journal article",
-      "title": "Neurological effects induced by micro- and nanoplastics in fish: A systematic review and meta-analysis",
-      "authors": "Querusche Klippel Zanona, Matheus Gallas‐Lopes, Gabriel Alves Marconi, Isabela Nachtigall Lazzarotto, Ângelo Piato, Ana Paula Herrmann, María Elisa Calcagnotto",
-      "venue": "Journal of Hazardous Materials",
+      "title": "Neurological effects induced by micro- and nanoplastics in fish: A systematic review and meta-analysis.",
+      "authors": "Klippel Zanona Q, Gallas-Lopes M, Alves Marconi G, Nachtigall Lazzarotto I, Piato A, Herrmann AP, Calcagnotto ME.",
+      "venue": "J Hazard Mater",
       "url": "https://doi.org/10.1016/j.jhazmat.2025.140271",
       "doi": "10.1016/j.jhazmat.2025.140271"
     },
@@ -486,12 +398,12 @@
       "doi": "10.1101/2025.06.07.658168"
     },
     {
-      "id": "https://openalex.org/W4410755519",
+      "id": "crossref:10.1038/s41684-025-01548-x",
       "date": "2025-05-26",
       "year": 2025,
       "type": "Journal article",
       "title": "Housing and husbandry factors affecting zebrafish novel tank test responses: a global multi-laboratory study",
-      "authors": "Courtney Hillman, Barbara Dotto Fontana, Tamara G. Amstislavskaya, Maria A. Gorbunova, Stefani Altenhofen, Karissa Barthelson, Leonardo M. Bastos, João V Borba, Carla Denise Bonan, Caroline H. Brennan, Amaury Farías-Cea, Austin H. Cooper, Jamie Corcoran, Eduardo Ronconi Dondossola, Luis M Martinez-Duran, Matheus Gallas‐Lopes, David S. Galstyan, Ella O. Garcia, Ewan Gerken, Robert Hindges, Justin W. Kenney, Maxim A. Kleshchev, Tatiana O. Kolesnikova, Adele Leggieri, Sergey L. Khatsko, Michael T. Lardelli, Guilherme Lodetti, Giulia Lombardelli, Ana Carolina Luchiari, Stefani M Portela, Violeta Medan, Lirane M. Moutinho, Evgeny V. Nekhoroshev, Bárbara Dutra Petersen, Maureen L. Petrunich-Rutherford, Ângelo Piato, Maurizio Porfiri, Emily Read, Cássio M Resmim, Eduardo Pacheco Rico, Denis Broock Rosemberg, Murilo S. de Abreu, Catia A Salazar, Thailana Stahlhofer-Buss, Júlia Robert de Sousa Teixeira, Ana Maria Valentim, Alexander V. Zhdanov, Patricio Iturriaga‐Vásquez, Xian Wang, Ryan Y. Wong, Allan V. Kalueff, Matthew O. Parker",
+      "authors": "Courtney Hillman, Barbara D. Fontana, Tamara G. Amstislavskaya, Maria A. Gorbunova, Stefani Altenhofen, Karissa Barthelson, Leonardo M. Bastos, João V. Borba, Carla D. Bonan, Caroline H. Brennan, Amaury Farías-Cea, Austin Cooper, Jamie Corcoran, Eduardo R. Dondossola, Luis M. Martinez-Duran, Matheus Gallas-Lopes, David S. Galstyan, Ella O. Garcia, Ewan Gerken, Robert Hindges, Justin W. Kenney, Maxim A. Kleshchev, Tatiana O. Kolesnikova, Adele Leggieri, Sergey L. Khatsko, Michael Lardelli, Guilherme Lodetti, Giulia Lombardelli, Ana C. Luchiari, Stefani M. Portela, Violeta Medan, Lirane M. Moutinho, Evgeny V. Nekhoroshev, Barbara D. Petersen, Maureen L. Petrunich-Rutherford, Angelo Piato, Maurizio Porfiri, Emily Read, Cássio M. Resmim, Eduardo P. Rico, Denis B. Rosemberg, Murilo S. de Abreu, Catia A. Salazar, Thailana Stahlhofer-Buss, Júlia R. Teixeira, Ana M. Valentim, Alexander V. Zhdanov, Patricio Iturriaga-Vásquez, Xian Wang, Ryan Y. Wong, Allan V. Kalueff, Matthew O. Parker",
       "venue": "Lab Animal",
       "url": "https://doi.org/10.1038/s41684-025-01548-x",
       "doi": "10.1038/s41684-025-01548-x"
@@ -508,15 +420,15 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W4409179041",
+      "id": "crossref:10.1101/2025.04.02.645026",
       "date": "2025-04-03",
       "year": 2025,
       "type": "Preprint",
       "title": "Estimating the replicability of Brazilian biomedical science",
-      "authors": "Olavo B. Amaral, Clarissa F. D. Carneiro, Kleber Neves, Ana Paula Wasilewska‐Sampaio, Bruna Valério‐Gomes, Mariana Boechat de Abreu, Pedro Batista Tan, Gabriel Paz Souza Mota, Ricardo Netto Goulart, Nathalia Raquel de Souza Fernandes, João Neto Cruz Linhares, A. M. G. Ibelli, Adriano Silva Sebollela, Adriano Defini Andricopulo, Adryano Augustto Valladão de Carvalho, Airton Pereira e Silva, A. Souza, Aryelle Almeida Lima, Alessandra Mara de Sousa, Alexander Birbrair, Alexandre Urban Borbely, Ana Manuel Dantas Machado, Alinne C. Costa, Aliny Pereira de Vasconcelos, Alvaro Henrique Bernardo de Lima Silva, Amanda de Souza, Ana Paula Herrmann, Ana Paula, Ana Carolina Caetano Nunes, Ana Maria de Lauro Castrucci, Ana Paula, Ana Paula Farias Waltrick, André Gustavo Ferreira Macedo, André S. Mecawi, Andrelson W. Rinaldi, Andrés Delgado Cañedo, Anna Paula Perin Vidigal, Anna Paula Marçal, Antonio Martins Monteiro, Beatriz G. S. Rocha, Bianca Cruz Pachane, Brenda da Silva Andrade, Bruna Carla Casali, Bruno Popik, Camila Pasquini de Souza, Camila da Silva dos Santos, Camilla M. Gonçalves, Camilla Ribeiro Barroso do Nascimento, C Veríssimo, Carlos Eduardo Neves Girardi, Carmen Penido, Carolina Batista, Carolina Saibro Girardi, Carolina da S. G. Pedrosa, Carolina Panis, Caroline C. Picoli, Cristiane Regina Guerino Furini, Daniel Sturza Lucas Caetano, Daniel Pens Gelain, Daniela Costa Silva, Daniele Cristina de Aguiar, Débora Aguirre Gonçalves, Débora Santos da Silva, Demétrius A. M. Araújo, Deoclécio Alves Chianca, Dilza Balteiro Pereira de Campos, Eduarda Godfried Nachtigall, Eloiza Lopes Lira Tanabe, Érika Seki Kioshima, Fábio Rodrigues Ferreira Seiva, Fábio A. Mendes, Fabio Jorge Moreira da Silva, Fabrício A. Moreira, Felipe Vanz, Felipe Saceanu Leser, Fernanda M. Ferrão, Fernanda Nogueira Lotz, Fernanda Cacilda Santos Silva, Flávia Fonseca Bloise, Flávia Regina Souza Lima, Flávio Alves Lara, Franciana Aparecida Volpato Bellaver, Francieli Moro Stefanello, Francisca N. de Luna Vitorino, Francisco Noé da Fonseca, Gabriel Vasata Furtado, Gilda Angela Neves, Giovanna Zanetti, Giulia Scarcella Cancelliero, Graziéle Fernanda Deriggi Pisani, Guilherme Curi Aiub Casagrande, Gustavo Roberto Villas Boas, Heitor Roque Oliveira Alvez da Cruz, Helena L. Borges, Heloísa Sobreiro Selistre-de-Araújo, Helvécio Cardoso Corrêa Póvoa, Hilana dos Santos Sena Brunel, Hugo Bayer, Igor L. Baptista, Isabel Werle",
-      "venue": "eLife",
-      "url": "https://doi.org/10.7554/elife.111001",
-      "doi": "10.7554/elife.111001"
+      "authors": "Olavo Bohrer Amaral, Clarissa Franca Dias Carneiro, Kleber Neves, Ana Paula Wasilewska Sampaio, Bruna Valerio Gomes, Mariana Boechat de Abreu, Pedro Batista Tan, Gabriel Paz Souza Mota, Ricardo Netto Goulart, Nathalia Raquel de Souza Fernandes, Jimmy Hayden Linhares, Adriana Mercia Guaratini Ibelli, Adriano Sebollela, Adriano Defini Andricopulo, Adryano Augustto Valladao de Carvalho, Airton Pereira e Silva, Alana Silva Oliveira Souza, Alessandra Catarina Chagas de Lima, Alessandra Mara de Sousa, Alexander Birbrair, Alexandre Urban Borbely, Aline Maria Machado, Alinne do Carmo Costa, Aliny Pereira de Vasconcelos, Alvaro Henrique Bernardo de Lima Silva, Amanda de Souza, Ana Paula Herrmann, Ana Paula Almeida Bastos, Ana Carolina Caetano Nunes, Ana Maria de Lauro Castrucci, Ana Beatriz Rezende Paula, Ana Paula Farias Waltrick, Andre Gustavo Ferreira de Macedo, Andre Souza Mecawi, Andrelson Wellington Rinaldi, Andres Delgado Canedo, Anna Paula Perin Vidigal, Anna Paula Marcal, Antonio Martins Monteiro, Beatriz Goncalves Silva Rocha, Bianca Cruz Pachane, Brenda da Silva Andrade, Bruna Carla Casali, Bruno Popik, Camila Pasquini de Souza, Camila da Silva dos Santos, Camilla Mendes Goncalves, Camilla Ribeiro Barroso do Nascimento, Carla Pires Verissimo, Carlos Eduardo Neves Girardi, Carmen Penido, Carolina Batista, Carolina Saibro-Girardi, Carolina da Silva Gouveia Pedrosa, Carolina Panis, Caroline de Carvalho Picoli, Cristiane Regina Guerino Furini, Daniel Sturza Lucas Caetano, Daniel Pens Gelain, Daniela Costa Silva, Daniele Cristina de Aguiar, Debora Aguirre Goncalves, Debora Santos da Silva, Demetrius Antonio Machado De Araujo, Deoclecio Alves Chianca Junior, Dilza Balteiro Pereira de Campos, Eduarda Godfried Nachtigall, Eloiza Lopes Lira Tanabe, Erika Seki Kioshima, Fabio Rodrigues Ferreira Seiva, Fabio de Almeida Mendes, Fabio Jorge Moreira da Silva, Fabricio de Araujo Moreira, Felipe Vanz, Felipe Saceanu Leser, Fernanda Magalhaes Ferrao, Fernanda Nogueira Lotz, Fernanda Cacilda dos Santos Silva, Flavia Fonseca Bloise, Flavia Regina Souza Lima, Flavio Alves Lara, Franciana Aparecida Volpato, Francieli Moro Stefanello, Francisca Nathalia de Luna Vitorino, Francisco Noe Fonseca, Gabriel Vasata Furtado, Gilda Angela Neves, Giovanna Zanetti, Giulia Scarcella Cancelliero, Graziele Fernanda Deriggi Pisani, Guilherme Curi Aiub Casagrande, Gustavo Roberto Villas-Boas, Heitor Roque Oliveira Alvez da Cruz, Helena Lobo Borges, Heloisa Sobreiro Selistre De Araujo, Helvecio Cardoso Correa Povoa, Hilana dos Santos Sena Brunel, Hugo Bayer, Igor Luchini Baptista, Isabel Werle, Isabela Aparecida Divino, Isabela Alcantara Barretto Araujo Jardim, Janaina Menezes Zanoveli, Jane de Oliveira Peixoto, Jaqueline de Carvalho Rinaldi, Jeane Bachi Ferreira, Jeferson Luis Franco, Jeronimo Marteleto Nunes Rugani, Joao Victor Roza Cruz, Jociane de Carvalho Myskiw, Jorge Alberto Quillfeldt, Jose Marcos Janeiro Pereira da Costa, Julia Helena Oliveira de Barros, Julia Mello Barros, Julia Pinheiro Chagas da Cunha, Julia Grigorini Mori Ayub, Julia Dummer Rodrigues de Freitas, Juliana Nunes Roson, Karen Steponavicius Cruz Borbely, Karina Dutra Asensi, Karina Barbosa de Queiroz, Karoline dos Santos Rodrigues, Kellyne de Castro Vieira, Ketlyn Talise Knak Guerra, Keyla Silva Nobre Pires, Lays Adrianne Mendonca Trajano-Silva, Leandro Jose Bertoglio, Leonardo Vinicius Monteiro de Assis, Leticia Miranda Santos Lery, Leticia Menezes Vasconcelos, Leticia de Oliveira Marinho da Silva, Lorena de O Fernandes-Siqueira, Lucas De Oliveira Alvares, Lucas Henrique de Melo Falcione, Lucas dos Santos da Silva, Lucas Gabriel Vieira, Lucianne Fragel Madeira, Luis Eduardo Duarte Nunes, Luiz Gustavo de Almeida Chuffa, Luiza Marques Prates Behrens, Marcos Vinicius Esteca, Maria Sueli Soares Felipe, Maria Nathalia Moraes, Maria Luiza Saraiva-Pereira, Mariana Souza da Silveira, Mariana Saldanha Viegas Duarte, Marimelia A Porcionatto, Marisa Salvi, Maryana Albino Clavero, Mateus Lobato Ferreira, Matheus Gallas-Lopes, Matheus Alves de Moura, Mauro Cesar Isoldi, Mayara Terra Villela Vieira Mundim, Michael Andrades, Micheline Freire Donato, Milena Piaia Barboza, Miliane Martins de Andrade Fagundes, Miriane Avelino Silva, Monica Correa Ledur, Morgana Duarte da Silva, Munira Muhammad Abdel Baqui, Mychelle Pacheco de Souza, Natalia Lopes Pontes Povoa Iorio, Natalia Karla Bellini, Nathalia Stark Pedra, Nauana Somensi, Nicia Pedreira Soares, Nicolly Maria Payva Nunes, Nivea Ferreira Silva, Pablinny Moreira Galdino de Carvalho, Paola Alejandra Cappelletti, Patricia Pestana Garcez, Patricia Rocha Martins, Patricia Kellen Martins Oliveira Brito, Paulo Roberto Moreira Lauar, Priscila Nicolicht-Amorim, Rafael Chitolina, Raiana Andrade Quintanilha Barbosa, Raul Alexander Gonzales Cordova, Regina Coeli Dos Santos Goldenberg, Rejane Giacomelli Tavares, Renata de Freitas Saito, Renata Krogh, Roberto Andreatini, Roberto Farina Almeida, Rodrigo Cunha Alvim de Menezes, Rodrigo Rorato, Roger Chammas, Rosangela Vieira de Andrade, Roselia Maria Spanevello, Rosiane Andrade Costa, Rubens Lima do Monte-Neto, Sabrina Alves dos Reis, Scheila Iria Kraus, Silvana Chedraoui Silva, Simone Michelan-Duarte, Stevens Kastrup Rehen, Sylvana Izaura Salyba Rendeiro de Noronha, Tania Maria Ortiga-Carvalho, Tanira da Silveira Prieto, Tatiane Renata Fagundes, Thabatta Karollynne Estevam Nakamura, Thadeu Estevam Moreira Maramaldo Costa, Tharcisio Citrangulo Tortelli, Thays Barboza da Luz, Thiago Aparecido da Silva, Tiago Goss Dos Santos, Vanessa Beijamini, Victoria Regina de Siqueira Monteiro, Vinicius Alexandre Wippel, Viviane Medeiros Oliveira Valenca, Wanessa Fernanda Altei",
+      "venue": "",
+      "url": "https://doi.org/10.1101/2025.04.02.645026",
+      "doi": "10.1101/2025.04.02.645026"
     },
     {
       "id": "osf:shf24",
@@ -563,13 +475,13 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W4406441098",
+      "id": "crossref:10.1101/2025.01.14.633001",
       "date": "2025-01-16",
       "year": 2025,
       "type": "Preprint",
       "title": "Linalool and trans -nerolidol prevent pentylenetetrazole-induced seizures in adult zebrafish",
-      "authors": "Adhemar Lourenço Da Silva, Leonardo M. Bastos, Matheus Gallas‐Lopes, Rafael Chitolina, Carlos G. Reis, Domingos Sávio Nunes, Elaine Elisabetsky, Ana Paula Herrmann, María Elisa Calcagnotto, Ângelo Piato",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "authors": "Amanda L. Silva, Leonardo M. Bastos, Matheus Gallas-Lopes, Rafael Chitolina, Carlos G. Reis, Domingos Sávio Nunes, Elaine Elisabetsky, Ana P. Herrmann, Maria Elisa Calcagnotto, Angelo Piato",
+      "venue": "",
       "url": "https://doi.org/10.1101/2025.01.14.633001",
       "doi": "10.1101/2025.01.14.633001"
     },
@@ -583,17 +495,6 @@
       "venue": "Open Science Framework",
       "url": "https://osf.io/x95w6/",
       "doi": ""
-    },
-    {
-      "id": "https://openalex.org/W7203446194",
-      "date": "2025-01-01",
-      "year": 2025,
-      "type": "Data / code",
-      "title": "Panorama of Preclinical Systematic Reviews Conducted by Researchers in Brazil – Data Extraction Materials Registration",
-      "authors": "Matheus Gallas‐Lopes, Bruno Dutra Arbo, Daniel Alves Rosa, Dagobert Müller, Gabriel Zurchimitten, Giulia Scarcella Cancelliero, Matheus Marcon, Pedro Lucas Neves Iozzo Campos, A. Pimenta Alves, Ana P. Herrmann, Mariana Abreu",
-      "venue": "",
-      "url": "https://doi.org/10.17605/osf.io/gxskc",
-      "doi": "10.17605/osf.io/gxskc"
     },
     {
       "id": "crossref:10.21203/rs.3.rs-4849877/v1",
@@ -651,13 +552,13 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W4400378600",
+      "id": "crossref:10.1101/2024.07.02.601732",
       "date": "2024-07-04",
       "year": 2024,
       "type": "Preprint",
       "title": "EPILEPTOGENESIS INHIBITS THE CIRCADIAN CLOCK AND RESHAPES THE DIURNAL TRANSCRIPTOMIC RHYTHMICITY IN THE MOUSE HIPPOCAMPUS",
-      "authors": "Radharani Benvenutti, Danielle do Carmo Ferreira Bruno, Matheus Gallas‐Lopes, Morten Trillingsgaard Venø, Estela M. Bruxel, Tammy Strickland, Arielle Ramsook, Aditi Wadgaonkar, Yiyue Jiang, Amaya Sanz‐Rodriguez, Lasse Sinkkonen, Marina K. M. Alvim, Clarissa Lin Yasuda, Fábio Rogério, Fernando Cendes, David Clifford Henshall, Annie M. Curtis, Katja Kobow, Íscia Lopes‐Cendes, Cristina Ruedell Reschke",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "authors": "Radharani Benvenutti, Danielle C. F. Bruno, Matheus Gallas-Lopes, Morten T. Venø, Estela Maria Bruxel, Tammy Strickland, Arielle Ramsook, Aditi Wadgaonkar, Yiyue Jiang, Amaya Sanz-Rodriguez, Lasse Sinkkonen, Marina K.M. Alvim, Clarissa L. Yasuda, Fabio Rogerio, Fernando Cendes, David C. Henshall, Annie M. Curtis, Katja Kobow, Iscia Lopes-Cendes, Cristina R. Reschke",
+      "venue": "",
       "url": "https://doi.org/10.1101/2024.07.02.601732",
       "doi": "10.1101/2024.07.02.601732"
     },
@@ -673,13 +574,13 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W4399957156",
+      "id": "epmc:38925284",
       "date": "2024-06-24",
       "year": 2024,
       "type": "Journal article",
-      "title": "Evaluation of behavioral and neurochemical changes induced by carbofuran in zebrafish (Danio rerio)",
-      "authors": "Giovana R. Oliveira, Matheus Gallas‐Lopes, Rafael Chitolina, Leonardo M. Bastos, Stefani M Portela, Thailana Stahlhofer-Buss, Darlan Gusso, Rosane Gomez, Ângela Terezinha de Souza Wyse, Ana Paula Herrmann, Ângelo Piato",
-      "venue": "Comparative Biochemistry and Physiology Part C Toxicology & Pharmacology",
+      "title": "Evaluation of behavioral and neurochemical changes induced by carbofuran in zebrafish (Danio rerio).",
+      "authors": "Oliveira GR, Gallas-Lopes M, Chitolina R, Bastos LM, Portela SM, Stahlhofer-Buss T, Gusso D, Gomez R, Wyse ATS, Herrmann AP, Piato A.",
+      "venue": "Comp Biochem Physiol C Toxicol Pharmacol",
       "url": "https://doi.org/10.1016/j.cbpc.2024.109969",
       "doi": "10.1016/j.cbpc.2024.109969"
     },
@@ -717,12 +618,12 @@
       "doi": "10.1101/2024.01.30.578041"
     },
     {
-      "id": "https://openalex.org/W4389099737",
+      "id": "crossref:10.1038/s41684-023-01288-w",
       "date": "2023-11-28",
       "year": 2023,
       "type": "Journal article",
       "title": "A systematic review of the impact of environmental enrichment in zebrafish",
-      "authors": "Matheus Gallas‐Lopes, Radharani Benvenutti, Nayne I. Z. Donzelli, Matheus Marcon",
+      "authors": "Matheus Gallas-Lopes, Radharani Benvenutti, Nayne I. Z. Donzelli, Matheus Marcon",
       "venue": "Lab Animal",
       "url": "https://doi.org/10.1038/s41684-023-01288-w",
       "doi": "10.1038/s41684-023-01288-w"
@@ -750,35 +651,35 @@
       "doi": "10.1016/j.eplepsyres.2023.107236"
     },
     {
-      "id": "https://openalex.org/W4387904464",
+      "id": "epmc:37875532",
       "date": "2023-10-24",
       "year": 2023,
       "type": "Journal article",
-      "title": "Neurobehavioral effects of fungicides in zebrafish: a systematic review and meta-analysis",
-      "authors": "Carlos G. Reis, Leonardo M. Bastos, Rafael Chitolina, Matheus Gallas‐Lopes, Querusche Klippel Zanona, Sofia Z. Becker, Ana Paula Herrmann, Ângelo Piato",
-      "venue": "Scientific Reports",
+      "title": "Neurobehavioral effects of fungicides in zebrafish: a systematic review and meta-analysis.",
+      "authors": "Reis CG, Bastos LM, Chitolina R, Gallas-Lopes M, Zanona QK, Becker SZ, Herrmann AP, Piato A.",
+      "venue": "Sci Rep",
       "url": "https://doi.org/10.1038/s41598-023-45350-6",
       "doi": "10.1038/s41598-023-45350-6"
     },
     {
-      "id": "https://openalex.org/W4386740896",
+      "id": "crossref:10.1038/s41684-023-01239-5",
       "date": "2023-09-14",
       "year": 2023,
       "type": "Journal article",
       "title": "Systematic review and meta-analysis of 10 years of unpredictable chronic stress in zebrafish",
-      "authors": "Matheus Gallas‐Lopes, Leonardo M. Bastos, Radharani Benvenutti, Alana Castro Panzenhagen, Ângelo Piato, Ana Paula Herrmann",
+      "authors": "Matheus Gallas-Lopes, Leonardo M. Bastos, Radharani Benvenutti, Alana C. Panzenhagen, Angelo Piato, Ana P. Herrmann",
       "venue": "Lab Animal",
       "url": "https://doi.org/10.1038/s41684-023-01239-5",
       "doi": "10.1038/s41684-023-01239-5"
     },
     {
-      "id": "https://openalex.org/W4382363324",
+      "id": "crossref:10.1101/2023.06.26.546569",
       "date": "2023-06-28",
       "year": 2023,
       "type": "Preprint",
       "title": "Chemically-induced epileptic seizures in zebrafish: a systematic review",
-      "authors": "Rafael Chitolina, Matheus Gallas‐Lopes, Carlos G. Reis, Radharani Benvenutti, Thailana Stahlhofer-Buss, María Elisa Calcagnotto, Ana Paula Herrmann, Ângelo Piato",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "authors": "Rafael Chitolina, Matheus Gallas-Lopes, Carlos G. Reis, Radharani Benvenutti, Thailana Stahlhofer-Buss, Maria Elisa Calcagnotto, Ana P. Herrmann, Angelo Piato",
+      "venue": "",
       "url": "https://doi.org/10.1101/2023.06.26.546569",
       "doi": "10.1101/2023.06.26.546569"
     },
@@ -794,12 +695,12 @@
       "doi": "10.1101/2023.06.06.543927"
     },
     {
-      "id": "https://openalex.org/W4415358497",
+      "id": "crossref:10.17504/protocols.io.j8nlkwz7wl5r/v1",
       "date": "2023-05-23",
       "year": 2023,
       "type": "Protocol",
       "title": "Measuring shoal cohesion from video frames in ImageJ using the Interfish Distance plugin v1",
-      "authors": "Matheus Gallas‐Lopes, Dagobert Müller, Amanda Patelli Alves, Ângelo Piato, Ana Paula Herrmann",
+      "authors": "Matheus Gallas-Lopes, Daniela Varisco Müller, Amanda Patelli Alves, Angelo Piato, Ana P Herrmann",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.j8nlkwz7wl5r/v1",
       "doi": "10.17504/protocols.io.j8nlkwz7wl5r/v1"
@@ -816,12 +717,12 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W4385413323",
+      "id": "crossref:10.17504/protocols.io.5qpvor4o7v4o/v1",
       "date": "2023-03-29",
       "year": 2023,
       "type": "Protocol",
       "title": "Assessment of prepulse inhibition (PPI) of the acoustic startle reflex in rodents v1",
-      "authors": "Franciele Kich Giongo, Matheus Gallas‐Lopes, Ana P Herrmann",
+      "authors": "Franciele Kich Giongo, Matheus Gallas-Lopes, Ana P Herrmann",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.5qpvor4o7v4o/v1",
       "doi": "10.17504/protocols.io.5qpvor4o7v4o/v1"
@@ -871,35 +772,35 @@
       "doi": "10.1101/2022.12.12.520151"
     },
     {
-      "id": "https://openalex.org/W4286219984",
+      "id": "epmc:35852770",
       "date": "2022-07-19",
       "year": 2022,
       "type": "Journal article",
-      "title": "Non-micronized and micronized curcumin do not prevent the behavioral and neurochemical effects induced by acute stress in zebrafish",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Radharani Benvenutti, Matheus Marcon, Amanda M. Linazzi, Gean Pablo S. Aguiar, Ana Paula Herrmann, José Vladimir de Oliveira, Anna Maria Siebel, Ângelo Piato",
-      "venue": "Pharmacological Reports",
+      "title": "Non-micronized and micronized curcumin do not prevent the behavioral and neurochemical effects induced by acute stress in zebrafish.",
+      "authors": "Sachett A, Gallas-Lopes M, Benvenutti R, Marcon M, Linazzi AM, Aguiar GPS, Herrmann AP, Oliveira JV, Siebel AM, Piato A.",
+      "venue": "Pharmacol Rep",
       "url": "https://doi.org/10.1007/s43440-022-00389-6",
       "doi": "10.1007/s43440-022-00389-6"
     },
     {
-      "id": "https://openalex.org/W4285393234",
+      "id": "crossref:10.1111/ejn.15771",
       "date": "2022-07-18",
       "year": 2022,
       "type": "Journal article",
       "title": "What do male and female zebrafish prefer? Directional and colour preference in maze tasks",
-      "authors": "Matheus Marcon, Radharani Benvenutti, Matheus Gallas‐Lopes, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Matheus Marcon, Radharani Benvenutti, Matheus Gallas‐Lopes, Ana Paula Herrmann, Angelo Piato",
       "venue": "European Journal of Neuroscience",
       "url": "https://doi.org/10.1111/ejn.15771",
       "doi": "10.1111/ejn.15771"
     },
     {
-      "id": "https://openalex.org/W4280592113",
+      "id": "epmc:35536434",
       "date": "2022-05-10",
       "year": 2022,
       "type": "Journal article",
-      "title": "Micronized Curcumin Causes Hyperlocomotion in Zebrafish Larvae",
-      "authors": "Adrieli Sachett, Radharani Benvenutti, Carlos G. Reis, Matheus Gallas‐Lopes, Leonardo M. Bastos, Gean Pablo S. Aguiar, Ana Paula Herrmann, José Vladimir de Oliveira, Anna Maria Siebel, Ângelo Piato",
-      "venue": "Neurochemical Research",
+      "title": "Micronized Curcumin Causes Hyperlocomotion in Zebrafish Larvae.",
+      "authors": "Sachett A, Benvenutti R, Reis CG, Gallas-Lopes M, Bastos LM, Aguiar GPS, Herrmann AP, Oliveira JV, Siebel AM, Piato A.",
+      "venue": "Neurochem Res",
       "url": "https://doi.org/10.1007/s11064-022-03618-9",
       "doi": "10.1007/s11064-022-03618-9"
     },
@@ -992,12 +893,12 @@
       "doi": "10.17504/protocols.io.bx8tprwn"
     },
     {
-      "id": "https://openalex.org/W3196305610",
+      "id": "crossref:10.1002/jnr.24948",
       "date": "2021-09-08",
       "year": 2021,
       "type": "Journal article",
-      "title": "How do zebrafish (Danio rerio) respond to MK‐801 and amphetamine? Relevance for assessing schizophrenia‐related endophenotypes in alternative model organisms",
-      "authors": "Radharani Benvenutti, Matheus Gallas‐Lopes, Adrieli Sachett, Matheus Marcon, Nathan Ryzewski Strogulski, Carlos G. Reis, Rafael Chitolina, Ângelo Piato, Ana Paula Herrmann",
+      "title": "How do zebrafish ( Danio rerio ) respond to MK‐801 and amphetamine? Relevance for assessing schizophrenia‐related endophenotypes in alternative model organisms",
+      "authors": "Radharani Benvenutti, Matheus Gallas‐Lopes, Adrieli Sachett, Matheus Marcon, Nathan Ryzewski Strogulski, Carlos Guilherme Reis, Rafael Chitolina, Angelo Piato, Ana Paula Herrmann",
       "venue": "Journal of Neuroscience Research",
       "url": "https://doi.org/10.1002/jnr.24948",
       "doi": "10.1002/jnr.24948"
@@ -1047,67 +948,67 @@
       "doi": ""
     },
     {
-      "id": "https://openalex.org/W4249874820",
+      "id": "crossref:10.17504/protocols.io.btqrnmv6",
       "date": "2021-03-28",
       "year": 2021,
       "type": "Protocol",
       "title": "Antioxidant activity by FRAP assay: in vitro protocol v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Greicy M. M. Conterato, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Greicy M M Conterato, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.btqrnmv6",
       "doi": "10.17504/protocols.io.btqrnmv6"
     },
     {
-      "id": "https://openalex.org/W3170311929",
+      "id": "crossref:10.17504/protocols.io.btjdnki6",
       "date": "2021-03-22",
       "year": 2021,
       "type": "Protocol",
       "title": "Antioxidant activity by Deoxyribose assay: in vitroprotocol v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Greicy M. M. Conterato, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Greicy M M Conterato, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.btjdnki6",
       "doi": "10.17504/protocols.io.btjdnki6"
     },
     {
-      "id": "https://openalex.org/W3166736548",
-      "date": "2021-03-13",
-      "year": 2021,
-      "type": "Protocol",
-      "title": "Antioxidant activity by DPPH assay: in vitro protocol v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Ana Paula Herrmann, Ângelo Piato, Greicy M. M. Conterato",
-      "venue": "",
-      "url": "https://doi.org/10.17504/protocols.io.btbpnimn",
-      "doi": "10.17504/protocols.io.btbpnimn"
-    },
-    {
-      "id": "https://openalex.org/W3181252742",
+      "id": "crossref:10.17504/protocols.io.btaynifw",
       "date": "2021-03-13",
       "year": 2021,
       "type": "Protocol",
       "title": "Antioxidant activity by reduced glutathione (GSH) assay: in vitro protocol v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Greicy M. M. Conterato, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Greicy M M Conterato, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.btaynifw",
       "doi": "10.17504/protocols.io.btaynifw"
     },
     {
-      "id": "https://openalex.org/W3183082844",
+      "id": "crossref:10.17504/protocols.io.btbpnimn",
+      "date": "2021-03-13",
+      "year": 2021,
+      "type": "Protocol",
+      "title": "Antioxidant activity by DPPH assay: in vitro protocol v1",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Ana P Herrmann, Angelo Piato, Greicy M M Conterato",
+      "venue": "",
+      "url": "https://doi.org/10.17504/protocols.io.btbpnimn",
+      "doi": "10.17504/protocols.io.btbpnimn"
+    },
+    {
+      "id": "crossref:10.17504/protocols.io.bsuuneww",
       "date": "2021-02-28",
       "year": 2021,
       "type": "Protocol",
       "title": "Glutathione reductase (GR) activity assessment for zebrafish brain tissue v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Greicy M. M. Conterato, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Greicy M M Conterato, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.bsuuneww",
       "doi": "10.17504/protocols.io.bsuuneww"
     },
     {
-      "id": "https://openalex.org/W3173132597",
+      "id": "crossref:10.17504/protocols.io.bsujneun",
       "date": "2021-02-27",
       "year": 2021,
       "type": "Protocol",
       "title": "Glutathione peroxidase (GPx) activity assessment for zebrafish brain tissue v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Greicy M. M. Conterato, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Greicy M M Conterato, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.bsujneun",
       "doi": "10.17504/protocols.io.bsujneun"
@@ -1124,34 +1025,34 @@
       "doi": "10.17504/protocols.io.bjrkkm4w"
     },
     {
-      "id": "https://openalex.org/W3088716505",
+      "id": "crossref:10.17504/protocols.io.bjp8kmrw",
       "date": "2020-08-13",
       "year": 2020,
       "type": "Protocol",
       "title": "Quantification ofthiobarbituric acid reactive species (TBARS) optimized for zebrafish brain tissue v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Greicy M. M. Conterato, Radharani Benvenutti, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Greicy M M Conterato, Radharani Benvenutti, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.bjp8kmrw",
       "doi": "10.17504/protocols.io.bjp8kmrw"
     },
     {
-      "id": "https://openalex.org/W3088844941",
+      "id": "crossref:10.17504/protocols.io.bjnfkmbn",
       "date": "2020-08-12",
       "year": 2020,
       "type": "Protocol",
       "title": "Protein quantification protocol optimized for zebrafish brain tissue (Bradford method) v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Greicy M. M. Conterato, Radharani Benvenutti, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Greicy M M Conterato, Radharani Benvenutti, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.bjnfkmbn",
       "doi": "10.17504/protocols.io.bjnfkmbn"
     },
     {
-      "id": "https://openalex.org/W3084988166",
+      "id": "crossref:10.17504/protocols.io.bjkdkks6",
       "date": "2020-08-11",
       "year": 2020,
       "type": "Protocol",
       "title": "How to prepare zebrafish brain tissue samples for biochemical assays v1",
-      "authors": "Adrieli Sachett, Matheus Gallas‐Lopes, Radharani Benvenutti, Greicy M. M. Conterato, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Adrieli Sachett, Matheus Gallas-Lopes, Radharani Benvenutti, Greicy M M Conterato, Ana P Herrmann, Angelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.bjkdkks6",
       "doi": "10.17504/protocols.io.bjkdkks6"
@@ -1168,35 +1069,24 @@
       "doi": "10.1101/2020.08.03.234567"
     },
     {
-      "id": "https://openalex.org/W3044188155",
+      "id": "crossref:10.1590/2237-6089-2018-0027",
       "date": "2020-06-01",
       "year": 2020,
       "type": "Journal article",
       "title": "Corticotropin-releasing factor receptor signaling and modulation: implications for stress response and resilience",
-      "authors": "Mailton Vasconcelos, Dirson João Stein, Matheus Gallas‐Lopes, Luane Jandira Bueno Landau, Rosa M. M. de Almeida",
+      "authors": "Mailton Vasconcelos, Dirson J. Stein, Matheus Gallas-Lopes, Luane Landau, Rosa Maria M. de Almeida",
       "venue": "Trends in Psychiatry and Psychotherapy",
       "url": "https://doi.org/10.1590/2237-6089-2018-0027",
       "doi": "10.1590/2237-6089-2018-0027"
     },
     {
-      "id": "https://openalex.org/W3027634979",
-      "date": "2020-04-01",
-      "year": 2020,
-      "type": "Journal article",
-      "title": "SCHIZOPHRENIA IN A FISH: EFFECTS OF NMDA ANTAGONISM ON LOCOMOTOR BEHAVIOR AND SOCIAL INTERACTION IN ZEBRAFISH",
-      "authors": "Matheus Gallas‐Lopes, Radharani Benvenutti, Adrieli Sachett, Rafael Chitolina, Carlos G. Reis, Ana Paula Herrmann, Ângelo Piato",
-      "venue": "Schizophrenia Bulletin",
-      "url": "https://doi.org/10.1093/schbul/sbaa031.096",
-      "doi": "10.1093/schbul/sbaa031.096"
-    },
-    {
-      "id": "https://openalex.org/W2979391241",
+      "id": "crossref:10.1101/784488",
       "date": "2019-10-09",
       "year": 2019,
       "type": "Preprint",
       "title": "Role of CRF receptor 1 antagonism in the bed nucleus of the stria terminalis of male rats after intermittent social defeat stress",
-      "authors": "Mailton Vasconcelos, Dirson João Stein, Matheus Gallas‐Lopes, Luane Jandira Bueno Landau, Luiza Marques Prates Behrens, Lucas Albrechet‐Souza, Klaus A. Miczek, Rosa M. M. de Almeida",
-      "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+      "authors": "Mailton Vasconcelos, Dirson J. Stein, Matheus Gallas-Lopes, Luane Landau, Luiza Behrens, Lucas Albrechet-Souza, Klaus A. Miczek, Rosa Maria M. de Almeida",
+      "venue": "",
       "url": "https://doi.org/10.1101/784488",
       "doi": "10.1101/784488"
     }
