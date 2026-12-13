@@ -1,24 +1,25 @@
 {
-  "generated_at": "2026-12-12T21:18:16.589Z",
+  "generated_at": "2026-12-13T20:39:13.782Z",
   "counts": {
-    "Journal article": 20,
-    "Preprint": 27,
+    "Journal article": 21,
+    "Data / code": 4,
+    "Preprint": 32,
     "Protocol": 16,
-    "Preregistration": 36
+    "Preregistration": 39
   },
-  "h_index": null,
-  "total_citations": null,
+  "h_index": 15,
+  "total_citations": 563,
   "by_year": {
     "2019": {
       "journals": 0,
       "preprints": 1
     },
     "2020": {
-      "journals": 1,
+      "journals": 2,
       "preprints": 1
     },
     "2021": {
-      "journals": 2,
+      "journals": 3,
       "preprints": 4
     },
     "2022": {
@@ -26,8 +27,8 @@
       "preprints": 2
     },
     "2023": {
-      "journals": 5,
-      "preprints": 3
+      "journals": 4,
+      "preprints": 4
     },
     "2024": {
       "journals": 1,
@@ -35,11 +36,11 @@
     },
     "2025": {
       "journals": 2,
-      "preprints": 6
+      "preprints": 7
     },
     "2026": {
       "journals": 4,
-      "preprints": 7
+      "preprints": 10
     }
   }
 }
