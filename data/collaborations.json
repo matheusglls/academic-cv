@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:39:13.607Z",
+  "generated_at": "2026-12-14T23:56:45.081Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -333,6 +333,12 @@
       "id": "https://openalex.org/A5028506689|strogulski",
       "openalex_id": "https://openalex.org/A5028506689",
       "name": "Nathan Ryzewski Strogulski",
+      "works": 2
+    },
+    {
+      "id": "https://openalex.org/A5024131285|amaral",
+      "openalex_id": "https://openalex.org/A5024131285",
+      "name": "Olavo Bohrer Amaral",
       "works": 2
     },
     {
@@ -2030,6 +2036,11 @@
     {
       "source": "verified:angelo|piato",
       "target": "verified:murilo|abreu",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5024131285|amaral",
       "works": 2
     },
     {
@@ -9530,6 +9541,351 @@
     {
       "source": "verified:allan|kalueff",
       "target": "verified:matthew|parker",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5084902699|neves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5076697147|sampaio",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5041094104|gomes",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5037184747|abreu",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5055690771|tan",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5103171058|mota",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5073510386|goulart",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018897701|fernandes",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5012731266|andricopulo",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5059618077|carvalho",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5041589945|silva",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5068666119|sousa",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5067988005|birbrair",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5064637389|borbely",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5034698112|vasconcelos",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5033713757|silva",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5108122198|souza",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5026887292|nunes",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018047817|castrucci",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5047111835|waltrick",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5045450377|canedo",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5055069501|vidigal",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5085779434|marcal",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5165732165|monteiro",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5077748710|pachane",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5049464713|andrade",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5090890130|casali",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5091747490|popik",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5026552100|souza",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5071300350|santos",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5165772124|nascimento",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5010678945|girardi",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5058799724|penido",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5063590265|batista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5015047182|girardi",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008237870|panis",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5028279029|furini",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5051015415|caetano",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018877036|gelain",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5047660537|silva",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5083449095|aguiar",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5034066709|goncalves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5046168954|silva",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5086702441|campos",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5087384519|nachtigall",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5031563950|tanabe",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5083398394|kioshima",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5063506446|seiva",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5077263849|silva",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008535044|vanz",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5110879044|lotz",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5048991838|bloise",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5070878593|lima",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5024591169|lara",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5037651241|stefanello",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5002684381|furtado",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5074276581|neves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5089317770|zanetti",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5116933759|cancelliero",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5015719616|pisani",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008322376|casagrande",
+      "target": "https://openalex.org/A5024131285|amaral",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5043195224|boas",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5165758747|cruz",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5032294186|araujo",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5037398733|povoa",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5073089325|brunel",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
     {
