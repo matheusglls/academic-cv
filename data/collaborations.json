@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:56:45.081Z",
+  "generated_at": "2026-12-16T01:45:15.806Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -520,6 +520,12 @@
       "id": "https://openalex.org/A5018047817|castrucci",
       "openalex_id": "https://openalex.org/A5018047817",
       "name": "Ana Maria de Lauro Castrucci",
+      "works": 1
+    },
+    {
+      "id": "https://openalex.org/A5169118231|herrmann",
+      "openalex_id": "https://openalex.org/A5169118231",
+      "name": "Ana P. Herrmann",
       "works": 1
     },
     {
@@ -1558,7 +1564,7 @@
     {
       "id": "https://openalex.org/A5009585091|portela",
       "openalex_id": "https://openalex.org/A5009585091",
-      "name": "Stefani M Portela",
+      "name": "Stéfani Malet Portela",
       "works": 1
     },
     {
@@ -23016,6 +23022,11 @@
     {
       "source": "verified:angelo|piato",
       "target": "verified:sara|hartke",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5031597903|benvenutti",
+      "target": "https://openalex.org/A5169118231|herrmann",
       "works": 1
     },
     {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:56:45.067Z",
+  "generated_at": "2026-12-16T01:45:15.797Z",
   "outputs": [
     {
       "id": "https://openalex.org/W7162772248",
@@ -381,7 +381,7 @@
       "year": 2025,
       "type": "Protocol",
       "title": "TRIzol-Based RNA Extraction in Adult Zebrafish v1",
-      "authors": "Francisco Fuentealba-Villarroel, Gabriela Otarão Rosa, Stefani M Portela, Sara Hartke, Matheus Gallas‐Lopes, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Francisco Fuentealba-Villarroel, Gabriela Otarão Rosa, Stéfani Malet Portela, Sara Hartke, Matheus Gallas‐Lopes, Ana Paula Herrmann, Ângelo Piato",
       "venue": "",
       "url": "https://doi.org/10.17504/protocols.io.4r3l21dp4g1y/v1",
       "doi": "10.17504/protocols.io.4r3l21dp4g1y/v1"
@@ -402,7 +402,7 @@
       "date": "2025-11-14T14:43:17.931501",
       "year": 2025,
       "type": "Preregistration",
-      "title": "Sleep and circadian disturbances in Dravet Syndrome: a scoping review of clinical and preclinical evidence - Study Registration",
+      "title": "Sleep and circadian disturbances in Dravet Syndrome: a systematic review of clinical and preclinical evidence - Study Registration",
       "authors": "Matheus Gallas-Lopes",
       "venue": "Open Science Framework",
       "url": "https://osf.io/c45en/",
@@ -414,7 +414,7 @@
       "year": 2025,
       "type": "Preregistration",
       "title": "Sleep and circadian disturbances in Dravet Syndrome: a scoping review of clinical and preclinical evidence - Study Registration",
-      "authors": "Radharani Benvenutti, Matheus Gallas‐Lopes, Carolann McDonald, Rachel Fitzsimons, Nicola Kehoe, Ana P. Herrmann, Susan Byrne, Norman Delanty, Cristina R. Reschke",
+      "authors": "Radharani Benvenutti, Leah M. Loughlin, Matheus Gallas‐Lopes, Carolann McDonald, Rachel Fitzsimons, Nicola Kehoe, Ana P. Herrmann, Susan Byrne, Norman Delanty, Cristina Ruedell Reschke",
       "venue": "",
       "url": "https://doi.org/10.17605/osf.io/c45en",
       "doi": "10.17605/osf.io/c45en"
@@ -513,7 +513,7 @@
       "year": 2025,
       "type": "Journal article",
       "title": "Housing and husbandry factors affecting zebrafish novel tank test responses: a global multi-laboratory study",
-      "authors": "Courtney Hillman, Barbara Dotto Fontana, Tamara G. Amstislavskaya, Maria A. Gorbunova, Stefani Altenhofen, Karissa Barthelson, Leonardo M. Bastos, João V Borba, Carla Denise Bonan, Caroline H. Brennan, Amaury Farías-Cea, Austin H. Cooper, Jamie Corcoran, Eduardo Ronconi Dondossola, Luis M Martinez-Duran, Matheus Gallas‐Lopes, David S. Galstyan, Ella O. Garcia, Ewan Gerken, Robert Hindges, Justin W. Kenney, Maxim A. Kleshchev, Tatiana O. Kolesnikova, Adele Leggieri, Sergey L. Khatsko, Michael T. Lardelli, Guilherme Lodetti, Giulia Lombardelli, Ana Carolina Luchiari, Stefani M Portela, Violeta Medan, Lirane M. Moutinho, Evgeny V. Nekhoroshev, Bárbara Dutra Petersen, Maureen L. Petrunich-Rutherford, Ângelo Piato, Maurizio Porfiri, Emily Read, Cássio M Resmim, Eduardo Pacheco Rico, Denis Broock Rosemberg, Murilo S. de Abreu, Catia A Salazar, Thailana Stahlhofer-Buss, Júlia Robert de Sousa Teixeira, Ana Maria Valentim, Alexander V. Zhdanov, Patricio Iturriaga‐Vásquez, Xian Wang, Ryan Y. Wong, Allan V. Kalueff, Matthew O. Parker",
+      "authors": "Courtney Hillman, Barbara Dotto Fontana, Tamara G. Amstislavskaya, Maria A. Gorbunova, Stefani Altenhofen, Karissa Barthelson, Leonardo M. Bastos, João V Borba, Carla Denise Bonan, Caroline H. Brennan, Amaury Farías-Cea, Austin H. Cooper, Jamie Corcoran, Eduardo Ronconi Dondossola, Luis M Martinez-Duran, Matheus Gallas‐Lopes, David S. Galstyan, Ella O. Garcia, Ewan Gerken, Robert Hindges, Justin W. Kenney, Maxim A. Kleshchev, Tatiana O. Kolesnikova, Adele Leggieri, Sergey L. Khatsko, Michael T. Lardelli, Guilherme Lodetti, Giulia Lombardelli, Ana Carolina Luchiari, Stéfani Malet Portela, Violeta Medan, Lirane M. Moutinho, Evgeny V. Nekhoroshev, Bárbara Dutra Petersen, Maureen L. Petrunich-Rutherford, Ângelo Piato, Maurizio Porfiri, Emily Read, Cássio M Resmim, Eduardo Pacheco Rico, Denis Broock Rosemberg, Murilo S. de Abreu, Catia A Salazar, Thailana Stahlhofer-Buss, Júlia Robert de Sousa Teixeira, Ana Maria Valentim, Alexander V. Zhdanov, Patricio Iturriaga‐Vásquez, Xian Wang, Ryan Y. Wong, Allan V. Kalueff, Matthew O. Parker",
       "venue": "Lab Animal",
       "url": "https://doi.org/10.1038/s41684-025-01548-x",
       "doi": "10.1038/s41684-025-01548-x"
@@ -700,7 +700,7 @@
       "year": 2024,
       "type": "Journal article",
       "title": "Evaluation of behavioral and neurochemical changes induced by carbofuran in zebrafish (Danio rerio)",
-      "authors": "Giovana R. Oliveira, Matheus Gallas‐Lopes, Rafael Chitolina, Leonardo M. Bastos, Stefani M Portela, Thailana Stahlhofer-Buss, Darlan Gusso, Rosane Gomez, Ângela Terezinha de Souza Wyse, Ana Paula Herrmann, Ângelo Piato",
+      "authors": "Giovana R. Oliveira, Matheus Gallas‐Lopes, Rafael Chitolina, Leonardo M. Bastos, Stéfani Malet Portela, Thailana Stahlhofer-Buss, Darlan Gusso, Rosane Gomez, Ângela Terezinha de Souza Wyse, Ana Paula Herrmann, Ângelo Piato",
       "venue": "Comparative Biochemistry and Physiology Part C Toxicology & Pharmacology",
       "url": "https://doi.org/10.1016/j.cbpc.2024.109969",
       "doi": "10.1016/j.cbpc.2024.109969"
