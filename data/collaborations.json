@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:06:31.243Z",
+  "generated_at": "2026-12-18T11:47:47.064Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -59,7 +59,7 @@
     {
       "id": "https://openalex.org/A5019870433|bastos",
       "openalex_id": "https://openalex.org/A5019870433",
-      "name": "Leonardo M. Bastos",
+      "name": "Leonardo Marensi Bastos",
       "works": 9
     },
     {
@@ -947,6 +947,12 @@
       "works": 1
     },
     {
+      "id": "https://openalex.org/A5037401338|ferrao",
+      "openalex_id": "https://openalex.org/A5037401338",
+      "name": "Fernanda Magalhães Ferrão",
+      "works": 1
+    },
+    {
       "id": "https://openalex.org/A5110879044|lotz",
       "openalex_id": "https://openalex.org/A5110879044",
       "name": "Fernanda Nogueira Lotz",
@@ -1122,6 +1128,12 @@
       "id": "https://openalex.org/A5135292283|hussey",
       "openalex_id": "https://openalex.org/A5135292283",
       "name": "Ian Hussey",
+      "works": 1
+    },
+    {
+      "id": "https://openalex.org/A5040547828|baptista",
+      "openalex_id": "https://openalex.org/A5040547828",
+      "name": "Igor Luchini Baptista",
       "works": 1
     },
     {
@@ -1700,6 +1712,11 @@
       "works": 10
     },
     {
+      "source": "verified:ana|herrmann",
+      "target": "verified:leonardo|bastos",
+      "works": 7
+    },
+    {
       "source": "https://openalex.org/A5038381567|piato",
       "target": "https://openalex.org/A5046645039|marcon",
       "works": 7
@@ -1712,11 +1729,6 @@
     {
       "source": "https://openalex.org/A5019385803|herrmann",
       "target": "https://openalex.org/A5046645039|marcon",
-      "works": 7
-    },
-    {
-      "source": "verified:ana|herrmann",
-      "target": "verified:leonardo|bastos",
       "works": 7
     },
     {
@@ -1815,13 +1827,8 @@
       "works": 4
     },
     {
-      "source": "verified:angelo|piato",
-      "target": "verified:carlos|reis",
-      "works": 4
-    },
-    {
       "source": "verified:ana|herrmann",
-      "target": "verified:carlos|reis",
+      "target": "verified:rafael|chitolina",
       "works": 4
     },
     {
@@ -1831,7 +1838,12 @@
     },
     {
       "source": "verified:ana|herrmann",
-      "target": "verified:rafael|chitolina",
+      "target": "verified:carlos|reis",
+      "works": 4
+    },
+    {
+      "source": "verified:angelo|piato",
+      "target": "verified:carlos|reis",
       "works": 4
     },
     {
@@ -1935,11 +1947,6 @@
       "works": 3
     },
     {
-      "source": "verified:carlos|reis",
-      "target": "verified:radharani|benvenutti",
-      "works": 3
-    },
-    {
       "source": "verified:radharani|benvenutti",
       "target": "verified:rafael|chitolina",
       "works": 3
@@ -1947,6 +1954,11 @@
     {
       "source": "verified:maria|calcagnotto",
       "target": "verified:rafael|chitolina",
+      "works": 3
+    },
+    {
+      "source": "verified:carlos|reis",
+      "target": "verified:radharani|benvenutti",
       "works": 3
     },
     {
@@ -9806,6 +9818,11 @@
     },
     {
       "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -9887,6 +9904,11 @@
     {
       "source": "https://openalex.org/A5024131285|amaral",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024131285|amaral",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -10150,6 +10172,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5084902699|neves",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5084902699|neves",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -10231,6 +10258,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5084902699|neves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5084902699|neves",
       "works": 1
     },
@@ -10490,6 +10522,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5076697147|sampaio",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5076697147|sampaio",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -10575,6 +10612,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5076697147|sampaio",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5076697147|sampaio",
       "works": 1
@@ -10825,6 +10867,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5041094104|gomes",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5041094104|gomes",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -10907,6 +10954,11 @@
     {
       "source": "https://openalex.org/A5041094104|gomes",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5041094104|gomes",
       "works": 1
     },
     {
@@ -11156,6 +11208,11 @@
     },
     {
       "source": "https://openalex.org/A5037184747|abreu",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037184747|abreu",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -11237,6 +11294,11 @@
     {
       "source": "https://openalex.org/A5037184747|abreu",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037184747|abreu",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -11480,6 +11542,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5055690771|tan",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5055690771|tan",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -11562,6 +11629,11 @@
     {
       "source": "https://openalex.org/A5055690771|tan",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5055690771|tan",
       "works": 1
     },
     {
@@ -11800,6 +11872,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5103171058|mota",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5103171058|mota",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -11881,6 +11958,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5103171058|mota",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5103171058|mota",
       "works": 1
     },
@@ -12115,6 +12197,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5073510386|goulart",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5073510386|goulart",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -12196,6 +12283,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5073510386|goulart",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5073510386|goulart",
       "works": 1
     },
@@ -12426,6 +12518,11 @@
     },
     {
       "source": "https://openalex.org/A5018897701|fernandes",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018897701|fernandes",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -12507,6 +12604,11 @@
     {
       "source": "https://openalex.org/A5018897701|fernandes",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018897701|fernandes",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -12731,6 +12833,11 @@
     },
     {
       "source": "https://openalex.org/A5012731266|andricopulo",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5012731266|andricopulo",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -12812,6 +12919,11 @@
     {
       "source": "https://openalex.org/A5012731266|andricopulo",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5012731266|andricopulo",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -13030,6 +13142,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5059618077|carvalho",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5059618077|carvalho",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -13111,6 +13228,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5059618077|carvalho",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5059618077|carvalho",
       "works": 1
     },
@@ -13322,6 +13444,11 @@
     {
       "source": "https://openalex.org/A5041589945|silva",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5041589945|silva",
       "works": 1
     },
     {
@@ -13410,6 +13537,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5041589945|silva",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5041589945|silva",
       "works": 1
@@ -13615,6 +13747,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5068666119|sousa",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5068666119|sousa",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -13696,6 +13833,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5068666119|sousa",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5068666119|sousa",
       "works": 1
     },
@@ -13900,6 +14042,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5067988005|birbrair",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5067988005|birbrair",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -13981,6 +14128,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5067988005|birbrair",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5067988005|birbrair",
       "works": 1
     },
@@ -14180,6 +14332,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5064637389|borbely",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5064637389|borbely",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -14261,6 +14418,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5064637389|borbely",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5064637389|borbely",
       "works": 1
     },
@@ -14452,6 +14614,11 @@
     {
       "source": "https://openalex.org/A5034698112|vasconcelos",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5034698112|vasconcelos",
+      "target": "https://openalex.org/A5037401338|ferrao",
       "works": 1
     },
     {
@@ -14537,6 +14704,11 @@
     {
       "source": "https://openalex.org/A5034698112|vasconcelos",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5034698112|vasconcelos",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -14726,6 +14898,11 @@
     },
     {
       "source": "https://openalex.org/A5033713757|silva",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5033713757|silva",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -14807,6 +14984,11 @@
     {
       "source": "https://openalex.org/A5033713757|silva",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5033713757|silva",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -14990,6 +15172,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5108122198|souza",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5108122198|souza",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -15071,6 +15258,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5108122198|souza",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5108122198|souza",
       "works": 1
     },
@@ -15251,6 +15443,11 @@
     },
     {
       "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -15332,6 +15529,11 @@
     {
       "source": "https://openalex.org/A5019385803|herrmann",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5019385803|herrmann",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -15506,6 +15708,11 @@
     },
     {
       "source": "https://openalex.org/A5026887292|nunes",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5026887292|nunes",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -15587,6 +15794,11 @@
     {
       "source": "https://openalex.org/A5026887292|nunes",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5026887292|nunes",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -15756,6 +15968,11 @@
     },
     {
       "source": "https://openalex.org/A5018047817|castrucci",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018047817|castrucci",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -15837,6 +16054,11 @@
     {
       "source": "https://openalex.org/A5018047817|castrucci",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018047817|castrucci",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -16000,6 +16222,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5047111835|waltrick",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5047111835|waltrick",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -16082,6 +16309,11 @@
     {
       "source": "https://openalex.org/A5047111835|waltrick",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5047111835|waltrick",
       "works": 1
     },
     {
@@ -16240,6 +16472,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5045450377|canedo",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5045450377|canedo",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -16322,6 +16559,11 @@
     {
       "source": "https://openalex.org/A5045450377|canedo",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5045450377|canedo",
       "works": 1
     },
     {
@@ -16475,6 +16717,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5055069501|vidigal",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5055069501|vidigal",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -16557,6 +16804,11 @@
     {
       "source": "https://openalex.org/A5055069501|vidigal",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5055069501|vidigal",
       "works": 1
     },
     {
@@ -16705,6 +16957,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5085779434|marcal",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5085779434|marcal",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -16786,6 +17043,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5085779434|marcal",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5085779434|marcal",
       "works": 1
     },
@@ -16930,6 +17192,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5165732165|monteiro",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5110879044|lotz",
       "target": "https://openalex.org/A5165732165|monteiro",
       "works": 1
@@ -17011,6 +17278,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5165732165|monteiro",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5165732165|monteiro",
       "works": 1
     },
@@ -17150,6 +17422,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5077748710|pachane",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5077748710|pachane",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -17231,6 +17508,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5077748710|pachane",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5077748710|pachane",
       "works": 1
     },
@@ -17365,6 +17647,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5049464713|andrade",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5049464713|andrade",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -17450,6 +17737,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5049464713|andrade",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5049464713|andrade",
       "works": 1
@@ -17575,6 +17867,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5090890130|casali",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5090890130|casali",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -17656,6 +17953,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5090890130|casali",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5090890130|casali",
       "works": 1
     },
@@ -17780,6 +18082,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5091747490|popik",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5091747490|popik",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -17861,6 +18168,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5091747490|popik",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5091747490|popik",
       "works": 1
     },
@@ -17981,6 +18293,11 @@
     },
     {
       "source": "https://openalex.org/A5026552100|souza",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5026552100|souza",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -18062,6 +18379,11 @@
     {
       "source": "https://openalex.org/A5026552100|souza",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5026552100|souza",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -18175,6 +18497,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5071300350|santos",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5071300350|santos",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -18256,6 +18583,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5071300350|santos",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5071300350|santos",
       "works": 1
     },
@@ -18361,6 +18693,11 @@
     },
     {
       "source": "https://openalex.org/A5050231817|leser",
+      "target": "https://openalex.org/A5165772124|nascimento",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
       "target": "https://openalex.org/A5165772124|nascimento",
       "works": 1
     },
@@ -18450,6 +18787,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5165772124|nascimento",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5165772124|nascimento",
       "works": 1
@@ -18551,6 +18893,11 @@
     },
     {
       "source": "https://openalex.org/A5010678945|girardi",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5010678945|girardi",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -18632,6 +18979,11 @@
     {
       "source": "https://openalex.org/A5010678945|girardi",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5010678945|girardi",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -18730,6 +19082,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5058799724|penido",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5058799724|penido",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -18811,6 +19168,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5058799724|penido",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5058799724|penido",
       "works": 1
     },
@@ -18905,6 +19267,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5063590265|batista",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5063590265|batista",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -18986,6 +19353,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5063590265|batista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5063590265|batista",
       "works": 1
     },
@@ -19076,6 +19448,11 @@
     },
     {
       "source": "https://openalex.org/A5015047182|girardi",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5015047182|girardi",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
     },
@@ -19161,6 +19538,11 @@
     },
     {
       "source": "https://openalex.org/A5015047182|girardi",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5015047182|girardi",
       "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
@@ -19237,6 +19619,11 @@
     {
       "source": "https://openalex.org/A5008237870|panis",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008237870|panis",
+      "target": "https://openalex.org/A5037401338|ferrao",
       "works": 1
     },
     {
@@ -19326,6 +19713,11 @@
     },
     {
       "source": "https://openalex.org/A5008237870|panis",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008237870|panis",
       "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
@@ -19397,6 +19789,11 @@
     {
       "source": "https://openalex.org/A5028279029|furini",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5028279029|furini",
+      "target": "https://openalex.org/A5037401338|ferrao",
       "works": 1
     },
     {
@@ -19486,6 +19883,11 @@
     },
     {
       "source": "https://openalex.org/A5028279029|furini",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5028279029|furini",
       "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
@@ -19551,6 +19953,11 @@
     },
     {
       "source": "https://openalex.org/A5050231817|leser",
+      "target": "https://openalex.org/A5051015415|caetano",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
       "target": "https://openalex.org/A5051015415|caetano",
       "works": 1
     },
@@ -19640,6 +20047,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5051015415|caetano",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5051015415|caetano",
       "works": 1
@@ -19702,6 +20114,11 @@
     {
       "source": "https://openalex.org/A5018877036|gelain",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018877036|gelain",
+      "target": "https://openalex.org/A5037401338|ferrao",
       "works": 1
     },
     {
@@ -19791,6 +20208,11 @@
     },
     {
       "source": "https://openalex.org/A5018877036|gelain",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5018877036|gelain",
       "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
@@ -19847,6 +20269,11 @@
     {
       "source": "https://openalex.org/A5047660537|silva",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5047660537|silva",
       "works": 1
     },
     {
@@ -19935,6 +20362,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5047660537|silva",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5047660537|silva",
       "works": 1
@@ -19986,6 +20418,11 @@
     },
     {
       "source": "https://openalex.org/A5050231817|leser",
+      "target": "https://openalex.org/A5083449095|aguiar",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
       "target": "https://openalex.org/A5083449095|aguiar",
       "works": 1
     },
@@ -20075,6 +20512,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5083449095|aguiar",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5083449095|aguiar",
       "works": 1
@@ -20122,6 +20564,11 @@
     {
       "source": "https://openalex.org/A5034066709|goncalves",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5034066709|goncalves",
+      "target": "https://openalex.org/A5037401338|ferrao",
       "works": 1
     },
     {
@@ -20210,6 +20657,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5034066709|goncalves",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5034066709|goncalves",
       "works": 1
@@ -20252,6 +20704,11 @@
     {
       "source": "https://openalex.org/A5046168954|silva",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5046168954|silva",
       "works": 1
     },
     {
@@ -20340,6 +20797,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5046168954|silva",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5046168954|silva",
       "works": 1
@@ -20380,6 +20842,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5086702441|campos",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5086702441|campos",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -20461,6 +20928,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5086702441|campos",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5086702441|campos",
       "works": 1
     },
@@ -20500,6 +20972,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5087384519|nachtigall",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5087384519|nachtigall",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -20585,6 +21062,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5087384519|nachtigall",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5087384519|nachtigall",
       "works": 1
@@ -20612,6 +21094,11 @@
     {
       "source": "https://openalex.org/A5031563950|tanabe",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5031563950|tanabe",
+      "target": "https://openalex.org/A5037401338|ferrao",
       "works": 1
     },
     {
@@ -20700,6 +21187,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5031563950|tanabe",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5031563950|tanabe",
       "works": 1
@@ -20721,6 +21213,11 @@
     },
     {
       "source": "https://openalex.org/A5050231817|leser",
+      "target": "https://openalex.org/A5083398394|kioshima",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
       "target": "https://openalex.org/A5083398394|kioshima",
       "works": 1
     },
@@ -20810,6 +21307,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5083398394|kioshima",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5083398394|kioshima",
       "works": 1
@@ -20826,6 +21328,11 @@
     },
     {
       "source": "https://openalex.org/A5050231817|leser",
+      "target": "https://openalex.org/A5063506446|seiva",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
       "target": "https://openalex.org/A5063506446|seiva",
       "works": 1
     },
@@ -20915,6 +21422,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5063506446|seiva",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5063506446|seiva",
       "works": 1
@@ -20926,6 +21438,11 @@
     },
     {
       "source": "https://openalex.org/A5050231817|leser",
+      "target": "https://openalex.org/A5077263849|silva",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
       "target": "https://openalex.org/A5077263849|silva",
       "works": 1
     },
@@ -21015,6 +21532,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5077263849|silva",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5077263849|silva",
       "works": 1
@@ -21022,6 +21544,11 @@
     {
       "source": "https://openalex.org/A5008535044|vanz",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008535044|vanz",
+      "target": "https://openalex.org/A5037401338|ferrao",
       "works": 1
     },
     {
@@ -21111,7 +21638,17 @@
     },
     {
       "source": "https://openalex.org/A5008535044|vanz",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008535044|vanz",
       "target": "https://openalex.org/A5031361426|werle",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5050231817|leser",
       "works": 1
     },
     {
@@ -21200,8 +21737,108 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5050231817|leser",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5110879044|lotz",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5048991838|bloise",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5070878593|lima",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024591169|lara",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5037651241|stefanello",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5002684381|furtado",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5074276581|neves",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5089317770|zanetti",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5116933759|cancelliero",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5015719616|pisani",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008322376|casagrande",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5043195224|boas",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5165758747|cruz",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5032294186|araujo",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037398733|povoa",
+      "target": "https://openalex.org/A5037401338|ferrao",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5073089325|brunel",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037401338|ferrao",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5031361426|werle",
+      "target": "https://openalex.org/A5037401338|ferrao",
       "works": 1
     },
     {
@@ -21285,6 +21922,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5110879044|lotz",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5110879044|lotz",
       "works": 1
@@ -21365,6 +22007,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5048991838|bloise",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5048991838|bloise",
       "works": 1
@@ -21440,6 +22087,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5070878593|lima",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5070878593|lima",
       "works": 1
@@ -21511,6 +22163,11 @@
     },
     {
       "source": "https://openalex.org/A5024591169|lara",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5024591169|lara",
       "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
@@ -21572,6 +22229,11 @@
     {
       "source": "https://openalex.org/A5037651241|stefanello",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5037651241|stefanello",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -21636,6 +22298,11 @@
     },
     {
       "source": "https://openalex.org/A5002684381|furtado",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5002684381|furtado",
       "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
@@ -21690,6 +22357,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5074276581|neves",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5074276581|neves",
       "works": 1
@@ -21736,6 +22408,11 @@
     },
     {
       "source": "https://openalex.org/A5056374994|bayer",
+      "target": "https://openalex.org/A5089317770|zanetti",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5089317770|zanetti",
       "works": 1
     },
@@ -21785,6 +22462,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5116933759|cancelliero",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5116933759|cancelliero",
       "works": 1
@@ -21826,6 +22508,11 @@
     },
     {
       "source": "https://openalex.org/A5015719616|pisani",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5015719616|pisani",
       "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
@@ -21861,6 +22548,11 @@
     },
     {
       "source": "https://openalex.org/A5008322376|casagrande",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5008322376|casagrande",
       "target": "https://openalex.org/A5031361426|werle",
       "works": 1
     },
@@ -21887,6 +22579,11 @@
     {
       "source": "https://openalex.org/A5043195224|boas",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5043195224|boas",
       "works": 1
     },
     {
@@ -21915,6 +22612,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5040547828|baptista",
+      "target": "https://openalex.org/A5165758747|cruz",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5165758747|cruz",
       "works": 1
@@ -21935,6 +22637,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5032294186|araujo",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5032294186|araujo",
       "works": 1
@@ -21950,6 +22657,11 @@
       "works": 1
     },
     {
+      "source": "https://openalex.org/A5037398733|povoa",
+      "target": "https://openalex.org/A5040547828|baptista",
+      "works": 1
+    },
+    {
       "source": "https://openalex.org/A5031361426|werle",
       "target": "https://openalex.org/A5037398733|povoa",
       "works": 1
@@ -21960,13 +22672,28 @@
       "works": 1
     },
     {
-      "source": "https://openalex.org/A5031361426|werle",
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5073089325|brunel",
       "works": 1
     },
     {
       "source": "https://openalex.org/A5031361426|werle",
+      "target": "https://openalex.org/A5073089325|brunel",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5040547828|baptista",
       "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5031361426|werle",
+      "target": "https://openalex.org/A5056374994|bayer",
+      "works": 1
+    },
+    {
+      "source": "https://openalex.org/A5031361426|werle",
+      "target": "https://openalex.org/A5040547828|baptista",
       "works": 1
     },
     {
@@ -22370,6 +23097,26 @@
       "works": 1
     },
     {
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:leonardo|bastos",
+      "works": 1
+    },
+    {
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:radharani|benvenutti",
+      "works": 1
+    },
+    {
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:angelo|piato",
+      "works": 1
+    },
+    {
+      "source": "verified:alana|panzenhagen",
+      "target": "verified:ana|herrmann",
+      "works": 1
+    },
+    {
       "source": "verified:nathan|strogulski",
       "target": "verified:radharani|benvenutti",
       "works": 1
@@ -22427,26 +23174,6 @@
     {
       "source": "verified:ana|herrmann",
       "target": "verified:nathan|strogulski",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:leonardo|bastos",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:radharani|benvenutti",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:angelo|piato",
-      "works": 1
-    },
-    {
-      "source": "verified:alana|panzenhagen",
-      "target": "verified:ana|herrmann",
       "works": 1
     },
     {
