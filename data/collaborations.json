@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:47:47.064Z",
+  "generated_at": "2026-12-19T11:15:14.873Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -1907,6 +1907,11 @@
       "works": 3
     },
     {
+      "source": "https://openalex.org/A5147154587|herrmann",
+      "target": "https://openalex.org/A5147188820|amaral",
+      "works": 3
+    },
+    {
       "source": "verified:bruno|arbo",
       "target": "verified:daniela|muller",
       "works": 3
@@ -2019,11 +2024,6 @@
     {
       "source": "https://openalex.org/A5135682745|villarroel",
       "target": "https://openalex.org/A5144224471|herrmann",
-      "works": 3
-    },
-    {
-      "source": "https://openalex.org/A5147154587|herrmann",
-      "target": "https://openalex.org/A5147188820|amaral",
       "works": 3
     },
     {
