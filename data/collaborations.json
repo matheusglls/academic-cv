@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:52:36.059Z",
+  "generated_at": "2026-12-20T11:24:36.145Z",
   "coauthors": [
     {
       "id": "verified:ana|herrmann",
@@ -49,7 +49,7 @@
       "id": "https://openalex.org/A5031597903|benvenutti",
       "openalex_id": "https://openalex.org/A5031597903",
       "name": "Radharani Benvenutti",
-      "works": 11
+      "works": 12
     },
     {
       "id": "verified:greicy|conterato",
@@ -209,6 +209,12 @@
     {
       "id": "https://openalex.org/A5158740778|herrmann",
       "openalex_id": "https://openalex.org/A5158740778",
+      "name": "Ana P. Herrmann",
+      "works": 2
+    },
+    {
+      "id": "https://openalex.org/A5169118231|herrmann",
+      "openalex_id": "https://openalex.org/A5169118231",
       "name": "Ana P. Herrmann",
       "works": 2
     },
@@ -520,12 +526,6 @@
       "id": "https://openalex.org/A5018047817|castrucci",
       "openalex_id": "https://openalex.org/A5018047817",
       "name": "Ana Maria de Lauro Castrucci",
-      "works": 1
-    },
-    {
-      "id": "https://openalex.org/A5169118231|herrmann",
-      "openalex_id": "https://openalex.org/A5169118231",
-      "name": "Ana P. Herrmann",
       "works": 1
     },
     {
@@ -3144,6 +3144,11 @@
     {
       "source": "verified:angelo|piato",
       "target": "verified:gabriela|rosa",
+      "works": 2
+    },
+    {
+      "source": "https://openalex.org/A5031597903|benvenutti",
+      "target": "https://openalex.org/A5169118231|herrmann",
       "works": 2
     },
     {
@@ -23749,11 +23754,6 @@
     {
       "source": "verified:angelo|piato",
       "target": "verified:sara|hartke",
-      "works": 1
-    },
-    {
-      "source": "https://openalex.org/A5031597903|benvenutti",
-      "target": "https://openalex.org/A5169118231|herrmann",
       "works": 1
     },
     {
