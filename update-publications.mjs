@@ -1,95 +1,86 @@
-import { mkdir, writeFile } from "node:fs/promises";
+// Fetches research outputs from OpenAlex, Crossref, bioRxiv, Europe PMC and OSF,
+// then shapes them with build-data.mjs and writes the JSON files the site reads.
+// Runs daily in GitHub Actions (.github/workflows/refresh.yml).
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+import {
+  buildOutputs,
+  publicOutput,
+  buildCollaborations,
+  buildMetrics,
+  normDoi,
+  clean,
+} from "./build-data.mjs";
+
 const AUTHOR = "A5058545919",
   ORCID = "0000-0001-5375-2335",
   OSF_USER = "5k9yv",
+  MAILTO = "matheusgallasl@gmail.com",
   apiKey = process.env.OPENALEX_API_KEY;
-const labels = {
-  article: "Journal article",
-  review: "Journal article",
-  preprint: "Preprint",
-  "conference-paper": "Exclude",
-  "conference-abstract": "Exclude",
-  dataset: "Data / code",
-  software: "Data / code",
-  book: "Exclude",
-  "book-chapter": "Exclude",
-};
-const works = [];
-let cursor = "*";
-const select =
-  "id,title,publication_date,publication_year,type,authorships,primary_location,locations,doi,ids";
-do {
-  const url = new URL("https://api.openalex.org/works");
-  url.searchParams.set("filter", `author.id:${AUTHOR}`);
-  url.searchParams.set("per_page", "200");
-  url.searchParams.set("cursor", cursor);
-  url.searchParams.set("select", select);
-  if (apiKey) url.searchParams.set("api_key", apiKey);
-  const r = await fetch(url);
-  if (!r.ok) {
-    console.warn(`OpenAlex unavailable (${r.status})`);
-    break;
+
+// Confirmed identity fix: this OpenAlex author profile carries the wrong display name.
+const AUTHOR_ID_OVERRIDES = new Map([["https://openalex.org/A5083759916", "Daniela Varisco Müller"]]);
+
+const corrections = JSON.parse(await readFile("corrections.json", "utf8").catch(() => "{}"));
+
+async function getJson(url, label) {
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const r = await fetch(url, { headers: { "User-Agent": `academic-cv (mailto:${MAILTO})` } });
+      if (r.ok) return await r.json();
+      if (r.status === 404) return null;
+      console.warn(`${label}: HTTP ${r.status} (attempt ${attempt})`);
+    } catch (e) {
+      console.warn(`${label}: ${e.message} (attempt ${attempt})`);
+    }
+    await new Promise((res) => setTimeout(res, 1500 * attempt));
   }
-  const j = await r.json();
-  works.push(...j.results);
-  cursor = j.meta?.next_cursor || "";
-} while (cursor);
-const normalized = works.map((w) => {
-  const doi = (w.doi || "").toLowerCase();
-  const protocol = doi.includes("10.17504/protocols.io");
-  return {
+  return null;
+}
+
+// ---------- OpenAlex ----------
+const OPENALEX_TYPES = { article: "Journal article", review: "Journal article", preprint: "Preprint", dataset: "Data & code", software: "Data & code" };
+async function openAlex() {
+  const works = [];
+  let cursor = "*";
+  while (cursor) {
+    const u = new URL("https://api.openalex.org/works");
+    u.searchParams.set("filter", `author.id:${AUTHOR}`);
+    u.searchParams.set("per_page", "200");
+    u.searchParams.set("cursor", cursor);
+    u.searchParams.set("select", "id,title,publication_date,publication_year,type,authorships,primary_location,doi");
+    if (apiKey) u.searchParams.set("api_key", apiKey);
+    else u.searchParams.set("mailto", MAILTO);
+    const j = await getJson(u, "OpenAlex works");
+    if (!j) break;
+    works.push(...j.results);
+    cursor = j.meta?.next_cursor || "";
+  }
+  const records = works.map((w) => ({
+    source: "openalex",
     id: w.id,
     date: w.publication_date || `${w.publication_year}-01-01`,
-    year: w.publication_year,
-    type: protocol ? "Protocol" : labels[w.type] || "Exclude",
-    title: w.title || "Untitled",
+    type: OPENALEX_TYPES[w.type] || "Exclude",
+    title: w.title || "",
     authors: (w.authorships || [])
-      .map((a) => a.author?.display_name)
-      .filter(Boolean)
-      .join(", "),
+      .map((a) => AUTHOR_ID_OVERRIDES.get(a.author?.id) || a.author?.display_name)
+      .filter(Boolean),
     venue: w.primary_location?.source?.display_name || "",
     url: w.doi || w.primary_location?.landing_page_url || w.id,
-    doi,
-  };
-});
-async function europePmc() {
-  const out = [];
-  let page = 1;
-  while (page <= 10) {
-    const u = new URL(
-      "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
-    );
-    u.searchParams.set("query", `AUTHORID:${ORCID} OR AUTH:\"Gallas-Lopes M\"`);
-    u.searchParams.set("format", "json");
-    u.searchParams.set("pageSize", "1000");
-    u.searchParams.set("page", String(page));
-    const r = await fetch(u);
-    if (!r.ok) break;
-    const j = await r.json();
-    for (const x of j.resultList?.result || []) {
-      const doi = (x.doi || "").toLowerCase();
-      out.push({
-        id: `epmc:${x.id}`,
-        date: x.firstPublicationDate || `${x.pubYear}-01-01`,
-        year: Number(x.pubYear),
-        type: x.pubTypeList?.pubType?.includes("preprint")
-          ? "Preprint"
-          : "Journal article",
-        title: x.title || "Untitled",
-        authors: x.authorString || "",
-        venue: x.journalTitle || "",
-        url: doi
-          ? `https://doi.org/${doi}`
-          : `https://europepmc.org/article/${x.source}/${x.id}`,
-        doi,
-      });
-    }
-    if ((j.hitCount || 0) <= page * 1000) break;
-    page++;
-  }
-  return out;
+    doi: normDoi(w.doi),
+    countries: [...new Set((w.authorships || []).flatMap((a) => (a.institutions || []).map((i) => i.country_code)).filter(Boolean))],
+  }));
+  return records;
 }
-async function crossrefByOrcid() {
+
+async function openAlexAuthor() {
+  const u = new URL(`https://api.openalex.org/authors/${AUTHOR}`);
+  if (apiKey) u.searchParams.set("api_key", apiKey);
+  const a = await getJson(u, "OpenAlex author");
+  return a ? { h_index: a.summary_stats?.h_index ?? null, citations: a.cited_by_count ?? null } : null;
+}
+
+// ---------- Crossref ----------
+async function crossref() {
   const out = [];
   let cursor = "*";
   for (let page = 0; page < 10; page++) {
@@ -97,291 +88,169 @@ async function crossrefByOrcid() {
     u.searchParams.set("filter", `orcid:${ORCID}`);
     u.searchParams.set("rows", "1000");
     u.searchParams.set("cursor", cursor);
-    u.searchParams.set("mailto", "matheusgallasl@gmail.com");
-    const r = await fetch(u);
-    if (!r.ok) break;
-    const j = await r.json();
+    u.searchParams.set("mailto", MAILTO);
+    const j = await getJson(u, "Crossref");
+    if (!j) break;
     for (const x of j.message?.items || []) {
-      const doi = (x.DOI || "").toLowerCase();
-      const protocol = doi.includes("10.17504/protocols.io");
-      const crossType =
-        x.type === "proceedings-article"
-          ? "Conference paper"
-          : x.type === "dataset"
-            ? "Data / code"
-            : x.type === "posted-content"
-              ? "Preprint"
-              : "Journal article";
-      const parts =
-        x.published?.["date-parts"]?.[0] ||
-        x.created?.["date-parts"]?.[0] ||
-        [];
-      const date = [
-        parts[0] || 0,
-        String(parts[1] || 1).padStart(2, "0"),
-        String(parts[2] || 1).padStart(2, "0"),
-      ].join("-");
+      const parts = x.published?.["date-parts"]?.[0] || x.created?.["date-parts"]?.[0] || [];
       out.push({
-        id: `crossref:${doi}`,
-        date,
-        year: parts[0],
-        type: protocol ? "Protocol" : crossType,
-        title: (x.title || [])[0] || "Untitled",
-        authors: (x.author || [])
-          .map((a) => [a.given, a.family].filter(Boolean).join(" "))
-          .join(", "),
+        source: "crossref",
+        id: `crossref:${x.DOI}`,
+        date: [parts[0] || 0, String(parts[1] || 1).padStart(2, "0"), String(parts[2] || 1).padStart(2, "0")].join("-"),
+        type:
+          x.type === "proceedings-article"
+            ? "Exclude"
+            : x.type === "dataset"
+              ? "Data & code"
+              : x.type === "posted-content"
+                ? "Preprint"
+                : "Journal article",
+        title: (x.title || [])[0] || "",
+        authors: (x.author || []).map((a) => a.name || [a.given, a.family].filter(Boolean).join(" ")).filter(Boolean),
         venue: (x["container-title"] || [])[0] || "",
-        url: doi ? `https://doi.org/${doi}` : x.URL || "",
-        doi,
+        url: `https://doi.org/${x.DOI}`,
+        doi: normDoi(x.DOI),
       });
     }
     const next = j.message?.["next-cursor"];
-    if (!next || next === cursor) break;
+    if (!next || next === cursor || !(j.message?.items || []).length) break;
     cursor = next;
   }
   return out;
 }
+
+// ---------- bioRxiv ----------
 async function biorxiv() {
+  const j = await getJson(`https://api.biorxiv.org/details/orcid/${ORCID}/0`, "bioRxiv");
+  return (j?.collection || []).map((x) => ({
+    source: "biorxiv",
+    id: `biorxiv:${x.doi}`,
+    date: x.date,
+    type: "Preprint",
+    title: x.title,
+    authors: String(x.authors || "")
+      .split(";")
+      .map((n) => n.trim())
+      .filter(Boolean)
+      .map((n) => (n.includes(",") ? n.split(",").reverse().join(" ").trim() : n)),
+    venue: "bioRxiv",
+    url: `https://doi.org/${x.doi}`,
+    doi: normDoi(x.doi),
+  }));
+}
+
+// ---------- Europe PMC ----------
+async function europePmc() {
   const out = [];
-  const r = await fetch(`https://api.biorxiv.org/details/orcid/${ORCID}/0`);
-  if (!r.ok) return out;
-  const j = await r.json();
-  for (const x of j.collection || []) {
-    const doi = (x.doi || "").toLowerCase();
+  for (let page = 1; page <= 5; page++) {
+    const u = new URL("https://www.ebi.ac.uk/europepmc/webservices/rest/search");
+    u.searchParams.set("query", `AUTHORID:${ORCID} OR AUTH:"Gallas-Lopes M"`);
+    u.searchParams.set("format", "json");
+    u.searchParams.set("pageSize", "1000");
+    u.searchParams.set("page", String(page));
+    const j = await getJson(u, "Europe PMC");
+    if (!j) break;
+    for (const x of j.resultList?.result || []) {
+      const doi = normDoi(x.doi);
+      out.push({
+        source: "epmc",
+        id: `epmc:${x.id}`,
+        date: x.firstPublicationDate || `${x.pubYear}-01-01`,
+        type: x.pubTypeList?.pubType?.includes?.("preprint") ? "Preprint" : "Journal article",
+        title: x.title || "",
+        authors: x.authorString || "",
+        venue: x.journalTitle || "",
+        url: doi ? `https://doi.org/${doi}` : `https://europepmc.org/article/${x.source}/${x.id}`,
+        doi,
+      });
+    }
+    if ((j.hitCount || 0) <= page * 1000) break;
+  }
+  return out;
+}
+
+// ---------- OSF registrations, with their real contributors ----------
+async function osfContributors(id) {
+  const names = [];
+  let next = `https://api.osf.io/v2/registrations/${id}/contributors/?page[size]=100&embed=users`;
+  while (next) {
+    const j = await getJson(next, `OSF contributors ${id}`);
+    if (!j) break;
+    for (const c of j.data || []) {
+      if (c.attributes?.bibliographic === false) continue;
+      const u = c.embeds?.users?.data?.attributes;
+      const name = u?.full_name || c.attributes?.unregistered_contributor;
+      if (name) names.push(clean(name));
+    }
+    next = j.links?.next || "";
+  }
+  return names;
+}
+
+async function osfRegistrations() {
+  const regs = [];
+  let next = `https://api.osf.io/v2/users/${OSF_USER}/registrations/?page[size]=100`;
+  while (next) {
+    const j = await getJson(next, "OSF registrations");
+    if (!j) break;
+    regs.push(...(j.data || []));
+    next = j.links?.next || "";
+  }
+  const out = [];
+  for (const x of regs) {
+    const a = x.attributes || {};
+    if (a.withdrawn || a.public === false) continue;
+    // Component registrations repeat their parent project; keep top-level ones only.
+    const rootHref = x.relationships?.root?.links?.related?.href || "";
+    if (rootHref && !rootHref.includes(`/${x.id}/`)) continue;
+    const date = a.date_registered || a.date_created || "";
     out.push({
-      id: `biorxiv:${doi}`,
-      date: x.date,
-      year: Number((x.date || "").slice(0, 4)),
-      type: "Preprint",
-      title: x.title,
-      authors: x.authors || "",
-      venue: x.server || "bioRxiv",
-      url: `https://doi.org/${doi}`,
-      doi,
+      source: "osf",
+      id: `osf:${x.id}`,
+      osfId: x.id,
+      date,
+      type: "Registration",
+      title: a.title || "",
+      authors: await osfContributors(x.id),
+      venue: "OSF Registries",
+      url: `https://osf.io/${x.id}/`,
+      doi: `10.17605/osf.io/${x.id}`,
     });
   }
   return out;
 }
-async function osfRegistrations(userId) {
-  const out = [];
-  let next = `https://api.osf.io/v2/users/${userId}/registrations/?page[size]=100`;
-  while (next) {
-    const r = await fetch(next);
-    if (!r.ok) break;
-    const j = await r.json();
-    for (const x of j.data || [])
-      out.push({
-        id: `osf:${x.id}`,
-        date: x.attributes?.date_registered || x.attributes?.date_created,
-        year: Number(
-          (
-            x.attributes?.date_registered ||
-            x.attributes?.date_created ||
-            ""
-          ).slice(0, 4),
-        ),
-        type: "Preregistration",
-        title: x.attributes?.title || "OSF registration",
-        authors: "Matheus Gallas-Lopes",
-        venue: "Open Science Framework",
-        url: `https://osf.io/${x.id}/`,
-        doi: "",
-      });
-    next = j.links?.next || "";
-  }
-  return out;
-}
-normalized.push(
-  ...(await crossrefByOrcid()),
-  ...(await biorxiv()),
-  ...(await europePmc()),
-  ...(await osfRegistrations(OSF_USER)),
-);
-const clean = (s) =>
-  String(s || "")
-    .replace(/<[^>]*>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-function classify(x) {
-  const t = x.title.toLowerCase(),
-    v = (x.venue || "").toLowerCase(),
-    d = x.doi || "";
-  if (x.type === "Exclude") return "Exclude";
-  // Conference supplements and poster abstracts can be indexed as journal
-  // articles by Europe PMC/Crossref. They are not part of this site's outputs.
-  if (
-    /^\s*[a-z]?\d+\.?\s+/.test(t) &&
-    /(schizo|conference|congress|meeting|poster|abstract)/.test(v)
-  )
-    return "Exclude";
-  if (/\b(conference|congress|meeting) abstract\b|\bposter abstract\b/.test(t))
-    return "Exclude";
-  if (d.includes("10.17504/protocols.io")) return "Protocol";
-  if (/10\.(1101|64898|31222|2139)\//.test(d)) return "Preprint";
-  if (x.type === "Preregistration") return "Preregistration";
-  if (
-    d.includes("10.17605/osf.io") ||
-    v.includes("open mind") ||
-    v === "open science framework"
-  ) {
-    if (/data|dataset|code|material|repository/.test(t)) return "Data / code";
-    if (
-      /prereg|pre-reg|registration|replication study|experiment/.test(t) ||
-      v.includes("open mind")
-    )
-      return "Preregistration";
-    return "Exclude";
-  }
-  return x.type === "Review" ? "Journal article" : x.type;
-}
-const candidates = normalized
-    .map((x) => ({
-      ...x,
-      title: clean(x.title),
-      authors: clean(x.authors),
-      doi: (x.doi || "").replace(/^https?:\/\/(dx\.)?doi\.org\//, ""),
-    }))
-    .map((x) => ({ ...x, type: classify(x) }))
-    .filter((x) => x.title && x.type !== "Exclude")
-    .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-const seenDois = new Set(), seenVersions = new Set(), deduped = [];
-for (const x of candidates) {
-  const titleKey = x.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-  const versionKey = x.type === "Preregistration"
-    ? `registration:${x.id}`
-    : `${x.type}:${titleKey}`;
-  if ((x.doi && seenDois.has(x.doi)) || seenVersions.has(versionKey)) continue;
-  if (x.doi) seenDois.add(x.doi);
-  seenVersions.add(versionKey);
-  deduped.push(x);
-}
-if (!deduped.length)
-  throw new Error(
-    "No outputs were retrieved; refusing to overwrite the current data file.",
-  );
-await mkdir("data", { recursive: true });
-await writeFile(
-  "data/publications.json",
-  JSON.stringify(
-    { generated_at: new Date().toISOString(), outputs: deduped },
-    null,
-    2,
-  ) + "\n",
-);
-console.log(`Wrote ${deduped.length} unique outputs`);
-const people = new Map(),
-  edges = new Map(),
-  countries = new Map();
-const normName = (name) => clean(name).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
-const familyKey = (name) => normName(name).split(" ").filter(Boolean).at(-1) || "unknown";
-// Confirmed source-level identity correction: this OpenAlex profile is attached
-// to one of Matheus's works with the wrong display identity.
-const authorIdentityOverrides = new Map([
-  ["https://openalex.org/A5083759916", "Daniela Varisco Müller"],
+
+// ---------- run ----------
+const [oa, cr, bx, ep, osf, author] = await Promise.all([
+  openAlex(),
+  crossref(),
+  biorxiv(),
+  europePmc(),
+  osfRegistrations(),
+  openAlexAuthor(),
 ]);
-const externalAuthorsByDoi = new Map(
-  normalized
-    .filter((x) => x.doi && String(x.id).startsWith("crossref:") && x.authors)
-    .map((x) => [x.doi.replace(/^https?:\/\/(dx\.)?doi\.org\//, ""), x.authors.split(/\s*,\s*/).filter(Boolean)]),
-);
-const externallyVerifiedNames = new Set([...externalAuthorsByDoi.values()].flat().map(normName));
-for (const w of works) {
-  const workCountries = new Set();
-  const workPeople = [];
-  const doiKey = String(w.doi || "").toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, "");
-  const verifiedNames = externalAuthorsByDoi.get(doiKey) || [];
-  if (verifiedNames.length) {
-    for (const name of verifiedNames) {
-      if (/matheus.*gallas/i.test(name)) continue;
-      const bits = normName(name).split(" ").filter(Boolean);
-      const key = `verified:${bits[0] || "unknown"}|${bits.at(-1) || "unknown"}`;
-      const p = people.get(key) || { id: key, name, works: 0 };
-      if (name.length > p.name.length) p.name = name;
-      p.works++;
-      people.set(key, p);
-      workPeople.push(key);
-    }
-  }
-  for (const a of w.authorships || []) {
-    const id = a.author?.id,
-      name = authorIdentityOverrides.get(id) || a.author?.display_name;
-    if (!verifiedNames.length && id && name && !/matheus gallas/i.test(name) && (!doiKey || externallyVerifiedNames.has(normName(name)))) {
-      // OpenAlex occasionally merges distinct people into one author profile.
-      // Keeping a surname discriminator prevents an unrelated display name
-      // from replacing another person who happens to share that profile.
-      const overrideBits = normName(name).split(" ").filter(Boolean);
-      const key = authorIdentityOverrides.has(id)
-        ? `verified:${overrideBits[0]}|${overrideBits.at(-1)}`
-        : `${id}|${familyKey(name)}`;
-      const p = people.get(key) || { id: key, openalex_id: id, name, works: 0 };
-      p.works++;
-      people.set(key, p);
-      workPeople.push(key);
-    }
-    for (const inst of a.institutions || [])
-      if (inst.country_code) workCountries.add(inst.country_code);
-  }
-  for (const code of workCountries)
-    countries.set(code, (countries.get(code) || 0) + 1);
-  for (let i = 0; i < workPeople.length; i++)
-    for (let j = i + 1; j < workPeople.length; j++) {
-      const pair = [workPeople[i], workPeople[j]].sort();
-      const key = pair.join("::");
-      edges.set(key, { source: pair[0], target: pair[1], works: (edges.get(key)?.works || 0) + 1 });
-    }
-}
-const collaborations = {
-  generated_at: new Date().toISOString(),
-  coauthors: [...people.values()]
-    .sort((a, b) => b.works - a.works || a.name.localeCompare(b.name)),
-  edges: [...edges.values()].sort((a, b) => b.works - a.works),
-  countries: [...countries]
-    .sort((a, b) => b[1] - a[1])
-    .map(([code, works]) => ({ code, works })),
-};
-await writeFile(
-  "data/collaborations.json",
-  JSON.stringify(collaborations, null, 2) + "\n",
-);
-let hIndex = null,
-  totalCitations = null;
-try {
-  const u = new URL(`https://api.openalex.org/authors/${AUTHOR}`);
-  if (apiKey) u.searchParams.set("api_key", apiKey);
-  const a = await fetch(u).then((r) => r.json());
-  hIndex = a.summary_stats?.h_index ?? null;
-  totalCitations = a.cited_by_count ?? null;
-} catch {}
-const counts = Object.fromEntries(
-  [...new Set(deduped.map((x) => x.type))].map((t) => [
-    t,
-    deduped.filter((x) => x.type === t).length,
-  ]),
-);
-const years = [...new Set(deduped.map((x) => x.year).filter(Boolean))].sort();
-const byYear = Object.fromEntries(
-  years.map((y) => [
-    y,
-    {
-      journals: deduped.filter(
-        (x) => x.year === y && x.type === "Journal article",
-      ).length,
-      preprints: deduped.filter((x) => x.year === y && x.type === "Preprint")
-        .length,
-    },
-  ]),
-);
-await writeFile(
-  "data/metrics.json",
-  JSON.stringify(
-    {
-      generated_at: new Date().toISOString(),
-      counts,
-      h_index: hIndex,
-      total_citations: totalCitations,
-      by_year: byYear,
-    },
-    null,
-    2,
-  ) + "\n",
-);
+console.log(`Fetched: OpenAlex ${oa.length}, Crossref ${cr.length}, bioRxiv ${bx.length}, Europe PMC ${ep.length}, OSF ${osf.length}`);
+
+const outputs = buildOutputs([...cr, ...osf, ...oa, ...bx, ...ep], corrections);
+
+// Refuse to overwrite good data with a much smaller set (an API outage, say).
+const previous = JSON.parse(await readFile("data/publications.json", "utf8").catch(() => '{"outputs":[]}'));
+if (outputs.length < 10 || outputs.length < 0.6 * (previous.outputs?.length || 0))
+  throw new Error(`Only ${outputs.length} outputs retrieved (previously ${previous.outputs?.length}); keeping the current data.`);
+
+// Countries come from OpenAlex affiliations, matched to the final outputs by DOI.
+const countriesByDoi = new Map(oa.filter((w) => w.doi).map((w) => [w.doi, w.countries]));
+const countriesByOutput = new Map(outputs.map((o) => [o.id, countriesByDoi.get(o.doi) || []]));
+
+const collab = buildCollaborations(outputs, countriesByOutput, corrections.aliases || {});
+const metrics = buildMetrics(outputs, collab, author);
+const now = new Date().toISOString();
+
+await mkdir("data", { recursive: true });
+const write = (f, obj) => writeFile(`data/${f}`, JSON.stringify({ generated_at: now, ...obj }, null, 2) + "\n");
+await write("publications.json", { outputs: outputs.map(publicOutput) });
+const { review, ...collabPublic } = collab;
+await write("collaborations.json", collabPublic);
+await write("coauthor-review.json", review);
+await write("metrics.json", metrics);
+console.log(`Wrote ${outputs.length} outputs, ${collab.total_coauthors} coauthors, ${collab.countries.length} countries`);

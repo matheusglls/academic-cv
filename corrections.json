@@ -1,0 +1,10 @@
+{
+  "_help": "Manual fixes applied on top of the automatic data. 'outputs': key = DOI, 'osf.io/ID' or URL; fields: type, label, title, year, venue, authors, url, hide. 'add': items no API knows (e.g. PROSPERO). 'aliases': spelling variant -> the name it should count as.",
+  "outputs": {},
+  "add": [],
+  "aliases": {
+    "Dagobert Müller": "Daniela Varisco Müller",
+    "Daniela Virote Kassick Müller": "Daniela Varisco Müller",
+    "Müller DVK": "Daniela Varisco Müller"
+  }
+}

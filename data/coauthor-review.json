@@ -1,0 +1,363 @@
+{
+  "generated_at": "2026-12-20T11:24:36.356Z",
+  "merged_variants": [
+    {
+      "name": "Bastos LM",
+      "works": 24,
+      "variants": [
+        "Bastos L",
+        "Bastos LM",
+        "bastos L"
+      ]
+    },
+    {
+      "name": "Daniela Varisco Müller",
+      "works": 14,
+      "variants": [
+        "Daniela Varisco Müller",
+        "Müller D",
+        "Müller DV"
+      ]
+    },
+    {
+      "name": "Reis CG",
+      "works": 10,
+      "variants": [
+        "Reis CG",
+        "Reis CGR"
+      ]
+    },
+    {
+      "name": "Stahlhofer-Buss T",
+      "works": 10,
+      "variants": [
+        "Stahlhofer-Buss T",
+        "Stahloher-Buss T"
+      ]
+    },
+    {
+      "name": "Abreu M",
+      "works": 9,
+      "variants": [
+        "Abreu M",
+        "Abreu MB",
+        "Abreu MS"
+      ]
+    },
+    {
+      "name": "Alves AP",
+      "works": 8,
+      "variants": [
+        "Alves AP",
+        "Patelli-Alves A"
+      ]
+    },
+    {
+      "name": "Portela SM",
+      "works": 5,
+      "variants": [
+        "Portela S",
+        "Portela SM"
+      ]
+    },
+    {
+      "name": "Amstislavskaya TG",
+      "works": 2,
+      "variants": [
+        "Amstislavskaya T",
+        "Amstislavskaya TG"
+      ]
+    },
+    {
+      "name": "Bonan CD",
+      "works": 2,
+      "variants": [
+        "Bonan C",
+        "Bonan CD"
+      ]
+    },
+    {
+      "name": "Borba JV",
+      "works": 2,
+      "variants": [
+        "Borba J",
+        "Borba JV"
+      ]
+    },
+    {
+      "name": "Brennan CH",
+      "works": 2,
+      "variants": [
+        "Brennan C",
+        "Brennan CH"
+      ]
+    },
+    {
+      "name": "Bruno D",
+      "works": 2,
+      "variants": [
+        "Bruno D",
+        "Bruno DCF"
+      ]
+    },
+    {
+      "name": "Cooper AH",
+      "works": 2,
+      "variants": [
+        "Cooper A",
+        "Cooper AH"
+      ]
+    },
+    {
+      "name": "Dondossola ER",
+      "works": 2,
+      "variants": [
+        "Dondossola E",
+        "Dondossola ER"
+      ]
+    },
+    {
+      "name": "Farías-Cea A",
+      "works": 2,
+      "variants": [
+        "Farias-Cea A",
+        "Farías-Cea A"
+      ]
+    },
+    {
+      "name": "Fontana BD",
+      "works": 2,
+      "variants": [
+        "Fontana B",
+        "Fontana BD"
+      ]
+    },
+    {
+      "name": "Galstyan DS",
+      "works": 2,
+      "variants": [
+        "Galstyan D",
+        "Galstyan DS"
+      ]
+    },
+    {
+      "name": "Garcia EO",
+      "works": 2,
+      "variants": [
+        "Garcia E",
+        "Garcia EO"
+      ]
+    },
+    {
+      "name": "Gorbunova MA",
+      "works": 2,
+      "variants": [
+        "Gorbunova M",
+        "Gorbunova MA"
+      ]
+    },
+    {
+      "name": "Kalueff AV",
+      "works": 2,
+      "variants": [
+        "Kalueff A",
+        "Kalueff AV"
+      ]
+    },
+    {
+      "name": "Kenney JW",
+      "works": 2,
+      "variants": [
+        "Kenney J",
+        "Kenney JW"
+      ]
+    },
+    {
+      "name": "Khatsko SL",
+      "works": 2,
+      "variants": [
+        "Khatsko S",
+        "Khatsko SL"
+      ]
+    },
+    {
+      "name": "Kleshchev MA",
+      "works": 2,
+      "variants": [
+        "Kleshchev M",
+        "Kleshchev MA"
+      ]
+    },
+    {
+      "name": "Lardelli MT",
+      "works": 2,
+      "variants": [
+        "Lardelli M",
+        "Lardelli MT"
+      ]
+    },
+    {
+      "name": "Luchiari AC",
+      "works": 2,
+      "variants": [
+        "Luchiari A",
+        "Luchiari AC"
+      ]
+    },
+    {
+      "name": "Martinez-Duran LM",
+      "works": 2,
+      "variants": [
+        "Martinez-Duran L",
+        "Martinez-Duran LM"
+      ]
+    },
+    {
+      "name": "Moutinho LM",
+      "works": 2,
+      "variants": [
+        "Moutinho L",
+        "Moutinho LM"
+      ]
+    },
+    {
+      "name": "Nekhoroshev EV",
+      "works": 2,
+      "variants": [
+        "Nekhoroshev E",
+        "Nekhoroshev EV"
+      ]
+    },
+    {
+      "name": "Parker MO",
+      "works": 2,
+      "variants": [
+        "Parker M",
+        "Parker MO"
+      ]
+    },
+    {
+      "name": "Petersen BD",
+      "works": 2,
+      "variants": [
+        "Petersen B",
+        "Petersen BD"
+      ]
+    },
+    {
+      "name": "Petrunich-Rutherford ML",
+      "works": 2,
+      "variants": [
+        "Petrunich-Rutherford M",
+        "Petrunich-Rutherford ML"
+      ]
+    },
+    {
+      "name": "Resmim CM",
+      "works": 2,
+      "variants": [
+        "Resmim C",
+        "Resmim CM"
+      ]
+    },
+    {
+      "name": "Rico EP",
+      "works": 2,
+      "variants": [
+        "Rico E",
+        "Rico EP"
+      ]
+    },
+    {
+      "name": "Rosemberg DB",
+      "works": 2,
+      "variants": [
+        "Rosemberg D",
+        "Rosemberg DB"
+      ]
+    },
+    {
+      "name": "Salazar CA",
+      "works": 2,
+      "variants": [
+        "Salazar C",
+        "Salazar CA"
+      ]
+    },
+    {
+      "name": "Silva AP",
+      "works": 2,
+      "variants": [
+        "Silva AHBL",
+        "Silva AL",
+        "Silva AP"
+      ]
+    },
+    {
+      "name": "Silva Neto FM",
+      "works": 2,
+      "variants": [
+        "Silva FCS",
+        "Silva FJM",
+        "Silva Neto FM"
+      ]
+    },
+    {
+      "name": "Teixeira JRS",
+      "works": 2,
+      "variants": [
+        "Teixeira J",
+        "Teixeira JRS"
+      ]
+    },
+    {
+      "name": "Valentim AM",
+      "works": 2,
+      "variants": [
+        "Valentim A",
+        "Valentim AM"
+      ]
+    },
+    {
+      "name": "Wong RY",
+      "works": 2,
+      "variants": [
+        "Wong R",
+        "Wong RY"
+      ]
+    },
+    {
+      "name": "Wyse ATS",
+      "works": 2,
+      "variants": [
+        "Wyse AT",
+        "Wyse ATS"
+      ]
+    },
+    {
+      "name": "Zhdanov AV",
+      "works": 2,
+      "variants": [
+        "Zhdanov A",
+        "Zhdanov AV"
+      ]
+    },
+    {
+      "name": "Girardi CEN",
+      "works": 1,
+      "variants": [
+        "Girardi CEN",
+        "Girardi CS"
+      ]
+    },
+    {
+      "name": "Silva DC",
+      "works": 1,
+      "variants": [
+        "Silva DC",
+        "Silva DS"
+      ]
+    }
+  ],
+  "initials_attached_by_guess": []
+}
