@@ -1,361 +1,539 @@
 {
-  "generated_at": "2026-12-20T11:24:36.356Z",
+  "generated_at": "2026-12-21T04:53:04.274Z",
   "merged_variants": [
     {
-      "name": "Bastos LM",
-      "works": 24,
+      "name": "Ana Paula Herrmann",
+      "works": 89,
       "variants": [
-        "Bastos L",
-        "Bastos LM",
-        "bastos L"
+        "A.P. Herrmann",
+        "Ana P Herrmann",
+        "Ana P. Herrmann",
+        "Ana Paula Herrmann"
+      ]
+    },
+    {
+      "name": "Angelo Piato",
+      "works": 68,
+      "variants": [
+        "A. Piato",
+        "Angelo Piato",
+        "Ângelo Piato"
+      ]
+    },
+    {
+      "name": "Leonardo Marensi Bastos",
+      "works": 36,
+      "variants": [
+        "L.M. Bastos",
+        "Leonardo Bastos",
+        "Leonardo M Bastos",
+        "Leonardo M. Bastos",
+        "Leonardo Marensi Bastos",
+        "leonardo bastos"
       ]
     },
     {
       "name": "Daniela Varisco Müller",
-      "works": 14,
+      "works": 24,
       "variants": [
-        "Daniela Varisco Müller",
-        "Müller D",
-        "Müller DV"
+        "Daniela V. Muller",
+        "Daniela V. Müller",
+        "Daniela Varisco Müller"
       ]
     },
     {
-      "name": "Reis CG",
+      "name": "Amanda Patelli Alves",
+      "works": 15,
+      "variants": [
+        "Amanda Patelli Alves",
+        "Amanda Patelli-Alves"
+      ]
+    },
+    {
+      "name": "Bruno Dutra Arbo",
+      "works": 12,
+      "variants": [
+        "Bruno D. Arbo",
+        "Bruno Dutra Arbo"
+      ]
+    },
+    {
+      "name": "Thailana Stahlhofer-Buss",
+      "works": 12,
+      "variants": [
+        "Thailana Stahlhofer Buss",
+        "Thailana Stahlhofer-Buss"
+      ]
+    },
+    {
+      "name": "Carlos Guilherme Rosa Reis",
+      "works": 11,
+      "variants": [
+        "Carlos G. Reis",
+        "Carlos Guilherme Reis",
+        "Carlos Guilherme Rosa Reis"
+      ]
+    },
+    {
+      "name": "Stéfani Malet Portela",
       "works": 10,
       "variants": [
-        "Reis CG",
-        "Reis CGR"
+        "Stefani M Portela",
+        "Stefani M. Portela",
+        "Stefani Portela",
+        "Stéfani Malet Portela"
       ]
     },
     {
-      "name": "Stahlhofer-Buss T",
-      "works": 10,
-      "variants": [
-        "Stahlhofer-Buss T",
-        "Stahloher-Buss T"
-      ]
-    },
-    {
-      "name": "Abreu M",
+      "name": "Mariana Boechat de Abreu",
       "works": 9,
       "variants": [
-        "Abreu M",
-        "Abreu MB",
-        "Abreu MS"
+        "Mariana Abreu",
+        "Mariana B. Abreu",
+        "Mariana Boechat de Abreu"
       ]
     },
     {
-      "name": "Alves AP",
+      "name": "Francisco Fuentealba-Villarroel",
       "works": 8,
       "variants": [
-        "Alves AP",
-        "Patelli-Alves A"
+        "F. Fuentealba-Villarroel",
+        "Francisco Fuentealba-Villarroel"
       ]
     },
     {
-      "name": "Portela SM",
+      "name": "Sofia Zanini Becker",
+      "works": 8,
+      "variants": [
+        "Sofia Z. Becker",
+        "Sofia Zanini Becker"
+      ]
+    },
+    {
+      "name": "María Elisa Calcagnotto",
+      "works": 7,
+      "variants": [
+        "MARIA ELISA CALCAGNOTTO",
+        "Maria Elisa Calcagnotto",
+        "María Elisa Calcagnotto"
+      ]
+    },
+    {
+      "name": "Anna Maria Siebel",
+      "works": 6,
+      "variants": [
+        "Anna M. Siebel",
+        "Anna Maria Siebel"
+      ]
+    },
+    {
+      "name": "Gabriel da Rocha Zurchimitten",
+      "works": 6,
+      "variants": [
+        "Gabriel Zurchimitten",
+        "Gabriel da R. Zurchimitten",
+        "Gabriel da Rocha Zurchimitten"
+      ]
+    },
+    {
+      "name": "Gean Pablo S. Aguiar",
+      "works": 6,
+      "variants": [
+        "Gean P. S. Aguiar",
+        "Gean Pablo S. Aguiar"
+      ]
+    },
+    {
+      "name": "José Vladimir de Oliveira",
+      "works": 6,
+      "variants": [
+        "J. Vladimir Oliveira",
+        "José Vladimir de Oliveira"
+      ]
+    },
+    {
+      "name": "Daniel Alves Rosa",
       "works": 5,
       "variants": [
-        "Portela S",
-        "Portela SM"
+        "Daniel A. Rosa",
+        "Daniel Alves Rosa"
       ]
     },
     {
-      "name": "Amstislavskaya TG",
+      "name": "Querusche Klippel Zanona",
+      "works": 5,
+      "variants": [
+        "Querusche K. Zanona",
+        "Querusche Klippel Zanona"
+      ]
+    },
+    {
+      "name": "Cristina Ruedell Reschke",
+      "works": 4,
+      "variants": [
+        "Cristina R. Reschke",
+        "Cristina Ruedell Reschke"
+      ]
+    },
+    {
+      "name": "Dirson João Stein",
+      "works": 4,
+      "variants": [
+        "Dirson J. Stein",
+        "Dirson João Stein"
+      ]
+    },
+    {
+      "name": "Samara Machado Bruck",
+      "works": 4,
+      "variants": [
+        "Samara M. Bruck",
+        "Samara Machado Bruck"
+      ]
+    },
+    {
+      "name": "Alana Castro Panzenhagen",
+      "works": 3,
+      "variants": [
+        "Alana C. Panzenhagen",
+        "Alana Castro Panzenhagen"
+      ]
+    },
+    {
+      "name": "Izabela Barbosa Moraes",
+      "works": 3,
+      "variants": [
+        "Izabela B. Moraes",
+        "Izabela Barbosa Moraes"
+      ]
+    },
+    {
+      "name": "Luiz Cesar Cavalcanti Pereira da Silva",
+      "works": 3,
+      "variants": [
+        "Luiz Cesar C. P. da Silva",
+        "Luiz Cesar C.P. da Silva",
+        "Luiz Cesar Cavalcanti Pereira da Silva"
+      ]
+    },
+    {
+      "name": "Murilo Sander de Abreu",
+      "works": 3,
+      "variants": [
+        "Murilo S. de Abreu",
+        "Murilo Sander de Abreu"
+      ]
+    },
+    {
+      "name": "Nathali A. Neves",
+      "works": 3,
+      "variants": [
+        "Nathali A. Neves",
+        "Náthali A. Neves"
+      ]
+    },
+    {
+      "name": "Nicole Taís Fröhlich",
+      "works": 3,
+      "variants": [
+        "Nicole T. Fröhlich",
+        "Nicole Taís Fröhlich"
+      ]
+    },
+    {
+      "name": "Alexander V. Zhdanov",
       "works": 2,
       "variants": [
-        "Amstislavskaya T",
-        "Amstislavskaya TG"
+        "Alexander V. Zhdanov",
+        "Alexander Zhdanov"
       ]
     },
     {
-      "name": "Bonan CD",
+      "name": "Allan V. Kalueff",
       "works": 2,
       "variants": [
-        "Bonan C",
-        "Bonan CD"
+        "Allan Kalueff",
+        "Allan V. Kalueff"
       ]
     },
     {
-      "name": "Borba JV",
+      "name": "Amaury Farías-Cea",
       "works": 2,
       "variants": [
-        "Borba J",
-        "Borba JV"
+        "Amaury Farias-Cea",
+        "Amaury Farías-Cea"
       ]
     },
     {
-      "name": "Brennan CH",
+      "name": "Ana C. Luchiari",
       "works": 2,
       "variants": [
-        "Brennan C",
-        "Brennan CH"
+        "Ana C. Luchiari",
+        "Ana Luchiari"
       ]
     },
     {
-      "name": "Bruno D",
+      "name": "Ana M. Valentim",
       "works": 2,
       "variants": [
-        "Bruno D",
-        "Bruno DCF"
+        "Ana M. Valentim",
+        "Ana Valentim"
       ]
     },
     {
-      "name": "Cooper AH",
+      "name": "Ângela Terezinha de Souza Wyse",
       "works": 2,
       "variants": [
-        "Cooper A",
-        "Cooper AH"
+        "Angela TS Wyse",
+        "Ângela Terezinha de Souza Wyse"
       ]
     },
     {
-      "name": "Dondossola ER",
+      "name": "Barbara D. Fontana",
       "works": 2,
       "variants": [
-        "Dondossola E",
-        "Dondossola ER"
+        "Barbara D. Fontana",
+        "Barbara Fontana"
       ]
     },
     {
-      "name": "Farías-Cea A",
+      "name": "Barbara D. Petersen",
       "works": 2,
       "variants": [
-        "Farias-Cea A",
-        "Farías-Cea A"
+        "Barbara D. Petersen",
+        "Barbara Petersen"
       ]
     },
     {
-      "name": "Fontana BD",
+      "name": "Carla D. Bonan",
       "works": 2,
       "variants": [
-        "Fontana B",
-        "Fontana BD"
+        "Carla Bonan",
+        "Carla D. Bonan"
       ]
     },
     {
-      "name": "Galstyan DS",
+      "name": "Caroline H. Brennan",
       "works": 2,
       "variants": [
-        "Galstyan D",
-        "Galstyan DS"
+        "Caroline Brennan",
+        "Caroline H. Brennan"
       ]
     },
     {
-      "name": "Garcia EO",
+      "name": "Cássio M. Resmim",
       "works": 2,
       "variants": [
-        "Garcia E",
-        "Garcia EO"
+        "Cássio M. Resmim",
+        "Cássio Resmim"
       ]
     },
     {
-      "name": "Gorbunova MA",
+      "name": "Catia A. Salazar",
       "works": 2,
       "variants": [
-        "Gorbunova M",
-        "Gorbunova MA"
+        "Catia A. Salazar",
+        "Catia Salazar"
       ]
     },
     {
-      "name": "Kalueff AV",
+      "name": "David S. Galstyan",
       "works": 2,
       "variants": [
-        "Kalueff A",
-        "Kalueff AV"
+        "David Galstyan",
+        "David S. Galstyan"
       ]
     },
     {
-      "name": "Kenney JW",
+      "name": "Denis B. Rosemberg",
       "works": 2,
       "variants": [
-        "Kenney J",
-        "Kenney JW"
+        "Denis B. Rosemberg",
+        "Denis Rosemberg"
       ]
     },
     {
-      "name": "Khatsko SL",
+      "name": "Denise M Zancan",
       "works": 2,
       "variants": [
-        "Khatsko S",
-        "Khatsko SL"
+        "D. Zancan",
+        "Denise M Zancan"
       ]
     },
     {
-      "name": "Kleshchev MA",
+      "name": "Eduardo P. Rico",
       "works": 2,
       "variants": [
-        "Kleshchev M",
-        "Kleshchev MA"
+        "Eduardo P. Rico",
+        "Eduardo Rico"
       ]
     },
     {
-      "name": "Lardelli MT",
+      "name": "Eduardo R. Dondossola",
       "works": 2,
       "variants": [
-        "Lardelli M",
-        "Lardelli MT"
+        "Eduardo Dondossola",
+        "Eduardo R. Dondossola"
       ]
     },
     {
-      "name": "Luchiari AC",
+      "name": "Ella O. Garcia",
       "works": 2,
       "variants": [
-        "Luchiari A",
-        "Luchiari AC"
+        "Ella Garcia",
+        "Ella O. Garcia"
       ]
     },
     {
-      "name": "Martinez-Duran LM",
+      "name": "Evgeny V. Nekhoroshev",
       "works": 2,
       "variants": [
-        "Martinez-Duran L",
-        "Martinez-Duran LM"
+        "Evgeny Nekhoroshev",
+        "Evgeny V. Nekhoroshev"
       ]
     },
     {
-      "name": "Moutinho LM",
+      "name": "Giovana R. Oliveira",
       "works": 2,
       "variants": [
-        "Moutinho L",
-        "Moutinho LM"
+        "Giovana R Oliveira",
+        "Giovana R. Oliveira"
       ]
     },
     {
-      "name": "Nekhoroshev EV",
+      "name": "João V. Borba",
       "works": 2,
       "variants": [
-        "Nekhoroshev E",
-        "Nekhoroshev EV"
+        "João Borba",
+        "João V. Borba"
       ]
     },
     {
-      "name": "Parker MO",
+      "name": "Júlia R. Teixeira",
       "works": 2,
       "variants": [
-        "Parker M",
-        "Parker MO"
+        "Júlia R. Teixeira",
+        "Júlia Teixeira"
       ]
     },
     {
-      "name": "Petersen BD",
+      "name": "Justin W. Kenney",
       "works": 2,
       "variants": [
-        "Petersen B",
-        "Petersen BD"
+        "Justin Kenney",
+        "Justin W. Kenney"
       ]
     },
     {
-      "name": "Petrunich-Rutherford ML",
+      "name": "Lirane M. Moutinho",
       "works": 2,
       "variants": [
-        "Petrunich-Rutherford M",
-        "Petrunich-Rutherford ML"
+        "Lirane M. Moutinho",
+        "Lirane Moutinho"
       ]
     },
     {
-      "name": "Resmim CM",
+      "name": "Luis M. Martinez-Duran",
       "works": 2,
       "variants": [
-        "Resmim C",
-        "Resmim CM"
+        "Luis M. Martinez-Duran",
+        "Luis Martinez-Duran"
       ]
     },
     {
-      "name": "Rico EP",
+      "name": "Luiza Marques Prates Behrens",
       "works": 2,
       "variants": [
-        "Rico E",
-        "Rico EP"
+        "Luiza Behrens",
+        "Luiza Marques Prates Behrens"
       ]
     },
     {
-      "name": "Rosemberg DB",
+      "name": "Maria A. Gorbunova",
       "works": 2,
       "variants": [
-        "Rosemberg D",
-        "Rosemberg DB"
+        "Maria A. Gorbunova",
+        "Maria Gorbunova"
       ]
     },
     {
-      "name": "Salazar CA",
+      "name": "Maria Petrica",
       "works": 2,
       "variants": [
-        "Salazar C",
-        "Salazar CA"
+        "Maria Petrica",
+        "maria petrica"
       ]
     },
     {
-      "name": "Silva AP",
+      "name": "Matthew O. Parker",
       "works": 2,
       "variants": [
-        "Silva AHBL",
-        "Silva AL",
-        "Silva AP"
+        "Matthew O. Parker",
+        "Matthew Parker"
       ]
     },
     {
-      "name": "Silva Neto FM",
+      "name": "Maureen L. Petrunich-Rutherford",
       "works": 2,
       "variants": [
-        "Silva FCS",
-        "Silva FJM",
-        "Silva Neto FM"
+        "Maureen L. Petrunich-Rutherford",
+        "Maureen Petrunich-Rutherford"
       ]
     },
     {
-      "name": "Teixeira JRS",
+      "name": "Maxim A. Kleshchev",
       "works": 2,
       "variants": [
-        "Teixeira J",
-        "Teixeira JRS"
+        "Maxim A. Kleshchev",
+        "Maxim Kleshchev"
       ]
     },
     {
-      "name": "Valentim AM",
+      "name": "Ryan Y. Wong",
       "works": 2,
       "variants": [
-        "Valentim A",
-        "Valentim AM"
+        "Ryan Wong",
+        "Ryan Y. Wong"
       ]
     },
     {
-      "name": "Wong RY",
+      "name": "Samuel Yelnosky",
       "works": 2,
       "variants": [
-        "Wong R",
-        "Wong RY"
+        "Samuel Yelnosky",
+        "samuel yelnosky"
       ]
     },
     {
-      "name": "Wyse ATS",
+      "name": "Sergey L. Khatsko",
       "works": 2,
       "variants": [
-        "Wyse AT",
-        "Wyse ATS"
+        "Sergey Khatsko",
+        "Sergey L. Khatsko"
       ]
     },
     {
-      "name": "Zhdanov AV",
+      "name": "Tainah Couto Caetano",
       "works": 2,
       "variants": [
-        "Zhdanov A",
-        "Zhdanov AV"
+        "Tainah C. Caetano",
+        "Tainah Couto Caetano"
       ]
     },
     {
-      "name": "Girardi CEN",
+      "name": "Tamara G. Amstislavskaya",
+      "works": 2,
+      "variants": [
+        "Tamara Amstislavskaya",
+        "Tamara G. Amstislavskaya"
+      ]
+    },
+    {
+      "name": "Julia Helena Oliveira de Barros",
       "works": 1,
       "variants": [
-        "Girardi CEN",
-        "Girardi CS"
-      ]
-    },
-    {
-      "name": "Silva DC",
-      "works": 1,
-      "variants": [
-        "Silva DC",
-        "Silva DS"
+        "Julia Helena Oliveira de Barros",
+        "Julia Mello Barros"
       ]
     }
   ],

@@ -1,24 +1,42 @@
 {
-  "generated_at": "2026-12-20T11:24:36.356Z",
+  "generated_at": "2026-12-21T04:53:04.274Z",
   "outputs": [
     {
       "id": "osf:v7cus",
       "year": 2026,
-      "date": "2026-12-18T03:53:53.053775",
+      "date": "2026-12-18",
       "type": "Registration",
       "label": "Meta-research protocol",
       "title": "Agreement of risk-of-bias assessments across preclinical meta-analyses using the SYRCLE tool",
       "authors": [
-        "Gallas-Lopes M"
+        "Gallas-Lopes M",
+        "Ioannidis JPA"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/v7cus/",
-      "doi": null
+      "doi": "10.17605/osf.io/v7cus"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25099583",
+      "year": 2026,
+      "date": "2026-12-11",
+      "type": "Data & code",
+      "label": null,
+      "title": "BRISAcollab/AI-tools: Initial release",
+      "authors": [
+        "Silva Neto FM",
+        "Gallas-Lopes M",
+        "Herrmann AP",
+        "Amaral OB"
+      ],
+      "venue": "Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.25099583",
+      "doi": "10.5281/zenodo.25099583"
     },
     {
       "id": "doi:10.1016/j.pnpbp.2026.112043",
       "year": 2026,
-      "date": "2026-12-11",
+      "date": "2026-12-10",
       "type": "Journal article",
       "label": null,
       "title": "Modulation of social behavior in adult zebrafish (Danio rerio): a systematic review and meta-analysis",
@@ -40,23 +58,6 @@
       "doi": "10.1016/j.pnpbp.2026.112043"
     },
     {
-      "id": "doi:10.5281/zenodo.25099583",
-      "year": 2026,
-      "date": "2026-12-11",
-      "type": "Data & code",
-      "label": null,
-      "title": "BRISAcollab/AI-tools: Initial release",
-      "authors": [
-        "Silva Neto FM",
-        "Gallas-Lopes M",
-        "Herrmann AP",
-        "Amaral OB"
-      ],
-      "venue": "Zenodo",
-      "url": "https://doi.org/10.5281/zenodo.25099583",
-      "doi": "10.5281/zenodo.25099583"
-    },
-    {
       "id": "doi:10.5281/zenodo.24297556",
       "year": 2026,
       "date": "2026-11-17",
@@ -73,7 +74,7 @@
     {
       "id": "doi:10.1098/rsos.260257",
       "year": 2026,
-      "date": "2026-11-11",
+      "date": "2026-11-04",
       "type": "Journal article",
       "label": null,
       "title": "Behavioural profiling of social and locomotor responses to repeated ketamine exposure in adult zebrafish",
@@ -103,7 +104,7 @@
         "Bastos LM",
         "Gallas-Lopes M",
         "Herrmann AP",
-        "Zancan DM",
+        "Zancan D",
         "Piato A"
       ],
       "venue": "bioRxiv",
@@ -144,11 +145,11 @@
         "Stefanska K",
         "Abomostafa M",
         "Dalgety G",
-        "Rodríguez L",
+        "Rodriguez L",
         "Gallas-Lopes M",
         "Malden S",
         "Hair K",
-        "Currie GL",
+        "Currie G",
         "Khor YSY",
         "Soliman N",
         "Stotska K"
@@ -166,7 +167,7 @@
       "title": "Replicating a preclinical systematic review and meta-analysis: a case study of the antidepressant-like effects of minocycline in rodents",
       "authors": [
         "Gallas-Lopes M",
-        "Müller D",
+        "Müller DV",
         "Arbo BD",
         "Piato A",
         "Herrmann AP"
@@ -184,7 +185,7 @@
       "title": "Extraction of Whole-Body Cortisol from Adult Zebrafish (Danio rerio) and Quantification by ELISA",
       "authors": [
         "Fuentealba-Villarroel F",
-        "Müller D",
+        "Müller DV",
         "Bastos LM",
         "Gallas-Lopes M",
         "Alves AP",
@@ -227,7 +228,7 @@
         "Hair K",
         "Gallas-Lopes M",
         "MacLellan A",
-        "Vojvodić S",
+        "Vojvodic S",
         "Economou M",
         "Tinsdeall F",
         "Arbo BD",
@@ -237,21 +238,21 @@
         "Gramenitskaya D",
         "Herrmann AP",
         "Jeffers MS",
-        "Müller D",
+        "Müller DV",
         "Piato A",
         "Rackoll T",
         "Tangamornsuksan W",
         "Lalu MM",
         "Macleod MR",
         "Wever KE",
-        "McCann SK"
+        "McCann S"
       ],
       "venue": "MetaArXiv",
       "url": "https://doi.org/10.31222/osf.io/8y4pn_v1",
       "doi": "10.31222/osf.io/8y4pn_v1"
     },
     {
-      "id": "id:id:https://openalex.org/W7172233890",
+      "id": "id:https://openalex.org/W7172233890",
       "year": 2026,
       "date": "2026-07-25",
       "type": "Preprint",
@@ -269,31 +270,31 @@
       "doi": null
     },
     {
-      "id": "id:id:https://openalex.org/W7172239087",
+      "id": "doi:10.64898/2026.05.28.728488",
       "year": 2026,
-      "date": "2026-06-08",
+      "date": "2026-05-29",
       "type": "Preprint",
       "label": null,
-      "title": "Modulation of social behavior in adult zebrafish (Danio rerio): a systematic review and meta-analysis",
+      "title": "Modulation of social behavior in adult zebrafish ( Danio rerio ): a systematic review and meta-analysis",
       "authors": [
+        "Müller DV",
+        "Gallas-Lopes M",
+        "Abreu MB",
         "Arbo BD",
         "Bastos LM",
-        "Marcon M",
-        "Abreu M",
-        "Müller D",
-        "Gallas-Lopes M",
-        "Herrmann AP",
         "Fröhlich NT",
-        "Zurchimitten G",
+        "Marcon M",
+        "Moraes IB",
         "Silva LCCP",
-        "Moraes IB"
+        "Zurchimitten GR",
+        "Herrmann AP"
       ],
-      "venue": "OSF Preprints",
-      "url": "https://osf.io/h4v3k",
-      "doi": null
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.64898/2026.05.28.728488",
+      "doi": "10.64898/2026.05.28.728488"
     },
     {
-      "id": "id:id:https://openalex.org/W7162831846",
+      "id": "id:https://openalex.org/W7162831846",
       "year": 2026,
       "date": "2026-05-27",
       "type": "Preprint",
@@ -302,40 +303,12 @@
       "authors": [
         "Herrmann AP",
         "Patelli-Alves A",
-        "Müller D",
+        "Müller DV",
         "Gallas-Lopes M",
         "Piato A"
       ],
       "venue": "OSF Preprints",
       "url": "https://osf.io/bkcm5",
-      "doi": null
-    },
-    {
-      "id": "osf:bvzq8",
-      "year": 2026,
-      "date": "2026-05-15T19:57:14.802117",
-      "type": "Registration",
-      "label": "Preregistration",
-      "title": "Evaluation of mortality following Cannabis sp. oil exposure in Drosophila melanogaster",
-      "authors": [
-        "Gallas-Lopes M"
-      ],
-      "venue": "OSF Registries",
-      "url": "https://osf.io/bvzq8/",
-      "doi": null
-    },
-    {
-      "id": "osf:xzrga",
-      "year": 2026,
-      "date": "2026-05-15T14:53:03.527566",
-      "type": "Registration",
-      "label": "Preregistration",
-      "title": "Behavioral Effects of Cannabis sp. Oil in Different Formulations in Drosophila melanogaster",
-      "authors": [
-        "Gallas-Lopes M"
-      ],
-      "venue": "OSF Registries",
-      "url": "https://osf.io/xzrga/",
       "doi": null
     },
     {
@@ -352,8 +325,8 @@
         "Arbo BD",
         "Bastos LM",
         "Caetano TC",
-        "Müller DV",
-        "Alves AP",
+        "Muller DV",
+        "Patelli-Alves A",
         "Rosa DA",
         "Stein DJ",
         "Herrmann AP"
@@ -363,32 +336,60 @@
       "doi": "10.64898/2026.05.13.724847"
     },
     {
+      "id": "osf:xzrga",
+      "year": 2026,
+      "date": "2026-05-15",
+      "type": "Registration",
+      "label": "Preregistration",
+      "title": "Behavioral Effects of Cannabis sp. Oil in Different Formulations in Drosophila melanogaster",
+      "authors": [
+        "Kinappe LFG",
+        "Fassina MGS",
+        "Ramalho GR",
+        "Duarte T",
+        "Gallas-Lopes M",
+        "Zanette RA"
+      ],
+      "venue": "OSF Registries",
+      "url": "https://osf.io/xzrga/",
+      "doi": "10.17605/osf.io/xzrga"
+    },
+    {
+      "id": "osf:bvzq8",
+      "year": 2026,
+      "date": "2026-05-15",
+      "type": "Registration",
+      "label": "Preregistration",
+      "title": "Evaluation of mortality following Cannabis sp. oil exposure in Drosophila melanogaster",
+      "authors": [
+        "Kinappe LFG",
+        "Ramalho GR",
+        "Fassina MGS",
+        "Duarte T",
+        "Gallas-Lopes M",
+        "Zanette RA"
+      ],
+      "venue": "OSF Registries",
+      "url": "https://osf.io/bvzq8/",
+      "doi": "10.17605/osf.io/bvzq8"
+    },
+    {
       "id": "osf:7ef6z",
       "year": 2026,
-      "date": "2026-05-06T17:43:34.858889",
+      "date": "2026-05-06",
       "type": "Registration",
       "label": "Preregistration",
       "title": "Evaluation of mortality following ketamine exposure in Drosophila melanogaster",
       "authors": [
-        "Gallas-Lopes M"
+        "Ramalho GR",
+        "Gallas-Lopes M",
+        "Duarte T",
+        "Herrmann AP",
+        "Zanette RA"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/7ef6z/",
-      "doi": null
-    },
-    {
-      "id": "osf:6rzq8",
-      "year": 2026,
-      "date": "2026-05-05T15:24:50.183635",
-      "type": "Registration",
-      "label": "Preregistration",
-      "title": "Assessment of the behavioral effects of the antifungal carbendazim on social preference in adult zebrafish (Danio rerio)",
-      "authors": [
-        "Gallas-Lopes M"
-      ],
-      "venue": "OSF Registries",
-      "url": "https://osf.io/6rzq8/",
-      "doi": null
+      "doi": "10.17605/osf.io/7ef6z"
     },
     {
       "id": "osf:nkba6",
@@ -398,11 +399,16 @@
       "label": "Preregistration",
       "title": "Investigating the antiseizure properties of geranyl acetate in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Bastos LM",
+        "Gallas-Lopes M",
+        "Patelli-Alves A",
+        "Portela SM",
+        "Herrmann AP",
+        "Piato A"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/nkba6/",
-      "doi": null
+      "doi": "10.17605/osf.io/nkba6"
     },
     {
       "id": "osf:a9vde",
@@ -412,11 +418,16 @@
       "label": "Preregistration",
       "title": "Investigating the antiseizure properties of geraniol in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Bastos LM",
+        "Gallas-Lopes M",
+        "Patelli-Alves A",
+        "Portela SM",
+        "Herrmann AP",
+        "Piato A"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/a9vde/",
-      "doi": null
+      "doi": "10.17605/osf.io/a9vde"
     },
     {
       "id": "doi:10.1002/cpz1.70376",
@@ -435,20 +446,6 @@
       "doi": "10.1002/cpz1.70376"
     },
     {
-      "id": "osf:f29tb",
-      "year": 2026,
-      "date": "2026-03-30T15:49:12.157156",
-      "type": "Registration",
-      "label": "Preregistration",
-      "title": "Behavioral effects of ketamine in Drosophila melanogaster",
-      "authors": [
-        "Gallas-Lopes M"
-      ],
-      "venue": "OSF Registries",
-      "url": "https://osf.io/f29tb/",
-      "doi": null
-    },
-    {
       "id": "doi:10.1016/j.neulet.2026.138594",
       "year": 2026,
       "date": "2026-03-26",
@@ -459,7 +456,7 @@
         "Neves NA",
         "Gallas-Lopes M",
         "Patelli-Alves A",
-        "Müller D",
+        "Müller DV",
         "Bastos LM",
         "Stahlhofer-Buss T",
         "Herrmann AP",
@@ -470,7 +467,7 @@
       "doi": "10.1016/j.neulet.2026.138594"
     },
     {
-      "id": "id:id:https://openalex.org/W7172240329",
+      "id": "id:https://openalex.org/W7172240329",
       "year": 2026,
       "date": "2026-03-09",
       "type": "Preprint",
@@ -481,7 +478,7 @@
         "Amaral OB",
         "Marcon M",
         "Abreu M",
-        "Müller D",
+        "Müller DV",
         "Campos PLNI",
         "Gallas-Lopes M",
         "Herrmann AP",
@@ -494,18 +491,92 @@
       "doi": null
     },
     {
-      "id": "osf:72na9",
+      "id": "osf:fqe85",
       "year": 2026,
-      "date": "2026-01-14T17:52:04.567515",
+      "date": "2026-01-20",
       "type": "Registration",
-      "label": "Preregistration",
-      "title": "Evaluation of the effects of geraniol in the unpredictable chronic stress protocol in adult zebrafish",
+      "label": "Meta-research protocol",
+      "title": "BRISA-AI: comparing large language models and human scores for screening and study selection in preclinical systematic reviews",
       "authors": [
-        "Gallas-Lopes M"
+        "Silva Neto FM",
+        "Gallas-Lopes M",
+        "Herrmann AP",
+        "Amaral OB"
       ],
       "venue": "OSF Registries",
-      "url": "https://osf.io/72na9/",
-      "doi": null
+      "url": "https://doi.org/10.17605/osf.io/fqe85",
+      "doi": "10.17605/osf.io/fqe85"
+    },
+    {
+      "id": "doi:10.2139/ssrn.7109989",
+      "year": 2026,
+      "date": "2026-01-01",
+      "type": "Preprint",
+      "label": null,
+      "title": "Epileptogenesis desynchronizes transcriptomic rhythms by inhibiting the hippocampal circadian clock",
+      "authors": [
+        "Benvenutti R",
+        "Strickland T",
+        "Bruno DCF",
+        "Gallas-Lopes M",
+        "Oliveira MAB",
+        "Venø MT",
+        "Bruxel EM",
+        "Ramsook A",
+        "Wadgaonkar A",
+        "Jiang Y",
+        "Sanz-Rodriguez A",
+        "Sinkkonen L",
+        "Alvim MKM",
+        "Yasuda CL",
+        "Rogerio F",
+        "Cendes F",
+        "Henshall DC",
+        "Curtis AM",
+        "Kobow K",
+        "Lopes-Cendes I",
+        "Reschke CR"
+      ],
+      "venue": "SSRN",
+      "url": "https://doi.org/10.2139/ssrn.7109989",
+      "doi": "10.2139/ssrn.7109989"
+    },
+    {
+      "id": "osf:6rzq8",
+      "year": 2026,
+      "date": "2026-01-01",
+      "type": "Registration",
+      "label": "Preregistration",
+      "title": "Assessment of the behavioral effects of the antifungal carbendazim on social preference in adult zebrafish (Danio rerio)",
+      "authors": [
+        "Paulo MC",
+        "Fuentealba-Villarroel F",
+        "Gallas-Lopes M",
+        "Bastos LM",
+        "Piato A",
+        "Herrmann AP"
+      ],
+      "venue": "OSF Registries",
+      "url": "https://osf.io/6rzq8/",
+      "doi": "10.17605/osf.io/6rzq8"
+    },
+    {
+      "id": "osf:f29tb",
+      "year": 2026,
+      "date": "2026-01-01",
+      "type": "Registration",
+      "label": "Preregistration",
+      "title": "Behavioral effects of ketamine in Drosophila melanogaster",
+      "authors": [
+        "Ramalho GR",
+        "Gallas-Lopes M",
+        "Duarte T",
+        "Herrmann AP",
+        "Zanette RA"
+      ],
+      "venue": "OSF Registries",
+      "url": "https://osf.io/f29tb/",
+      "doi": "10.17605/osf.io/f29tb"
     },
     {
       "id": "osf:rzju8",
@@ -523,54 +594,6 @@
       "venue": "OSF Registries",
       "url": "https://osf.io/rzju8/",
       "doi": "10.17605/osf.io/rzju8"
-    },
-    {
-      "id": "doi:10.2139/ssrn.7109989",
-      "year": 2026,
-      "date": "2026-01-01",
-      "type": "Preprint",
-      "label": null,
-      "title": "Epileptogenesis desynchronizes transcriptomic rhythms by inhibiting the hippocampal circadian clock",
-      "authors": [
-        "Benvenutti R",
-        "Strickland T",
-        "Bruno D",
-        "Gallas-Lopes M",
-        "Oliveira MAB",
-        "Venø MT",
-        "Bruxel EM",
-        "Ramsook A",
-        "Wadgaonkar A",
-        "Jiang Y",
-        "Sanz-Rodriguez A",
-        "Sinkkonen L",
-        "Alvim MKM",
-        "Yasuda CL",
-        "Rogério F",
-        "Cendes F",
-        "Henshall DC",
-        "Curtis AM",
-        "Kobow K",
-        "Lopes-Cendes I",
-        "Reschke CR"
-      ],
-      "venue": "SSRN",
-      "url": "https://doi.org/10.2139/ssrn.7109989",
-      "doi": "10.2139/ssrn.7109989"
-    },
-    {
-      "id": "osf:gftrx",
-      "year": 2025,
-      "date": "2025-12-29T19:33:53.179361",
-      "type": "Registration",
-      "label": "Meta-research protocol",
-      "title": "Panorama of preclinical systematic reviews conducted by researchers in Brazil",
-      "authors": [
-        "Gallas-Lopes M"
-      ],
-      "venue": "OSF Registries",
-      "url": "https://osf.io/gftrx/",
-      "doi": null
     },
     {
       "id": "doi:10.64898/2025.12.15.694431",
@@ -592,6 +615,26 @@
       "venue": "bioRxiv",
       "url": "https://doi.org/10.64898/2025.12.15.694431",
       "doi": "10.64898/2025.12.15.694431"
+    },
+    {
+      "id": "osf:72na9",
+      "year": 2025,
+      "date": "2025-12-05",
+      "type": "Registration",
+      "label": "Preregistration",
+      "title": "Evaluation of the effects of geraniol in the unpredictable chronic stress protocol in adult zebrafish",
+      "authors": [
+        "Mendes ARO",
+        "Patelli-Alves A",
+        "Gallas-Lopes M",
+        "Fuentealba-Villarroel F",
+        "Bastos LM",
+        "Herrmann AP",
+        "Piato A"
+      ],
+      "venue": "OSF Registries",
+      "url": "https://osf.io/72na9/",
+      "doi": "10.17605/osf.io/72na9"
     },
     {
       "id": "doi:10.17504/protocols.io.4r3l21dp4g1y/v1",
@@ -649,7 +692,7 @@
         "Fitzsimons R",
         "Kehoe N",
         "Herrmann AP",
-        "Byrne SC",
+        "Byrne S",
         "Delanty N",
         "Reschke CR"
       ],
@@ -722,14 +765,19 @@
       "label": "Preregistration",
       "title": "Assessment of behavioral, neurochemical, and physiological effects of the antifungal agent carbendazim in zebrafish (Danio rerio)",
       "authors": [
-        "Gallas-Lopes M"
+        "Paulo MC",
+        "Piato A",
+        "Herrmann AP",
+        "Bastos LM",
+        "Gallas-Lopes M",
+        "Fuentealba-Villarroel F"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/wp3mc/",
-      "doi": null
+      "doi": "10.17605/osf.io/wp3mc"
     },
     {
-      "id": "id:id:https://openalex.org/W7172232990",
+      "id": "id:https://openalex.org/W7172232990",
       "year": 2025,
       "date": "2025-06-24",
       "type": "Preprint",
@@ -785,11 +833,16 @@
       "label": "Meta-research protocol",
       "title": "Which experimental factors are associated to successful animal-to-human translation for monoclonal antibody therapies in Alzheimer's disease?",
       "authors": [
-        "Gallas-Lopes M"
+        "Arroyo-Araujo M",
+        "Gallas-Lopes M",
+        "Wang Y",
+        "Jahangir A",
+        "yelnosky S",
+        "petrica M"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/sxtv2/",
-      "doi": null
+      "doi": "10.17605/osf.io/sxtv2"
     },
     {
       "id": "osf:xq9bu",
@@ -799,11 +852,16 @@
       "label": "Preregistration",
       "title": "Investigation of the rapid effects of ketamine in the unpredictable chronic stress protocol in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Fuentealba-Villarroel F",
+        "Gallas-Lopes M",
+        "Bastos LM",
+        "Herrmann AP",
+        "Piato A",
+        "Morais PF"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/xq9bu/",
-      "doi": null
+      "doi": "10.17605/osf.io/xq9bu"
     },
     {
       "id": "doi:10.1101/2025.06.07.658168",
@@ -844,7 +902,7 @@
         "Bonan CD",
         "Brennan CH",
         "Farías-Cea A",
-        "Cooper AH",
+        "Cooper A",
         "Corcoran J",
         "Dondossola ER",
         "Martinez-Duran LM",
@@ -858,7 +916,7 @@
         "Kolesnikova TO",
         "Leggieri A",
         "Khatsko SL",
-        "Lardelli MT",
+        "Lardelli M",
         "Lodetti G",
         "Lombardelli G",
         "Luchiari AC",
@@ -877,7 +935,7 @@
         "Abreu MS",
         "Salazar CA",
         "Stahlhofer-Buss T",
-        "Teixeira JRS",
+        "Teixeira JR",
         "Valentim AM",
         "Zhdanov AV",
         "Iturriaga-Vásquez P",
@@ -898,14 +956,18 @@
       "label": "Systematic review protocol",
       "title": "A systematic review and meta-analysis on the effects of acute stress in adult zebrafish (Danio rerio)",
       "authors": [
-        "Gallas-Lopes M"
+        "Patelli-Alves A",
+        "Gallas-Lopes M",
+        "Müller DV",
+        "Herrmann AP",
+        "Piato A"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/y9vna/",
-      "doi": null
+      "doi": "10.17605/osf.io/y9vna"
     },
     {
-      "id": "doi:10.7554/elife.111001",
+      "id": "doi:10.1101/2025.04.02.645026",
       "year": 2025,
       "date": "2025-04-03",
       "type": "Preprint",
@@ -915,41 +977,41 @@
         "Amaral OB",
         "Carneiro CFD",
         "Neves K",
-        "Wasilewska-Sampaio AP",
-        "Valério-Gomes B",
+        "Sampaio APW",
+        "Gomes BV",
         "Abreu MB",
         "Tan PB",
         "Mota GPS",
         "Goulart RN",
         "Fernandes NRS",
-        "Linhares JNC",
+        "Linhares JH",
         "Ibelli AMG",
-        "Sebollela AS",
+        "Sebollela A",
         "Andricopulo AD",
         "Carvalho AAV",
         "Silva AP",
-        "Souza A",
-        "Lima AA",
+        "Souza ASO",
+        "Lima ACC",
         "Sousa AM",
         "Birbrair A",
         "Borbely AU",
-        "Machado AMD",
+        "Machado AM",
         "Costa AC",
         "Vasconcelos AP",
         "Silva AHBL",
         "Souza A",
         "Herrmann AP",
-        "Paula A",
+        "Bastos APA",
         "Nunes ACC",
         "Castrucci AML",
-        "Paula A",
+        "Paula ABR",
         "Waltrick APF",
         "Macedo AGF",
         "Mecawi AS",
         "Rinaldi AW",
-        "Cañedo AD",
+        "Canedo AD",
         "Vidigal APP",
-        "Marçal AP",
+        "Marcal AP",
         "Monteiro AM",
         "Rocha BGS",
         "Pachane BC",
@@ -958,13 +1020,13 @@
         "Popik B",
         "Souza CP",
         "Santos CS",
-        "Gonçalves CM",
+        "Goncalves CM",
         "Nascimento CRB",
-        "Veríssimo C",
+        "Verissimo CP",
         "Girardi CEN",
         "Penido C",
         "Batista C",
-        "Girardi CS",
+        "Saibro-Girardi C",
         "Pedrosa CSG",
         "Panis C",
         "Picoli CC",
@@ -973,10 +1035,10 @@
         "Gelain DP",
         "Silva DC",
         "Aguiar DC",
-        "Gonçalves DA",
+        "Goncalves DA",
         "Silva DS",
-        "Araújo DAM",
-        "Chianca DA",
+        "Araujo DAM",
+        "Chianca Junior DA",
         "Campos DBP",
         "Nachtigall EG",
         "Tanabe ELL",
@@ -987,13 +1049,13 @@
         "Moreira FA",
         "Vanz F",
         "Leser FS",
-        "Ferrão FM",
+        "Ferrao FM",
         "Lotz FN",
         "Silva FCS",
         "Bloise FF",
         "Lima FRS",
         "Lara FA",
-        "Bellaver FAV",
+        "Volpato FA",
         "Stefanello FM",
         "Vitorino FNL",
         "Fonseca FN",
@@ -1003,19 +1065,132 @@
         "Cancelliero GS",
         "Pisani GFD",
         "Casagrande GCA",
-        "Boas GRV",
+        "Villas-Boas GR",
         "Cruz HROA",
         "Borges HL",
-        "Selistre-de-Araújo HS",
-        "Póvoa HCC",
+        "Araujo HSS",
+        "Povoa HCC",
         "Brunel HSS",
         "Bayer H",
         "Baptista IL",
-        "Werle I"
+        "Werle I",
+        "Divino IA",
+        "Jardim IABA",
+        "Zanoveli JM",
+        "Peixoto JO",
+        "Rinaldi JC",
+        "Ferreira JB",
+        "Franco JL",
+        "Rugani JMN",
+        "Cruz JVR",
+        "Myskiw JC",
+        "Quillfeldt JA",
+        "Costa JMJP",
+        "Barros JHO",
+        "Barros JM",
+        "Cunha JPC",
+        "Ayub JGM",
+        "Freitas JDR",
+        "Roson JN",
+        "Borbely KSC",
+        "Asensi KD",
+        "Queiroz KB",
+        "Rodrigues KS",
+        "Vieira KC",
+        "Guerra KTK",
+        "Pires KSN",
+        "Trajano-Silva LAM",
+        "Bertoglio LJ",
+        "Assis LVM",
+        "Lery LMS",
+        "Vasconcelos LM",
+        "Silva LOM",
+        "Fernandes-Siqueira LO",
+        "Alvares LO",
+        "Falcione LHM",
+        "Silva LS",
+        "Vieira LG",
+        "Madeira LF",
+        "Nunes LED",
+        "Chuffa LGA",
+        "Behrens LMP",
+        "Esteca MV",
+        "Felipe MSS",
+        "Moraes MN",
+        "Saraiva-Pereira ML",
+        "Silveira MS",
+        "Duarte MSV",
+        "Porcionatto MA",
+        "Salvi M",
+        "Clavero MA",
+        "Ferreira ML",
+        "Gallas-Lopes M",
+        "Moura MA",
+        "Isoldi MC",
+        "Mundim MTVV",
+        "Andrades M",
+        "Donato MF",
+        "Barboza MP",
+        "Fagundes MMA",
+        "Silva MA",
+        "Ledur MC",
+        "Silva MD",
+        "Baqui MMA",
+        "Souza MP",
+        "Iorio NLPP",
+        "Bellini NK",
+        "Pedra NS",
+        "Somensi N",
+        "Soares NP",
+        "Nunes NMP",
+        "Silva NF",
+        "Carvalho PMG",
+        "Cappelletti PA",
+        "Garcez PP",
+        "Martins PR",
+        "Brito PKMO",
+        "Lauar PRM",
+        "Nicolicht-Amorim P",
+        "Chitolina R",
+        "Barbosa RAQ",
+        "Cordova RAG",
+        "Goldenberg RCS",
+        "Tavares RG",
+        "Saito RF",
+        "Krogh R",
+        "Andreatini R",
+        "Almeida RF",
+        "Menezes RCA",
+        "Rorato R",
+        "Chammas R",
+        "Andrade RV",
+        "Spanevello RM",
+        "Costa RA",
+        "Monte-Neto RL",
+        "Reis SA",
+        "Kraus SI",
+        "Silva SC",
+        "Michelan-Duarte S",
+        "Rehen SK",
+        "Noronha SISR",
+        "Ortiga-Carvalho TM",
+        "Prieto TS",
+        "Fagundes TR",
+        "Nakamura TKE",
+        "Costa TEMM",
+        "Tortelli TC",
+        "Luz TB",
+        "Silva TA",
+        "Santos TG",
+        "Beijamini V",
+        "Monteiro VRS",
+        "Wippel VA",
+        "Valenca VMO",
+        "Altei WF"
       ],
-      "venue": "eLife",
-      "url": "https://doi.org/10.7554/elife.111001",
-      "doi": "10.7554/elife.111001"
+      "venue": "bioRxiv",
+      "url": "https://doi.org/10.1101/2025.04.02.645026",
+      "doi": "10.1101/2025.04.02.645026"
     },
     {
       "id": "osf:shf24",
@@ -1025,11 +1200,17 @@
       "label": "Preregistration",
       "title": "Neurobehavioral effects of geranyl acetate in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Bastos LM",
+        "Rosa GO",
+        "Gallas-Lopes M",
+        "Patelli-Alves A",
+        "Portela SM",
+        "Herrmann AP",
+        "Piato A"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/shf24/",
-      "doi": null
+      "doi": "10.17605/osf.io/shf24"
     },
     {
       "id": "osf:uxmqp",
@@ -1039,11 +1220,16 @@
       "label": "Preregistration",
       "title": "Behavioral effects of alstonine in the novel tank and light-dark tests in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Bruck SM",
+        "Gallas-Lopes M",
+        "Becker SZ",
+        "Müller DV",
+        "Piato A",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/uxmqp/",
-      "doi": null
+      "doi": "10.17605/osf.io/uxmqp"
     },
     {
       "id": "osf:dp7hz",
@@ -1053,11 +1239,13 @@
       "label": "Replication preregistration",
       "title": "Replication attempt of Cognato et al. (2012): MK-801 impairs spatial memory acquisition in the Y-maze task in zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Becker SZ",
+        "Gallas-Lopes M",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/dp7hz/",
-      "doi": null
+      "doi": "10.17605/osf.io/dp7hz"
     },
     {
       "id": "osf:y3kn7",
@@ -1067,11 +1255,18 @@
       "label": "Preregistration",
       "title": "Behavioral effects of acute exposure to geraniol in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Bastos LM",
+        "Buss TS",
+        "Gallas-Lopes M",
+        "Patelli-Alves A",
+        "Portela SM",
+        "Rosa GO",
+        "Herrmann AP",
+        "Piato A"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/y3kn7/",
-      "doi": null
+      "doi": "10.17605/osf.io/y3kn7"
     },
     {
       "id": "doi:10.1101/2025.01.14.633001",
@@ -1104,11 +1299,21 @@
       "label": "Systematic review protocol",
       "title": "Modulation of social behavior in adult zebrafish (Danio rerio): a systematic review and meta-analysis",
       "authors": [
-        "Gallas-Lopes M"
+        "Gallas-Lopes M",
+        "Müller DV",
+        "Abreu M",
+        "Arbo BD",
+        "Bastos LM",
+        "Fröhlich NT",
+        "Marcon M",
+        "Moraes IB",
+        "Silva LCCP",
+        "Zurchimitten GR",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/x95w6/",
-      "doi": null
+      "doi": "10.17605/osf.io/x95w6"
     },
     {
       "id": "osf:gxskc",
@@ -1121,18 +1326,62 @@
         "Gallas-Lopes M",
         "Arbo BD",
         "Rosa DA",
-        "Müller D",
-        "Zurchimitten G",
+        "Müller DV",
+        "Zurchimitten GR",
         "Cancelliero GS",
         "Marcon M",
         "Campos PLNI",
-        "Alves AP",
+        "Patelli-Alves A",
         "Herrmann AP",
         "Abreu M"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/gxskc/",
       "doi": "10.17605/osf.io/gxskc"
+    },
+    {
+      "id": "osf:gftrx",
+      "year": 2025,
+      "date": "2025-01-01",
+      "type": "Registration",
+      "label": "Meta-research protocol",
+      "title": "Panorama of preclinical systematic reviews conducted by researchers in Brazil",
+      "authors": [
+        "Gallas-Lopes M",
+        "Arbo BD",
+        "Rosa DA",
+        "Müller DV",
+        "Zurchimitten GR",
+        "Cancelliero GS",
+        "Marcon M",
+        "Campos PLNI",
+        "Herrmann AP",
+        "Abreu M"
+      ],
+      "venue": "OSF Registries",
+      "url": "https://osf.io/gftrx/",
+      "doi": "10.17605/osf.io/gftrx"
+    },
+    {
+      "id": "osf:u8pkm",
+      "year": 2025,
+      "date": "2025-01-01",
+      "type": "Registration",
+      "label": "Preregistration",
+      "title": "Unpredictable chronic stress does not alter social behavior in zebrafish",
+      "authors": [
+        "Neves NA",
+        "Varisco MD",
+        "Marensi BL",
+        "Amanda PA",
+        "P. HA",
+        "Buss TS",
+        "Gallas-Lopes M",
+        "Angelo P"
+      ],
+      "venue": "OSF Registries",
+      "url": "https://doi.org/10.17605/osf.io/u8pkm",
+      "doi": "10.17605/osf.io/u8pkm"
     },
     {
       "id": "doi:10.21203/rs.3.rs-4849877/v1",
@@ -1200,18 +1449,25 @@
       "doi": "10.21203/rs.3.rs-4849877/v1"
     },
     {
-      "id": "osf:gm8ez",
+      "id": "osf:3jteu",
       "year": 2024,
-      "date": "2024-09-19T18:17:52.572343",
+      "date": "2024-10-15T19:06:47.751952",
       "type": "Registration",
       "label": "Preregistration",
       "title": "Neurobehavioral effects of geraniol in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Bastos LM",
+        "Buss TS",
+        "Gallas-Lopes M",
+        "Patelli-Alves A",
+        "Portela SM",
+        "Rosa GO",
+        "Herrmann AP",
+        "Piato A"
       ],
       "venue": "OSF Registries",
-      "url": "https://osf.io/gm8ez/",
-      "doi": null
+      "url": "https://osf.io/3jteu/",
+      "doi": "10.17605/osf.io/3jteu"
     },
     {
       "id": "osf:rq9hp",
@@ -1221,11 +1477,15 @@
       "label": "Meta-research protocol",
       "title": "Replication study of “The antidepressant impact of minocycline in rodents: A systematic review and meta-analysis” by Reis et al. (2019)",
       "authors": [
-        "Gallas-Lopes M"
+        "Gallas-Lopes M",
+        "Müller DV",
+        "Arbo BD",
+        "Piato A",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/rq9hp/",
-      "doi": null
+      "doi": "10.17605/osf.io/rq9hp"
     },
     {
       "id": "osf:2eg93",
@@ -1235,11 +1495,14 @@
       "label": "Preregistration",
       "title": "Effects of antipsychotics on ketamine-induced behavioral alterations in the social preference and open tank tests in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Becker SZ",
+        "Gallas-Lopes M",
+        "Piato A",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/2eg93/",
-      "doi": null
+      "doi": "10.17605/osf.io/2eg93"
     },
     {
       "id": "doi:10.1101/2024.07.02.601732",
@@ -1262,7 +1525,7 @@
         "Sinkkonen L",
         "Alvim MKM",
         "Yasuda CL",
-        "Rogério F",
+        "Rogerio F",
         "Cendes F",
         "Henshall DC",
         "Curtis AM",
@@ -1282,11 +1545,14 @@
       "label": "Preregistration",
       "title": "Effects of anxiolytic and anxiogenic interventions on shoal cohesion in zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Müller DV",
+        "Gallas-Lopes M",
+        "Piato A",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/jg4r6/",
-      "doi": null
+      "doi": "10.17605/osf.io/jg4r6"
     },
     {
       "id": "doi:10.1016/j.cbpc.2024.109969",
@@ -1320,11 +1586,15 @@
       "label": "Preregistration",
       "title": "Effects of fluoxetine, bromazepam and buspirone on anxiety-related behavioral assays in zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Bruck SM",
+        "Becker SZ",
+        "Gallas-Lopes M",
+        "Piato A",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/yruhm/",
-      "doi": null
+      "doi": "10.17605/osf.io/yruhm"
     },
     {
       "id": "osf:vkcft",
@@ -1334,11 +1604,13 @@
       "label": "Preregistration",
       "title": "Evaluation of sustained behavioral effects following 14-day ketamine exposure in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Gallas-Lopes M",
+        "Müller DV",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/vkcft/",
-      "doi": null
+      "doi": "10.17605/osf.io/vkcft"
     },
     {
       "id": "doi:10.1101/2024.01.30.578041",
@@ -1389,32 +1661,13 @@
       "label": "Preregistration",
       "title": "Evaluation of sustained behavioral effects following 5-day ketamine exposure in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Gallas-Lopes M",
+        "Müller DV",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/kjf3r/",
-      "doi": null
-    },
-    {
-      "id": "doi:10.1016/j.eplepsyres.2023.107236",
-      "year": 2023,
-      "date": "2023-11-01",
-      "type": "Journal article",
-      "label": null,
-      "title": "Chemically-induced epileptic seizures in zebrafish: A systematic review",
-      "authors": [
-        "Chitolina R",
-        "Gallas-Lopes M",
-        "Reis CG",
-        "Benvenutti R",
-        "Stahlhofer-Buss T",
-        "Calcagnotto ME",
-        "Herrmann AP",
-        "Piato A"
-      ],
-      "venue": "Epilepsy Research",
-      "url": "https://doi.org/10.1016/j.eplepsyres.2023.107236",
-      "doi": "10.1016/j.eplepsyres.2023.107236"
+      "doi": "10.17605/osf.io/kjf3r"
     },
     {
       "id": "doi:10.1038/s41598-023-45350-6",
@@ -1438,6 +1691,27 @@
       "doi": "10.1038/s41598-023-45350-6"
     },
     {
+      "id": "doi:10.1016/j.eplepsyres.2023.107236",
+      "year": 2023,
+      "date": "2023-10-01",
+      "type": "Journal article",
+      "label": null,
+      "title": "Chemically-induced epileptic seizures in zebrafish: A systematic review",
+      "authors": [
+        "Chitolina R",
+        "Gallas-Lopes M",
+        "Reis CG",
+        "Benvenutti R",
+        "Stahlhofer-Buss T",
+        "Calcagnotto ME",
+        "Herrmann AP",
+        "Piato A"
+      ],
+      "venue": "Epilepsy Research",
+      "url": "https://doi.org/10.1016/j.eplepsyres.2023.107236",
+      "doi": "10.1016/j.eplepsyres.2023.107236"
+    },
+    {
       "id": "doi:10.1038/s41684-023-01239-5",
       "year": 2023,
       "date": "2023-09-14",
@@ -1457,7 +1731,7 @@
       "doi": "10.1038/s41684-023-01239-5"
     },
     {
-      "id": "id:id:https://openalex.org/W7113325788",
+      "id": "id:https://openalex.org/W7113325788",
       "year": 2023,
       "date": "2023-07-03",
       "type": "Preprint",
@@ -1527,7 +1801,7 @@
       "title": "Measuring shoal cohesion from video frames in ImageJ using the Interfish Distance plugin",
       "authors": [
         "Gallas-Lopes M",
-        "Müller D",
+        "Müller DV",
         "Alves AP",
         "Piato A",
         "Herrmann AP"
@@ -1544,11 +1818,13 @@
       "label": "Preregistration",
       "title": "Assessment of behavioral sensitization to repeated ketamine exposure in adult zebrafish",
       "authors": [
-        "Gallas-Lopes M"
+        "Gallas-Lopes M",
+        "Müller DV",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/r7xdy/",
-      "doi": null
+      "doi": "10.17605/osf.io/r7xdy"
     },
     {
       "id": "doi:10.17504/protocols.io.5qpvor4o7v4o/v1",
@@ -1574,11 +1850,21 @@
       "label": "Systematic review protocol",
       "title": "Effects of NMDA antagonists on social behavior: a systematic review and meta-analysis of preclinical studies (search terms)",
       "authors": [
-        "Gallas-Lopes M"
+        "Gallas-Lopes M",
+        "Abreu M",
+        "Andrades M",
+        "Arbo BD",
+        "Bastos LM",
+        "Caetano TC",
+        "Müller DV",
+        "Rosa DA",
+        "Santos AC",
+        "Stein DJ",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/5k2br/",
-      "doi": null
+      "doi": "10.17605/osf.io/5k2br"
     },
     {
       "id": "doi:10.1101/2023.02.02.526810",
@@ -1598,26 +1884,6 @@
       "doi": "10.1101/2023.02.02.526810"
     },
     {
-      "id": "doi:10.1093/ijnp/pyac073",
-      "year": 2023,
-      "date": "2023-02-01",
-      "type": "Journal article",
-      "label": null,
-      "title": "Effects of Taurine in Mice and Zebrafish Behavioral Assays With Translational Relevance to Schizophrenia",
-      "authors": [
-        "Giongo FK",
-        "Gallas-Lopes M",
-        "Benvenutti R",
-        "Sachett A",
-        "Bastos LM",
-        "Rosa AR",
-        "Herrmann AP"
-      ],
-      "venue": "International Journal of Neuropsychopharmacology",
-      "url": "https://doi.org/10.1093/ijnp/pyac073",
-      "doi": "10.1093/ijnp/pyac073"
-    },
-    {
       "id": "doi:10.1101/2022.12.12.520151",
       "year": 2022,
       "date": "2022-12-13",
@@ -1635,6 +1901,26 @@
       "venue": "bioRxiv",
       "url": "https://doi.org/10.1101/2022.12.12.520151",
       "doi": "10.1101/2022.12.12.520151"
+    },
+    {
+      "id": "doi:10.1093/ijnp/pyac073",
+      "year": 2022,
+      "date": "2022-10-14",
+      "type": "Journal article",
+      "label": null,
+      "title": "Effects of Taurine in Mice and Zebrafish Behavioral Assays With Translational Relevance to Schizophrenia",
+      "authors": [
+        "Giongo FK",
+        "Gallas-Lopes M",
+        "Benvenutti R",
+        "Sachett A",
+        "Bastos LM",
+        "Rosa AR",
+        "Herrmann AP"
+      ],
+      "venue": "International Journal of Neuropsychopharmacology",
+      "url": "https://doi.org/10.1093/ijnp/pyac073",
+      "doi": "10.1093/ijnp/pyac073"
     },
     {
       "id": "doi:10.1007/s43440-022-00389-6",
@@ -1721,28 +2007,9 @@
       "doi": "10.1101/2022.03.29.486302"
     },
     {
-      "id": "doi:10.2174/1570159x19666210215121428",
+      "id": "doi:10.1016/j.indcrop.2021.114501",
       "year": 2022,
-      "date": "2022-03-01",
-      "type": "Journal article",
-      "label": null,
-      "title": "Glutamate NMDA Receptor Antagonists with Relevance to Schizophrenia: A Review of Zebrafish Behavioral Studies",
-      "authors": [
-        "Benvenutti R",
-        "Gallas-Lopes M",
-        "Marcon M",
-        "Reschke CR",
-        "Herrmann AP",
-        "Piato A"
-      ],
-      "venue": "Current Neuropharmacology",
-      "url": "https://doi.org/10.2174/1570159x19666210215121428",
-      "doi": "10.2174/1570159x19666210215121428"
-    },
-    {
-      "id": "id:id:epmc:IND607616514",
-      "year": 2022,
-      "date": "2022-03-01",
+      "date": "2022-01-04",
       "type": "Journal article",
       "label": null,
       "title": "Curcumin micronization by supercritical fluid: In vitro and in vivo biological relevance",
@@ -1758,8 +2025,8 @@
         "Piato A"
       ],
       "venue": "Industrial Crops and Products",
-      "url": "https://europepmc.org/article/AGR/IND607616514",
-      "doi": null
+      "url": "https://doi.org/10.1016/j.indcrop.2021.114501",
+      "doi": "10.1016/j.indcrop.2021.114501"
     },
     {
       "id": "doi:10.1101/2021.12.22.473814",
@@ -1810,11 +2077,17 @@
       "label": "Systematic review protocol",
       "title": "Chemically-induced epileptic seizures in zebrafish: a systematic review",
       "authors": [
-        "Gallas-Lopes M"
+        "Chitolina R",
+        "Gallas-Lopes M",
+        "Reis CG",
+        "Benvenutti R",
+        "CALCAGNOTTO ME",
+        "Herrmann AP",
+        "Piato A"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/h92c7/",
-      "doi": null
+      "doi": "10.17605/osf.io/h92c7"
     },
     {
       "id": "doi:10.1101/2021.10.11.463974",
@@ -1845,7 +2118,7 @@
       "date": "2021-09-08",
       "type": "Journal article",
       "label": null,
-      "title": "How do zebrafish (Danio rerio) respond to MK-801 and amphetamine? Relevance for assessing schizophrenia-related endophenotypes in alternative model organisms",
+      "title": "How do zebrafish ( Danio rerio ) respond to MK-801 and amphetamine? Relevance for assessing schizophrenia-related endophenotypes in alternative model organisms",
       "authors": [
         "Benvenutti R",
         "Gallas-Lopes M",
@@ -1860,25 +2133,6 @@
       "venue": "Journal of Neuroscience Research",
       "url": "https://doi.org/10.1002/jnr.24948",
       "doi": "10.1002/jnr.24948"
-    },
-    {
-      "id": "doi:10.1016/j.neubiorev.2021.05.027",
-      "year": 2021,
-      "date": "2021-08-01",
-      "type": "Journal article",
-      "label": null,
-      "title": "Swimming in the maze: An overview of maze apparatuses and protocols to assess zebrafish behavior",
-      "authors": [
-        "Benvenutti R",
-        "Marcon M",
-        "Gallas-Lopes M",
-        "Mello AJ",
-        "Herrmann AP",
-        "Piato A"
-      ],
-      "venue": "Neuroscience & Biobehavioral Reviews",
-      "url": "https://doi.org/10.1016/j.neubiorev.2021.05.027",
-      "doi": "10.1016/j.neubiorev.2021.05.027"
     },
     {
       "id": "doi:10.1101/2021.07.08.451641",
@@ -1910,11 +2164,16 @@
       "label": "Systematic review protocol",
       "title": "Unpredictable chronic stress in zebrafish: a systematic review",
       "authors": [
-        "Gallas-Lopes M"
+        "Gallas-Lopes M",
+        "Herrmann AP",
+        "Benvenutti R",
+        "Piato A",
+        "Panzenhagen AC",
+        "Bastos LM"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/9rvyn/",
-      "doi": null
+      "doi": "10.17605/osf.io/9rvyn"
     },
     {
       "id": "osf:ga9p4",
@@ -1924,11 +2183,35 @@
       "label": "Systematic review protocol",
       "title": "Effects of micro and nanoplastic in fish: protocol",
       "authors": [
-        "Gallas-Lopes M"
+        "Zanona QK",
+        "Herrmann AP",
+        "CALCAGNOTTO ME",
+        "Piato A",
+        "Gallas-Lopes M",
+        "Marconi GA"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/ga9p4/",
-      "doi": null
+      "doi": "10.17605/osf.io/ga9p4"
+    },
+    {
+      "id": "doi:10.1016/j.neubiorev.2021.05.027",
+      "year": 2021,
+      "date": "2021-06-01",
+      "type": "Journal article",
+      "label": null,
+      "title": "Swimming in the maze: An overview of maze apparatuses and protocols to assess zebrafish behavior",
+      "authors": [
+        "Benvenutti R",
+        "Marcon M",
+        "Gallas-Lopes M",
+        "Mello AJ",
+        "Herrmann AP",
+        "Piato A"
+      ],
+      "venue": "Neuroscience & Biobehavioral Reviews",
+      "url": "https://doi.org/10.1016/j.neubiorev.2021.05.027",
+      "doi": "10.1016/j.neubiorev.2021.05.027"
     },
     {
       "id": "doi:10.17504/protocols.io.btqrnmv6",
@@ -1967,24 +2250,6 @@
       "doi": "10.17504/protocols.io.btjdnki6"
     },
     {
-      "id": "doi:10.17504/protocols.io.btbpnimn",
-      "year": 2021,
-      "date": "2021-03-13",
-      "type": "Lab protocol",
-      "label": null,
-      "title": "Antioxidant activity by DPPH assay: in vitro protocol",
-      "authors": [
-        "Sachett A",
-        "Gallas-Lopes M",
-        "Herrmann AP",
-        "Piato A",
-        "Conterato GMM"
-      ],
-      "venue": "protocols.io",
-      "url": "https://doi.org/10.17504/protocols.io.btbpnimn",
-      "doi": "10.17504/protocols.io.btbpnimn"
-    },
-    {
       "id": "doi:10.17504/protocols.io.btaynifw",
       "year": 2021,
       "date": "2021-03-13",
@@ -2001,6 +2266,24 @@
       "venue": "protocols.io",
       "url": "https://doi.org/10.17504/protocols.io.btaynifw",
       "doi": "10.17504/protocols.io.btaynifw"
+    },
+    {
+      "id": "doi:10.17504/protocols.io.btbpnimn",
+      "year": 2021,
+      "date": "2021-03-13",
+      "type": "Lab protocol",
+      "label": null,
+      "title": "Antioxidant activity by DPPH assay: in vitro protocol",
+      "authors": [
+        "Sachett A",
+        "Gallas-Lopes M",
+        "Herrmann AP",
+        "Piato A",
+        "Conterato GMM"
+      ],
+      "venue": "protocols.io",
+      "url": "https://doi.org/10.17504/protocols.io.btbpnimn",
+      "doi": "10.17504/protocols.io.btbpnimn"
     },
     {
       "id": "doi:10.17504/protocols.io.bsuuneww",
@@ -2037,6 +2320,25 @@
       "venue": "protocols.io",
       "url": "https://doi.org/10.17504/protocols.io.bsujneun",
       "doi": "10.17504/protocols.io.bsujneun"
+    },
+    {
+      "id": "doi:10.2174/1570159x19666210215121428",
+      "year": 2021,
+      "date": "2021-02-16",
+      "type": "Journal article",
+      "label": null,
+      "title": "Glutamate NMDA Receptor Antagonists with Relevance to Schizophrenia: A Review of Zebrafish Behavioral Studies",
+      "authors": [
+        "Piato A",
+        "Benvenutti R",
+        "Gallas-Lopes M",
+        "Marcon M",
+        "Reschke CR",
+        "Herrmann AP"
+      ],
+      "venue": "Current Neuropharmacology",
+      "url": "https://doi.org/10.2174/1570159x19666210215121428",
+      "doi": "10.2174/1570159x19666210215121428"
     },
     {
       "id": "doi:10.17504/protocols.io.bjrkkm4w",
@@ -2147,7 +2449,7 @@
         "Vasconcelos M",
         "Stein DJ",
         "Gallas-Lopes M",
-        "Landau LJB",
+        "Landau L",
         "Almeida RMM"
       ],
       "venue": "Trends in Psychiatry and Psychotherapy",
@@ -2185,8 +2487,8 @@
         "Vasconcelos M",
         "Stein DJ",
         "Gallas-Lopes M",
-        "Landau LJB",
-        "Behrens LMP",
+        "Landau L",
+        "Behrens L",
         "Albrechet-Souza L",
         "Miczek KA",
         "Almeida RMM"

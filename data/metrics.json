@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T11:24:36.356Z",
+  "generated_at": "2026-12-21T04:53:04.274Z",
   "counts": {
     "Journal article": 21,
     "Preprint": 32,
-    "Registration": 35,
+    "Registration": 37,
     "Lab protocol": 15,
     "Data & code": 3
   },
   "h_index": 15,
   "total_citations": 573,
-  "coauthors": 290,
-  "countries": 15,
+  "coauthors": 420,
+  "countries": 14,
   "by_year": {
     "2019": {
       "journals": 0,
@@ -21,7 +21,7 @@
       "preprints": 1
     },
     "2021": {
-      "journals": 2,
+      "journals": 3,
       "preprints": 4
     },
     "2022": {
@@ -29,7 +29,7 @@
       "preprints": 2
     },
     "2023": {
-      "journals": 5,
+      "journals": 4,
       "preprints": 4
     },
     "2024": {
