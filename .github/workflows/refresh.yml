@@ -32,6 +32,7 @@ jobs:
           git add data/publications.json
           git add data/metrics.json
           git add data/collaborations.json
+          git add data/coauthor-review.json
 
           git diff --cached --quiet || git commit -m "Update academic data"
           git push
