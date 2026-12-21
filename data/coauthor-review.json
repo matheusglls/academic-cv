@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T05:16:20.759Z",
+  "generated_at": "2026-12-21T13:51:12.571Z",
   "merged_variants": [
     {
       "name": "Ana Paula Herrmann",
-      "works": 89,
+      "works": 85,
       "variants": [
         "A.P. Herrmann",
         "Ana P Herrmann",
@@ -13,7 +13,7 @@
     },
     {
       "name": "Angelo Piato",
-      "works": 68,
+      "works": 67,
       "variants": [
         "A. Piato",
         "Angelo Piato",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Leonardo Marensi Bastos",
-      "works": 36,
+      "works": 35,
       "variants": [
         "L.M. Bastos",
         "Leonardo Bastos",
@@ -34,7 +34,7 @@
     },
     {
       "name": "Daniela Varisco Müller",
-      "works": 24,
+      "works": 22,
       "variants": [
         "Daniela V. Muller",
         "Daniela V. Müller",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Amanda Patelli-Alves",
-      "works": 15,
+      "works": 14,
       "variants": [
         "Amanda Patelli Alves",
         "Amanda Patelli-Alves"
@@ -51,18 +51,10 @@
     },
     {
       "name": "Bruno Dutra Arbo",
-      "works": 12,
+      "works": 11,
       "variants": [
         "Bruno D. Arbo",
         "Bruno Dutra Arbo"
-      ]
-    },
-    {
-      "name": "Thailana Stahlhofer-Buss",
-      "works": 12,
-      "variants": [
-        "Thailana Stahlhofer Buss",
-        "Thailana Stahlhofer-Buss"
       ]
     },
     {
@@ -72,6 +64,14 @@
         "Carlos G. Reis",
         "Carlos Guilherme Reis",
         "Carlos Guilherme Rosa Reis"
+      ]
+    },
+    {
+      "name": "Thailana Stahlhofer-Buss",
+      "works": 11,
+      "variants": [
+        "Thailana Stahlhofer Buss",
+        "Thailana Stahlhofer-Buss"
       ]
     },
     {
@@ -85,20 +85,20 @@
       ]
     },
     {
-      "name": "Mariana Boechat de Abreu",
-      "works": 9,
-      "variants": [
-        "Mariana Abreu",
-        "Mariana B. Abreu",
-        "Mariana Boechat de Abreu"
-      ]
-    },
-    {
       "name": "Francisco Fuentealba-Villarroel",
       "works": 8,
       "variants": [
         "F. Fuentealba-Villarroel",
         "Francisco Fuentealba-Villarroel"
+      ]
+    },
+    {
+      "name": "Mariana Boechat de Abreu",
+      "works": 8,
+      "variants": [
+        "Mariana Abreu",
+        "Mariana B. Abreu",
+        "Mariana Boechat de Abreu"
       ]
     },
     {
@@ -127,15 +127,6 @@
       ]
     },
     {
-      "name": "Gabriel da Rocha Zurchimitten",
-      "works": 6,
-      "variants": [
-        "Gabriel Zurchimitten",
-        "Gabriel da R. Zurchimitten",
-        "Gabriel da Rocha Zurchimitten"
-      ]
-    },
-    {
       "name": "Gean Pablo S. Aguiar",
       "works": 6,
       "variants": [
@@ -152,11 +143,12 @@
       ]
     },
     {
-      "name": "Daniel Alves Rosa",
+      "name": "Gabriel da Rocha Zurchimitten",
       "works": 5,
       "variants": [
-        "Daniel A. Rosa",
-        "Daniel Alves Rosa"
+        "Gabriel Zurchimitten",
+        "Gabriel da R. Zurchimitten",
+        "Gabriel da Rocha Zurchimitten"
       ]
     },
     {
@@ -173,6 +165,14 @@
       "variants": [
         "Cristina R. Reschke",
         "Cristina Ruedell Reschke"
+      ]
+    },
+    {
+      "name": "Daniel Alves Rosa",
+      "works": 4,
+      "variants": [
+        "Daniel A. Rosa",
+        "Daniel Alves Rosa"
       ]
     },
     {
@@ -222,14 +222,6 @@
       "variants": [
         "Murilo S. de Abreu",
         "Murilo Sander de Abreu"
-      ]
-    },
-    {
-      "name": "Nathali A. Neves",
-      "works": 3,
-      "variants": [
-        "Nathali A. Neves",
-        "Náthali A. Neves"
       ]
     },
     {
@@ -457,14 +449,6 @@
       ]
     },
     {
-      "name": "Maria Petrica",
-      "works": 2,
-      "variants": [
-        "Maria Petrica",
-        "maria petrica"
-      ]
-    },
-    {
       "name": "Matthew O. Parker",
       "works": 2,
       "variants": [
@@ -489,19 +473,19 @@
       ]
     },
     {
+      "name": "Nathali A. Neves",
+      "works": 2,
+      "variants": [
+        "Nathali A. Neves",
+        "Náthali A. Neves"
+      ]
+    },
+    {
       "name": "Ryan Y. Wong",
       "works": 2,
       "variants": [
         "Ryan Wong",
         "Ryan Y. Wong"
-      ]
-    },
-    {
-      "name": "Samuel Yelnosky",
-      "works": 2,
-      "variants": [
-        "Samuel Yelnosky",
-        "samuel yelnosky"
       ]
     },
     {

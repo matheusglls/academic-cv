@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:16:20.759Z",
+  "generated_at": "2026-12-21T13:51:12.571Z",
   "outputs": [
     {
       "id": "osf:v7cus",
@@ -252,24 +252,6 @@
       "doi": "10.31222/osf.io/8y4pn_v1"
     },
     {
-      "id": "id:https://openalex.org/W7172233890",
-      "year": 2026,
-      "date": "2026-07-25",
-      "type": "Preprint",
-      "label": null,
-      "title": "Behavioral effects of ketamine in Drosophila melanogaster",
-      "authors": [
-        "Herrmann AP",
-        "Duarte T",
-        "Gallas-Lopes M",
-        "Ramalho GR",
-        "Zanette RA"
-      ],
-      "venue": "OSF Preprints",
-      "url": "https://osf.io/thzce",
-      "doi": null
-    },
-    {
       "id": "doi:10.64898/2026.05.28.728488",
       "year": 2026,
       "date": "2026-05-29",
@@ -292,24 +274,6 @@
       "venue": "bioRxiv",
       "url": "https://doi.org/10.64898/2026.05.28.728488",
       "doi": "10.64898/2026.05.28.728488"
-    },
-    {
-      "id": "id:https://openalex.org/W7162831846",
-      "year": 2026,
-      "date": "2026-05-27",
-      "type": "Preprint",
-      "label": null,
-      "title": "A systematic review and meta-analysis on the effects of acute stress in adult zebrafish (Danio rerio)",
-      "authors": [
-        "Herrmann AP",
-        "Patelli-Alves A",
-        "Müller DV",
-        "Gallas-Lopes M",
-        "Piato A"
-      ],
-      "venue": "OSF Preprints",
-      "url": "https://osf.io/bkcm5",
-      "doi": null
     },
     {
       "id": "doi:10.64898/2026.05.13.724847",
@@ -465,30 +429,6 @@
       "venue": "Neuroscience Letters",
       "url": "https://doi.org/10.1016/j.neulet.2026.138594",
       "doi": "10.1016/j.neulet.2026.138594"
-    },
-    {
-      "id": "id:https://openalex.org/W7172240329",
-      "year": 2026,
-      "date": "2026-03-09",
-      "type": "Preprint",
-      "label": null,
-      "title": "Panorama of preclinical systematic reviews conducted by researchers in Brazil",
-      "authors": [
-        "Arbo BD",
-        "Amaral OB",
-        "Marcon M",
-        "Abreu M",
-        "Müller DV",
-        "Campos PLNI",
-        "Gallas-Lopes M",
-        "Herrmann AP",
-        "Zurchimitten G",
-        "Rosa DA",
-        "Cancelliero GS"
-      ],
-      "venue": "OSF Preprints",
-      "url": "https://osf.io/e4k63",
-      "doi": null
     },
     {
       "id": "osf:fqe85",
@@ -775,55 +715,6 @@
       "venue": "OSF Registries",
       "url": "https://osf.io/wp3mc/",
       "doi": "10.17605/osf.io/wp3mc"
-    },
-    {
-      "id": "id:https://openalex.org/W7172232990",
-      "year": 2025,
-      "date": "2025-06-24",
-      "type": "Preprint",
-      "label": null,
-      "title": "Meta-science summer school - Bad Soden Salmünster 2025",
-      "authors": [
-        "Jahangir A",
-        "Aad R",
-        "Vandenbroeck K",
-        "Kahle AL",
-        "Yelnosky S",
-        "Ayub SBM",
-        "Colombo C",
-        "Santos EGC",
-        "Hussey I",
-        "Arroyo-Araujo M",
-        "Schaffernak I",
-        "Paragis MP",
-        "Aprile SF",
-        "Nachev V",
-        "Rivas N",
-        "Bandrowski A",
-        "Carabba F",
-        "Petrica M",
-        "Filippas D",
-        "Peruzzo E",
-        "Berardino F",
-        "Amorim V",
-        "Zegler-Poleska E",
-        "Kretzler B",
-        "Weissgerber TL",
-        "Falah MM",
-        "Grimshaw A",
-        "Wang Y",
-        "Heyard R",
-        "Pilonieta AVJ",
-        "Aggrey E",
-        "Koukouraki E",
-        "Elson M",
-        "Frank M",
-        "Macleod MR",
-        "Gallas-Lopes M"
-      ],
-      "venue": "OSF Preprints",
-      "url": "https://osf.io/6p9kq",
-      "doi": null
     },
     {
       "id": "osf:sxtv2",
@@ -1363,27 +1254,6 @@
       "doi": "10.17605/osf.io/gftrx"
     },
     {
-      "id": "osf:u8pkm",
-      "year": 2025,
-      "date": "2025-01-01",
-      "type": "Registration",
-      "label": "Preregistration",
-      "title": "Unpredictable chronic stress does not alter social behavior in zebrafish",
-      "authors": [
-        "Neves NA",
-        "Varisco MD",
-        "Marensi BL",
-        "Amanda PA",
-        "P. HA",
-        "Buss TS",
-        "Gallas-Lopes M",
-        "Angelo P"
-      ],
-      "venue": "OSF Registries",
-      "url": "https://doi.org/10.17605/osf.io/u8pkm",
-      "doi": "10.17605/osf.io/u8pkm"
-    },
-    {
       "id": "doi:10.21203/rs.3.rs-4849877/v1",
       "year": 2024,
       "date": "2024-10-16",
@@ -1729,26 +1599,6 @@
       "venue": "Lab Animal",
       "url": "https://doi.org/10.1038/s41684-023-01239-5",
       "doi": "10.1038/s41684-023-01239-5"
-    },
-    {
-      "id": "id:https://openalex.org/W7113325788",
-      "year": 2023,
-      "date": "2023-07-03",
-      "type": "Preprint",
-      "label": null,
-      "title": "Analysis",
-      "authors": [
-        "Herrmann AP",
-        "Rosa AR",
-        "Giongo FK",
-        "Benvenutti R",
-        "Gallas-Lopes M",
-        "Bastos LM",
-        "Sachett A"
-      ],
-      "venue": "OSF Preprints",
-      "url": "https://osf.io/k2epf",
-      "doi": null
     },
     {
       "id": "doi:10.1101/2023.06.26.546569",
