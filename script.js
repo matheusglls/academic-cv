@@ -24,10 +24,22 @@ function authorLine(list) {
   return head.join(", ");
 }
 
+// Cards: up to three names, plus Matheus if he comes later, then "et al."
+function shortAuthors(list) {
+  if (!Array.isArray(list)) list = String(list || "").split(/\s*,\s*/).filter(Boolean);
+  const fmt = (n) => (isSelf(n) ? `<b>${esc(n)}</b>` : esc(n));
+  if (list.length <= 3) return list.map(fmt).join(", ");
+  const shown = list.slice(0, 3);
+  const me = list.find(isSelf);
+  if (me && !shown.includes(me)) shown.push(me);
+  return shown.map(fmt).join(", ") + " et al.";
+}
+
 const card = (o) =>
   `<a class="latest-item" href="${esc(o.url)}" target="_blank" rel="noopener">
     <div class="meta-row">${chip(o)}<span>${esc(o.year)}</span></div>
     <h3>${esc(o.title)}</h3>
+    <p class="card-authors">${shortAuthors(o.authors || [])}</p>
     <span class="venue">${esc(o.venue)} ↗</span></a>`;
 
 const row = (o) =>
@@ -145,7 +157,7 @@ function ranking(el, rows) {
 function drawMap(countries) {
   if (!window.L) return;
   const map = L.map("world-map", { scrollWheelZoom: false, worldCopyJump: true }).setView([20, -10], 1);
-  L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", { maxZoom: 6, attribution: "© OpenStreetMap © CARTO" }).addTo(map);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 6, attribution: "© OpenStreetMap contributors" }).addTo(map);
   for (const c of countries) {
     if (!COORDS[c.code]) continue;
     L.circleMarker(COORDS[c.code], { radius: 5 + Math.sqrt(c.works) * 2, color: "#175642", weight: 1, fillColor: "#2f8065", fillOpacity: 0.7 })
@@ -153,56 +165,98 @@ function drawMap(countries) {
       .bindTooltip(`${esc(regionName(c.code))}: ${c.works} shared output${c.works > 1 ? "s" : ""}`);
   }
 }
+// Radial network: Matheus in the centre, coauthors on a ring with readable names.
 function drawNetwork(data) {
-  const svg = d3.select("#network");
-  const el = svg.node();
-  const W = el.clientWidth || 600, H = el.clientHeight || 440;
-  svg.attr("viewBox", `0 0 ${W} ${H}`);
-  const self = { id: "self", name: "Matheus Gallas-Lopes", works: Math.max(...data.coauthors.map((c) => c.works)) + 4, self: true, fx: W / 2, fy: H / 2 };
-  const nodes = [self, ...data.coauthors.map((c) => ({ ...c }))];
-  const links = [
-    ...data.coauthors.map((c) => ({ source: "self", target: c.id, works: c.works })),
-    ...data.edges.map((e) => ({ ...e })),
-  ];
-  const r = d3.scaleSqrt().domain([1, self.works]).range([5, 26]);
-  const w = d3.scaleLinear().domain([1, d3.max(links, (l) => l.works)]).range([0.5, 4]);
-  const sim = d3.forceSimulation(nodes)
-    .force("link", d3.forceLink(links).id((d) => d.id).distance((l) => (l.source.id === "self" || l.source === "self" ? 150 : 90)).strength(0.08))
-    .force("charge", d3.forceManyBody().strength(-160))
-    .force("center", d3.forceCenter(W / 2, H / 2))
-    .force("collide", d3.forceCollide((d) => (d.self ? 40 : r(d.works) + 6)))
-    .stop();
-  for (let i = 0; i < 300; i++) sim.tick();
-  const pad = 30;
-  nodes.forEach((d) => { d.x = Math.max(pad, Math.min(W - pad, d.x)); d.y = Math.max(pad, Math.min(H - pad, d.y)); });
-  const link = svg.append("g").selectAll("line").data(links).join("line").attr("class", "link")
-    .attr("stroke-width", (l) => w(l.works)).attr("stroke-opacity", 0.45)
-    .attr("x1", (l) => l.source.x).attr("y1", (l) => l.source.y).attr("x2", (l) => l.target.x).attr("y2", (l) => l.target.y);
-  const node = svg.append("g").selectAll("g").data(nodes).join("g")
-    .attr("class", (d) => "node" + (d.self ? " self" : ""))
-    .attr("transform", (d) => `translate(${d.x},${d.y})`)
-    .attr("tabindex", 0);
-  node.append("circle").attr("r", (d) => (d.self ? 30 : r(d.works)));
-  node.append("title").text((d) => (d.self ? d.name : `${d.name}: ${d.works} shared outputs`));
-  node.append("text").attr("dy", (d) => (d.self ? 4 : r(d.works) + 11)).text((d) => (d.self ? "MGL" : d.name.split(" ").at(-1)));
-  const neighbours = new Map(nodes.map((n) => [n.id, new Set([n.id])]));
-  links.forEach((l) => { neighbours.get(l.source.id).add(l.target.id); neighbours.get(l.target.id).add(l.source.id); });
-  const focus = (d) => {
-    const nb = neighbours.get(d.id);
-    node.classed("dim", (n) => !nb.has(n.id)).classed("hi", (n) => n.id === d.id && !n.self);
-    link.classed("dim", (l) => l.source.id !== d.id && l.target.id !== d.id);
+  const svgEl = $("#network");
+  const W = svgEl.clientWidth || 640;
+  const narrow = W < 560;
+  const people = data.coauthors.slice(0, narrow ? 12 : 24);
+  const H = narrow ? 380 : 520;
+  const cx = W / 2, cy = H / 2;
+  const RX = narrow ? W / 2 - 88 : W / 2 - 150, RY = H / 2 - 40;
+  const short = (n) => {
+    const p = n.split(" ");
+    if (p.length < 2) return n;
+    return narrow ? `${p[0][0]}. ${p.at(-1)}` : `${p[0]} ${p.at(-1)}`;
   };
-  const clear = () => { node.classed("dim", false).classed("hi", false); link.classed("dim", false); };
-  node.on("mouseenter focus", (e, d) => focus(d)).on("mouseleave blur", clear)
-    .on("click", (e, d) => { e.stopPropagation(); focus(d); });
-  svg.on("click", clear);
+  const maxW = people[0]?.works || 1;
+  const size = (w) => 5 + 13 * Math.sqrt(w / maxW);
+  const ids = new Set(people.map((p) => p.id));
+  const pos = new Map();
+  people.forEach((p, i) => {
+    const ang = -Math.PI / 2 + (2 * Math.PI * i) / people.length;
+    pos.set(p.id, { x: cx + RX * Math.cos(ang), y: cy + RY * Math.sin(ang), ang });
+  });
+  const ns = "http://www.w3.org/2000/svg";
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(ns, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent.appendChild(e); return e; };
+  svgEl.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  svgEl.style.height = H + "px";
+  svgEl.innerHTML = "";
+  const gLinks = el("g", {}, svgEl), gSpokes = el("g", {}, svgEl), gNodes = el("g", {}, svgEl);
+  const maxE = Math.max(1, ...data.edges.map((e) => e.works));
+  const edges = data.edges.filter((e) => ids.has(e.source) && ids.has(e.target));
+  const edgeEls = edges.map((e) => {
+    const a = pos.get(e.source), b = pos.get(e.target);
+    const qx = cx + ((a.x + b.x) / 2 - cx) * 0.25, qy = cy + ((a.y + b.y) / 2 - cy) * 0.25;
+    const path = el("path", { d: `M${a.x},${a.y} Q${qx},${qy} ${b.x},${b.y}`, class: "link", fill: "none", "stroke-width": 0.4 + 2.2 * (e.works / maxE) }, gLinks);
+    return { e, path };
+  });
+  const spokes = people.map((p) => {
+    const q = pos.get(p.id);
+    return el("line", { x1: cx, y1: cy, x2: q.x, y2: q.y, class: "spoke", "stroke-width": 0.6 + 4 * (p.works / maxW) }, gSpokes);
+  });
+  const nodes = people.map((p) => {
+    const q = pos.get(p.id);
+    const g = el("g", { class: "node", tabindex: 0, transform: `translate(${q.x},${q.y})` }, gNodes);
+    el("circle", { r: size(p.works) }, g);
+    const c = Math.cos(q.ang), sn = Math.sin(q.ang);
+    const off = size(p.works) + 6;
+    const t = Math.abs(c) < 0.2
+      ? el("text", { x: 0, y: sn < 0 ? -off - 2 : off + 10, "text-anchor": "middle" }, g)
+      : el("text", { x: c > 0 ? off : -off, y: 4, "text-anchor": c > 0 ? "start" : "end" }, g);
+    t.textContent = short(p.name);
+    el("title", {}, g).textContent = `${p.name}: ${p.works} shared outputs`;
+    return { p, g };
+  });
+  const self = el("g", { class: "node self", transform: `translate(${cx},${cy})` }, gNodes);
+  el("circle", { r: 26 }, self);
+  el("text", { y: 4, "text-anchor": "middle" }, self).textContent = "MGL";
+  const info = $("#network-info");
+  const focus = (p) => {
+    const linked = new Set([p.id]);
+    edgeEls.forEach(({ e, path }) => {
+      const on = e.source === p.id || e.target === p.id;
+      if (on) linked.add(e.source === p.id ? e.target : e.source);
+      path.classList.toggle("on", on);
+      path.classList.toggle("dim", !on);
+    });
+    nodes.forEach(({ p: q, g }) => { g.classList.toggle("dim", !linked.has(q.id)); g.classList.toggle("hi", q.id === p.id); });
+    spokes.forEach((s, i) => s.classList.toggle("dim", people[i].id !== p.id));
+    info.textContent = `${p.name}: ${p.works} shared outputs, ${linked.size - 1} of these coauthors in common`;
+  };
+  const clear = () => {
+    edgeEls.forEach(({ path }) => path.classList.remove("on", "dim"));
+    nodes.forEach(({ g }) => g.classList.remove("dim", "hi"));
+    spokes.forEach((s) => s.classList.remove("dim"));
+    info.textContent = "Hover or tap a name to see their connections.";
+  };
+  nodes.forEach(({ p, g }) => {
+    g.addEventListener("mouseenter", () => focus(p));
+    g.addEventListener("focus", () => focus(p));
+    g.addEventListener("click", (ev) => { ev.stopPropagation(); focus(p); });
+    g.addEventListener("mouseleave", clear);
+    g.addEventListener("blur", clear);
+  });
+  svgEl.addEventListener("click", clear);
+  clear();
+  $("#network-note").textContent = `The ${people.length} most frequent of ${data.total_coauthors} coauthors. Circle and line size show the number of shared outputs.`;
 }
 getJson("data/collaborations.json")
   .then((data) => {
     ranking($("#top-coauthors"), (data.coauthors || []).slice(0, 12).map((c) => ({ label: c.name, n: c.works })));
     ranking($("#country-ranking"), (data.countries || []).slice(0, 8).map((c) => ({ label: regionName(c.code), n: c.works })));
     drawMap(data.countries || []);
-    if (window.d3 && data.coauthors?.length) drawNetwork(data);
+    if (data.coauthors?.length) drawNetwork(data);
   })
   .catch(() => {});
 

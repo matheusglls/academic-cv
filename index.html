@@ -146,8 +146,9 @@
         <div class="collab-grid">
           <div class="panel">
             <h3>Coauthor network</h3>
+            <p id="network-info" class="network-info" aria-live="polite"></p>
             <svg id="network" class="network" role="img" aria-label="Network of the most frequent coauthors"></svg>
-            <p class="note">The 30 most frequent coauthors. Circle size shows shared outputs; lines join people who published together. Hover or tap a name to highlight their links.</p>
+            <p id="network-note" class="note"></p>
           </div>
           <div class="panel">
             <h3>Top coauthors</h3>
@@ -286,7 +287,6 @@
     </footer>
 
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

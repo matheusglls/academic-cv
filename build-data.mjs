@@ -185,7 +185,9 @@ export function buildPeople(outputs, aliases = {}) {
       const names = list.map((o) => o.p.full);
       // display name: longest full-name variant without initials-only form
       const display =
-        names.filter((n) => !/^[^,]+ [A-Z]{1,4}$/.test(n)).sort((a, c) => c.length - a.length)[0] || names[0];
+        names
+          .filter((n) => !/^[^,]+ [A-Z]{1,4}$/.test(n))
+          .sort((a, c) => c.length - a.length || c.includes("-") - a.includes("-"))[0] || names[0];
       people.set(id, {
         id,
         name: display.replace(/\s+/g, " "),
