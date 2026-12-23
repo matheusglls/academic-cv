@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T13:12:57.404Z",
+  "generated_at": "2026-12-23T12:54:00.447Z",
   "counts": {
     "Journal article": 21,
     "Preprint": 27,
-    "Registration": 36,
+    "Registration": 2,
     "Lab protocol": 15,
     "Data & code": 3
   },
   "h_index": 15,
-  "total_citations": 573,
-  "coauthors": 386,
+  "total_citations": 574,
+  "coauthors": 362,
   "countries": 14,
   "by_year": {
     "2019": {
