@@ -1,11 +1,13 @@
 {
-  "generated_at": "2026-12-23T12:54:00.447Z",
+  "generated_at": "2026-12-24T13:03:01.528Z",
   "merged_variants": [
     {
       "name": "Ana Paula Herrmann",
-      "works": 56,
+      "works": 63,
       "variants": [
+        "A Herrmann",
         "A.P. Herrmann",
+        "Ana Herrmann",
         "Ana P Herrmann",
         "Ana P. Herrmann",
         "Ana Paula Herrmann"
@@ -13,7 +15,7 @@
     },
     {
       "name": "Angelo Piato",
-      "works": 50,
+      "works": 51,
       "variants": [
         "A. Piato",
         "Angelo Piato",
@@ -22,7 +24,7 @@
     },
     {
       "name": "Leonardo Marensi Bastos",
-      "works": 24,
+      "works": 25,
       "variants": [
         "L.M. Bastos",
         "Leonardo Bastos",
@@ -34,7 +36,7 @@
     },
     {
       "name": "Daniela Varisco Müller",
-      "works": 11,
+      "works": 13,
       "variants": [
         "Daniela V. Muller",
         "Daniela V. Müller",
@@ -52,10 +54,19 @@
     },
     {
       "name": "Amanda Patelli-Alves",
-      "works": 7,
+      "works": 8,
       "variants": [
+        "A. Pimenta Alves",
         "Amanda Patelli Alves",
         "Amanda Patelli-Alves"
+      ]
+    },
+    {
+      "name": "Bruno Dutra Arbo",
+      "works": 8,
+      "variants": [
+        "Bruno D. Arbo",
+        "Bruno Dutra Arbo"
       ]
     },
     {
@@ -64,6 +75,14 @@
       "variants": [
         "Anna M. Siebel",
         "Anna Maria Siebel"
+      ]
+    },
+    {
+      "name": "Francisco Fuentealba-Villarroel",
+      "works": 6,
+      "variants": [
+        "F. Fuentealba-Villarroel",
+        "Francisco Fuentealba-Villarroel"
       ]
     },
     {
@@ -83,19 +102,12 @@
       ]
     },
     {
-      "name": "Bruno Dutra Arbo",
-      "works": 5,
+      "name": "Mariana Boechat de Abreu",
+      "works": 6,
       "variants": [
-        "Bruno D. Arbo",
-        "Bruno Dutra Arbo"
-      ]
-    },
-    {
-      "name": "Francisco Fuentealba-Villarroel",
-      "works": 5,
-      "variants": [
-        "F. Fuentealba-Villarroel",
-        "Francisco Fuentealba-Villarroel"
+        "Mariana Abreu",
+        "Mariana B. Abreu",
+        "Mariana Boechat de Abreu"
       ]
     },
     {
@@ -117,12 +129,20 @@
       ]
     },
     {
-      "name": "Mariana Boechat de Abreu",
+      "name": "Cristina Ruedell Reschke",
       "works": 4,
       "variants": [
-        "Mariana Abreu",
-        "Mariana B. Abreu",
-        "Mariana Boechat de Abreu"
+        "Cristina R. Reschke",
+        "Cristina Ruedell Reschke"
+      ]
+    },
+    {
+      "name": "Gabriel da Rocha Zurchimitten",
+      "works": 4,
+      "variants": [
+        "Gabriel Zurchimitten",
+        "Gabriel da R. Zurchimitten",
+        "Gabriel da Rocha Zurchimitten"
       ]
     },
     {
@@ -134,11 +154,11 @@
       ]
     },
     {
-      "name": "Cristina Ruedell Reschke",
+      "name": "Daniel Alves Rosa",
       "works": 3,
       "variants": [
-        "Cristina R. Reschke",
-        "Cristina Ruedell Reschke"
+        "Daniel A. Rosa",
+        "Daniel Alves Rosa"
       ]
     },
     {
@@ -299,14 +319,6 @@
       "variants": [
         "Evgeny Nekhoroshev",
         "Evgeny V. Nekhoroshev"
-      ]
-    },
-    {
-      "name": "Gabriel da R. Zurchimitten",
-      "works": 2,
-      "variants": [
-        "Gabriel Zurchimitten",
-        "Gabriel da R. Zurchimitten"
       ]
     },
     {
