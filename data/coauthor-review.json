@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-24T13:03:01.528Z",
+  "generated_at": "2026-12-25T12:55:15.055Z",
   "merged_variants": [
     {
       "name": "Ana Paula Herrmann",
-      "works": 63,
+      "works": 64,
       "variants": [
-        "A Herrmann",
         "A.P. Herrmann",
         "Ana Herrmann",
         "Ana P Herrmann",
@@ -15,7 +14,7 @@
     },
     {
       "name": "Angelo Piato",
-      "works": 51,
+      "works": 52,
       "variants": [
         "A. Piato",
         "Angelo Piato",
@@ -24,7 +23,7 @@
     },
     {
       "name": "Leonardo Marensi Bastos",
-      "works": 25,
+      "works": 26,
       "variants": [
         "L.M. Bastos",
         "Leonardo Bastos",
@@ -70,19 +69,19 @@
       ]
     },
     {
+      "name": "Francisco Fuentealba-Villarroel",
+      "works": 7,
+      "variants": [
+        "F. Fuentealba-Villarroel",
+        "Francisco Fuentealba-Villarroel"
+      ]
+    },
+    {
       "name": "Anna Maria Siebel",
       "works": 6,
       "variants": [
         "Anna M. Siebel",
         "Anna Maria Siebel"
-      ]
-    },
-    {
-      "name": "Francisco Fuentealba-Villarroel",
-      "works": 6,
-      "variants": [
-        "F. Fuentealba-Villarroel",
-        "Francisco Fuentealba-Villarroel"
       ]
     },
     {

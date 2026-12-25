@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-24T13:03:01.528Z",
-  "total_coauthors": 380,
+  "generated_at": "2026-12-25T12:55:15.055Z",
+  "total_coauthors": 381,
   "coauthors": [
     {
       "id": "herrmann|a",
       "name": "Ana Paula Herrmann",
-      "works": 63
+      "works": 64
     },
     {
       "id": "piato|a",
       "name": "Angelo Piato",
-      "works": 51
+      "works": 52
     },
     {
       "id": "benvenutti|r",
@@ -20,7 +20,7 @@
     {
       "id": "bastos|l",
       "name": "Leonardo Marensi Bastos",
-      "works": 25
+      "works": 26
     },
     {
       "id": "sachett|a",
@@ -68,13 +68,13 @@
       "works": 8
     },
     {
-      "id": "siebel|a",
-      "name": "Anna Maria Siebel",
-      "works": 6
-    },
-    {
       "id": "villarroel|f",
       "name": "Francisco Fuentealba-Villarroel",
+      "works": 7
+    },
+    {
+      "id": "siebel|a",
+      "name": "Anna Maria Siebel",
       "works": 6
     },
     {
@@ -157,7 +157,7 @@
     {
       "source": "herrmann|a",
       "target": "piato|a",
-      "works": 49
+      "works": 50
     },
     {
       "source": "herrmann|a",
@@ -167,7 +167,7 @@
     {
       "source": "herrmann|a",
       "target": "bastos|l",
-      "works": 23
+      "works": 24
     },
     {
       "source": "herrmann|a",
@@ -216,12 +216,12 @@
     },
     {
       "source": "herrmann|a",
-      "target": "siebel|a",
-      "works": 6
+      "target": "villarroel|f",
+      "works": 7
     },
     {
       "source": "herrmann|a",
-      "target": "villarroel|f",
+      "target": "siebel|a",
       "works": 6
     },
     {
@@ -307,7 +307,7 @@
     {
       "source": "piato|a",
       "target": "bastos|l",
-      "works": 20
+      "works": 21
     },
     {
       "source": "piato|a",
@@ -356,12 +356,12 @@
     },
     {
       "source": "piato|a",
-      "target": "siebel|a",
-      "works": 6
+      "target": "villarroel|f",
+      "works": 7
     },
     {
       "source": "piato|a",
-      "target": "villarroel|f",
+      "target": "siebel|a",
       "works": 6
     },
     {
@@ -506,13 +506,13 @@
     },
     {
       "source": "bastos|l",
-      "target": "siebel|a",
-      "works": 2
+      "target": "villarroel|f",
+      "works": 6
     },
     {
       "source": "bastos|l",
-      "target": "villarroel|f",
-      "works": 5
+      "target": "siebel|a",
+      "works": 2
     },
     {
       "source": "bastos|l",
@@ -855,6 +855,11 @@
       "works": 1
     },
     {
+      "source": "villarroel|f",
+      "target": "portela|s",
+      "works": 1
+    },
+    {
       "source": "siebel|a",
       "target": "aguiar|g",
       "works": 6
@@ -863,11 +868,6 @@
       "source": "siebel|a",
       "target": "oliveira|j",
       "works": 6
-    },
-    {
-      "source": "villarroel|f",
-      "target": "portela|s",
-      "works": 1
     },
     {
       "source": "aguiar|g",
