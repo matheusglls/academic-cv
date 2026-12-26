@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:55:15.055Z",
+  "generated_at": "2026-12-26T12:12:55.176Z",
   "outputs": [
     {
       "id": "osf:v7cus",
@@ -17,9 +17,26 @@
       "doi": "10.17605/osf.io/v7cus"
     },
     {
-      "id": "doi:10.1016/j.pnpbp.2026.112043",
+      "id": "doi:10.5281/zenodo.25099583",
       "year": 2026,
       "date": "2026-12-11",
+      "type": "Data & code",
+      "label": null,
+      "title": "BRISAcollab/AI-tools: Initial release",
+      "authors": [
+        "Silva Neto FM",
+        "Gallas-Lopes M",
+        "Herrmann AP",
+        "Amaral OB"
+      ],
+      "venue": "Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.25099583",
+      "doi": "10.5281/zenodo.25099583"
+    },
+    {
+      "id": "doi:10.1016/j.pnpbp.2026.112043",
+      "year": 2026,
+      "date": "2026-12-10",
       "type": "Journal article",
       "label": null,
       "title": "Modulation of social behavior in adult zebrafish (Danio rerio): a systematic review and meta-analysis",
@@ -39,23 +56,6 @@
       "venue": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
       "url": "https://doi.org/10.1016/j.pnpbp.2026.112043",
       "doi": "10.1016/j.pnpbp.2026.112043"
-    },
-    {
-      "id": "doi:10.5281/zenodo.25099583",
-      "year": 2026,
-      "date": "2026-12-11",
-      "type": "Data & code",
-      "label": null,
-      "title": "BRISAcollab/AI-tools: Initial release",
-      "authors": [
-        "Silva Neto FM",
-        "Gallas-Lopes M",
-        "Herrmann AP",
-        "Amaral OB"
-      ],
-      "venue": "Zenodo",
-      "url": "https://doi.org/10.5281/zenodo.25099583",
-      "doi": "10.5281/zenodo.25099583"
     },
     {
       "id": "doi:10.5281/zenodo.24297556",
