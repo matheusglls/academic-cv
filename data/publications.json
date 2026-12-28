@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:27:01.891Z",
+  "generated_at": "2026-12-28T15:13:16.487Z",
   "outputs": [
     {
       "id": "osf:v7cus",
@@ -348,7 +348,7 @@
         "Ramalho GR",
         "Gallas-Lopes M",
         "Duarte T",
-        "Herrmann A",
+        "Herrmann AP",
         "Zanette RA"
       ],
       "venue": "OSF Registries",
@@ -374,14 +374,7 @@
       "type": "Registration",
       "label": "Preregistration",
       "title": "Investigating the antiseizure properties of geraniol in adult zebrafish",
-      "authors": [
-        "Bastos LM",
-        "Gallas-Lopes M",
-        "Patelli-Alves A",
-        "Portela SM",
-        "Herrmann AP",
-        "Piato A"
-      ],
+      "authors": [],
       "venue": "OSF Registries",
       "url": "https://osf.io/a9vde/",
       "doi": "10.17605/osf.io/a9vde"
@@ -557,13 +550,13 @@
       "label": "Preregistration",
       "title": "Evaluation of the effects of geraniol in the unpredictable chronic stress protocol in adult zebrafish",
       "authors": [
-        "Mendes ARO",
-        "Patelli-Alves A",
         "Gallas-Lopes M",
-        "Fuentealba-Villarroel F",
         "Bastos LM",
-        "Herrmann AP",
-        "Piato A"
+        "Alves AP",
+        "Fuentealba-Villarroel F",
+        "Piato A",
+        "Mendes ARO",
+        "Herrmann AP"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/72na9/",
@@ -721,7 +714,14 @@
       "type": "Registration",
       "label": "Preregistration",
       "title": "Investigation of the rapid effects of ketamine in the unpredictable chronic stress protocol in adult zebrafish",
-      "authors": [],
+      "authors": [
+        "Fuentealba-Villarroel F",
+        "Gallas-Lopes M",
+        "Bastos LM",
+        "Herrmann AP",
+        "Piato A",
+        "Morais PF"
+      ],
       "venue": "OSF Registries",
       "url": "https://osf.io/xq9bu/",
       "doi": "10.17605/osf.io/xq9bu"
@@ -1263,13 +1263,7 @@
       "type": "Registration",
       "label": "Meta-research protocol",
       "title": "Replication study of “The antidepressant impact of minocycline in rodents: A systematic review and meta-analysis” by Reis et al. (2019)",
-      "authors": [
-        "Gallas-Lopes M",
-        "Müller DV",
-        "Arbo BD",
-        "Piato A",
-        "Herrmann AP"
-      ],
+      "authors": [],
       "venue": "OSF Registries",
       "url": "https://osf.io/rq9hp/",
       "doi": "10.17605/osf.io/rq9hp"
