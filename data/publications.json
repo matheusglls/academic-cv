@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:30:14.931Z",
+  "generated_at": "2026-12-31T13:45:16.976Z",
   "outputs": [
     {
       "id": "osf:v7cus",
@@ -348,7 +348,7 @@
         "Ramalho GR",
         "Gallas-Lopes M",
         "Duarte T",
-        "Herrmann AP",
+        "Herrmann A",
         "Zanette RA"
       ],
       "venue": "OSF Registries",
@@ -690,7 +690,14 @@
       "type": "Registration",
       "label": "Preregistration",
       "title": "Assessment of behavioral, neurochemical, and physiological effects of the antifungal agent carbendazim in zebrafish (Danio rerio)",
-      "authors": [],
+      "authors": [
+        "Paulo MC",
+        "Piato A",
+        "Herrmann AP",
+        "Bastos LM",
+        "Gallas-Lopes M",
+        "Fuentealba-Villarroel F"
+      ],
       "venue": "OSF Registries",
       "url": "https://osf.io/wp3mc/",
       "doi": "10.17605/osf.io/wp3mc"
@@ -714,14 +721,7 @@
       "type": "Registration",
       "label": "Preregistration",
       "title": "Investigation of the rapid effects of ketamine in the unpredictable chronic stress protocol in adult zebrafish",
-      "authors": [
-        "Fuentealba-Villarroel F",
-        "Gallas-Lopes M",
-        "Bastos LM",
-        "Herrmann AP",
-        "Piato A",
-        "Morais PF"
-      ],
+      "authors": [],
       "venue": "OSF Registries",
       "url": "https://osf.io/xq9bu/",
       "doi": "10.17605/osf.io/xq9bu"
@@ -1056,7 +1056,15 @@
       "type": "Registration",
       "label": "Preregistration",
       "title": "Neurobehavioral effects of geranyl acetate in adult zebrafish",
-      "authors": [],
+      "authors": [
+        "Bastos LM",
+        "Rosa GO",
+        "Gallas-Lopes M",
+        "Patelli-Alves A",
+        "Portela SM",
+        "Herrmann AP",
+        "Piato A"
+      ],
       "venue": "OSF Registries",
       "url": "https://osf.io/shf24/",
       "doi": "10.17605/osf.io/shf24"
@@ -1092,7 +1100,16 @@
       "type": "Registration",
       "label": "Preregistration",
       "title": "Behavioral effects of acute exposure to geraniol in adult zebrafish",
-      "authors": [],
+      "authors": [
+        "Bastos LM",
+        "Buss TS",
+        "Gallas-Lopes M",
+        "Patelli-Alves A",
+        "Portela SM",
+        "Rosa GO",
+        "Herrmann AP",
+        "Piato A"
+      ],
       "venue": "OSF Registries",
       "url": "https://osf.io/y3kn7/",
       "doi": "10.17605/osf.io/y3kn7"
@@ -1164,16 +1181,16 @@
       "label": "Meta-research protocol",
       "title": "Panorama of preclinical systematic reviews conducted by researchers in Brazil",
       "authors": [
-        "Zurchimitten G",
-        "Campos PLNI",
-        "Marcon M",
-        "Abreu M",
         "Gallas-Lopes M",
         "Arbo BD",
-        "Herrmann A",
-        "Cancelliero GS",
+        "Rosa DA",
         "Müller DV",
-        "Rosa DA"
+        "Zurchimitten GR",
+        "Cancelliero GS",
+        "Marcon M",
+        "Campos PLNI",
+        "Herrmann AP",
+        "Abreu M"
       ],
       "venue": "OSF Registries",
       "url": "https://osf.io/gftrx/",
@@ -1582,7 +1599,19 @@
       "type": "Registration",
       "label": "Systematic review protocol",
       "title": "Effects of NMDA antagonists on social behavior: a systematic review and meta-analysis of preclinical studies (search terms)",
-      "authors": [],
+      "authors": [
+        "Gallas-Lopes M",
+        "Abreu M",
+        "Andrades M",
+        "Arbo BD",
+        "Bastos LM",
+        "Caetano TC",
+        "Müller DV",
+        "Rosa DA",
+        "Santos AC",
+        "Stein DJ",
+        "Herrmann AP"
+      ],
       "venue": "OSF Registries",
       "url": "https://osf.io/5k2br/",
       "doi": "10.17605/osf.io/5k2br"

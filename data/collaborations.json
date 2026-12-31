@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-30T13:30:14.931Z",
+  "generated_at": "2026-12-31T13:45:16.976Z",
   "total_coauthors": 381,
   "coauthors": [
     {
       "id": "herrmann|a",
       "name": "Ana Paula Herrmann",
-      "works": 64
+      "works": 67
     },
     {
       "id": "piato|a",
       "name": "Angelo Piato",
-      "works": 52
+      "works": 54
+    },
+    {
+      "id": "bastos|l",
+      "name": "Leonardo Marensi Bastos",
+      "works": 29
     },
     {
       "id": "benvenutti|r",
       "name": "Radharani Benvenutti",
       "works": 28
-    },
-    {
-      "id": "bastos|l",
-      "name": "Leonardo Marensi Bastos",
-      "works": 26
     },
     {
       "id": "sachett|a",
@@ -35,12 +35,17 @@
     {
       "id": "muller|d",
       "name": "Daniela Varisco Müller",
-      "works": 13
+      "works": 14
     },
     {
       "id": "chitolina|r",
       "name": "Rafael Chitolina",
       "works": 11
+    },
+    {
+      "id": "alves|a",
+      "name": "Amanda Patelli-Alves",
+      "works": 10
     },
     {
       "id": "reis|c",
@@ -55,21 +60,26 @@
     {
       "id": "buss|t|thailana",
       "name": "Thailana Stahlhofer-Buss",
-      "works": 9
-    },
-    {
-      "id": "alves|a",
-      "name": "Amanda Patelli-Alves",
-      "works": 8
+      "works": 10
     },
     {
       "id": "arbo|b",
       "name": "Bruno Dutra Arbo",
-      "works": 8
+      "works": 9
     },
     {
       "id": "villarroel|f",
       "name": "Francisco Fuentealba-Villarroel",
+      "works": 7
+    },
+    {
+      "id": "abreu|m|mariana",
+      "name": "Mariana Boechat de Abreu",
+      "works": 7
+    },
+    {
+      "id": "portela|s",
+      "name": "Stéfani Malet Portela",
       "works": 7
     },
     {
@@ -88,18 +98,8 @@
       "works": 6
     },
     {
-      "id": "abreu|m|mariana",
-      "name": "Mariana Boechat de Abreu",
-      "works": 6
-    },
-    {
       "id": "calcagnotto|m",
       "name": "María Elisa Calcagnotto",
-      "works": 5
-    },
-    {
-      "id": "portela|s",
-      "name": "Stéfani Malet Portela",
       "works": 5
     },
     {
@@ -108,8 +108,23 @@
       "works": 4
     },
     {
+      "id": "rosa|d",
+      "name": "Daniel Alves Rosa",
+      "works": 4
+    },
+    {
+      "id": "stein|d",
+      "name": "Dirson João Stein",
+      "works": 4
+    },
+    {
       "id": "zurchimitten|g",
       "name": "Gabriel da Rocha Zurchimitten",
+      "works": 4
+    },
+    {
+      "id": "rosa|g",
+      "name": "Gabriela Otarão Rosa",
       "works": 4
     },
     {
@@ -136,37 +151,22 @@
       "id": "duarte|t",
       "name": "Tâmie Duarte",
       "works": 4
-    },
-    {
-      "id": "rosa|d",
-      "name": "Daniel Alves Rosa",
-      "works": 3
-    },
-    {
-      "id": "stein|d",
-      "name": "Dirson J. Stein",
-      "works": 3
-    },
-    {
-      "id": "giongo|f",
-      "name": "Franciele Kich Giongo",
-      "works": 3
     }
   ],
   "edges": [
     {
       "source": "herrmann|a",
       "target": "piato|a",
-      "works": 50
-    },
-    {
-      "source": "herrmann|a",
-      "target": "benvenutti|r",
-      "works": 24
+      "works": 52
     },
     {
       "source": "herrmann|a",
       "target": "bastos|l",
+      "works": 27
+    },
+    {
+      "source": "herrmann|a",
+      "target": "benvenutti|r",
       "works": 24
     },
     {
@@ -182,12 +182,17 @@
     {
       "source": "herrmann|a",
       "target": "muller|d",
-      "works": 13
+      "works": 14
     },
     {
       "source": "herrmann|a",
       "target": "chitolina|r",
       "works": 11
+    },
+    {
+      "source": "herrmann|a",
+      "target": "alves|a",
+      "works": 10
     },
     {
       "source": "herrmann|a",
@@ -202,22 +207,27 @@
     {
       "source": "herrmann|a",
       "target": "buss|t|thailana",
-      "works": 8
-    },
-    {
-      "source": "herrmann|a",
-      "target": "alves|a",
-      "works": 8
+      "works": 9
     },
     {
       "source": "herrmann|a",
       "target": "arbo|b",
-      "works": 7
+      "works": 8
     },
     {
       "source": "herrmann|a",
       "target": "villarroel|f",
       "works": 7
+    },
+    {
+      "source": "herrmann|a",
+      "target": "abreu|m|mariana",
+      "works": 7
+    },
+    {
+      "source": "herrmann|a",
+      "target": "portela|s",
+      "works": 5
     },
     {
       "source": "herrmann|a",
@@ -236,18 +246,8 @@
     },
     {
       "source": "herrmann|a",
-      "target": "abreu|m|mariana",
-      "works": 6
-    },
-    {
-      "source": "herrmann|a",
       "target": "calcagnotto|m",
       "works": 5
-    },
-    {
-      "source": "herrmann|a",
-      "target": "portela|s",
-      "works": 3
     },
     {
       "source": "herrmann|a",
@@ -256,7 +256,22 @@
     },
     {
       "source": "herrmann|a",
+      "target": "rosa|d",
+      "works": 4
+    },
+    {
+      "source": "herrmann|a",
+      "target": "stein|d",
+      "works": 2
+    },
+    {
+      "source": "herrmann|a",
       "target": "zurchimitten|g",
+      "works": 4
+    },
+    {
+      "source": "herrmann|a",
+      "target": "rosa|g",
       "works": 4
     },
     {
@@ -285,28 +300,13 @@
       "works": 2
     },
     {
-      "source": "herrmann|a",
-      "target": "rosa|d",
-      "works": 3
-    },
-    {
-      "source": "herrmann|a",
-      "target": "stein|d",
-      "works": 1
-    },
-    {
-      "source": "herrmann|a",
-      "target": "giongo|f",
-      "works": 3
+      "source": "piato|a",
+      "target": "bastos|l",
+      "works": 23
     },
     {
       "source": "piato|a",
       "target": "benvenutti|r",
-      "works": 21
-    },
-    {
-      "source": "piato|a",
-      "target": "bastos|l",
       "works": 21
     },
     {
@@ -331,6 +331,11 @@
     },
     {
       "source": "piato|a",
+      "target": "alves|a",
+      "works": 8
+    },
+    {
+      "source": "piato|a",
       "target": "reis|c",
       "works": 10
     },
@@ -342,12 +347,7 @@
     {
       "source": "piato|a",
       "target": "buss|t|thailana",
-      "works": 9
-    },
-    {
-      "source": "piato|a",
-      "target": "alves|a",
-      "works": 6
+      "works": 10
     },
     {
       "source": "piato|a",
@@ -357,6 +357,11 @@
     {
       "source": "piato|a",
       "target": "villarroel|f",
+      "works": 7
+    },
+    {
+      "source": "piato|a",
+      "target": "portela|s",
       "works": 7
     },
     {
@@ -381,13 +386,13 @@
     },
     {
       "source": "piato|a",
-      "target": "portela|s",
-      "works": 5
+      "target": "reschke|c",
+      "works": 1
     },
     {
       "source": "piato|a",
-      "target": "reschke|c",
-      "works": 1
+      "target": "rosa|g",
+      "works": 4
     },
     {
       "source": "piato|a",
@@ -400,9 +405,114 @@
       "works": 4
     },
     {
-      "source": "benvenutti|r",
-      "target": "bastos|l",
+      "source": "bastos|l",
+      "target": "benvenutti|r",
       "works": 6
+    },
+    {
+      "source": "bastos|l",
+      "target": "sachett|a",
+      "works": 4
+    },
+    {
+      "source": "bastos|l",
+      "target": "marcon|m",
+      "works": 2
+    },
+    {
+      "source": "bastos|l",
+      "target": "muller|d",
+      "works": 9
+    },
+    {
+      "source": "bastos|l",
+      "target": "chitolina|r",
+      "works": 5
+    },
+    {
+      "source": "bastos|l",
+      "target": "alves|a",
+      "works": 8
+    },
+    {
+      "source": "bastos|l",
+      "target": "reis|c",
+      "works": 5
+    },
+    {
+      "source": "bastos|l",
+      "target": "buss|t|thailana",
+      "works": 8
+    },
+    {
+      "source": "bastos|l",
+      "target": "arbo|b",
+      "works": 4
+    },
+    {
+      "source": "bastos|l",
+      "target": "villarroel|f",
+      "works": 6
+    },
+    {
+      "source": "bastos|l",
+      "target": "abreu|m|mariana",
+      "works": 4
+    },
+    {
+      "source": "bastos|l",
+      "target": "portela|s",
+      "works": 6
+    },
+    {
+      "source": "bastos|l",
+      "target": "siebel|a",
+      "works": 2
+    },
+    {
+      "source": "bastos|l",
+      "target": "aguiar|g",
+      "works": 2
+    },
+    {
+      "source": "bastos|l",
+      "target": "oliveira|j",
+      "works": 2
+    },
+    {
+      "source": "bastos|l",
+      "target": "calcagnotto|m",
+      "works": 1
+    },
+    {
+      "source": "bastos|l",
+      "target": "rosa|d",
+      "works": 2
+    },
+    {
+      "source": "bastos|l",
+      "target": "stein|d",
+      "works": 2
+    },
+    {
+      "source": "bastos|l",
+      "target": "zurchimitten|g",
+      "works": 2
+    },
+    {
+      "source": "bastos|l",
+      "target": "rosa|g",
+      "works": 3
+    },
+    {
+      "source": "bastos|l",
+      "target": "zanona|q",
+      "works": 2
+    },
+    {
+      "source": "bastos|l",
+      "target": "becker|s",
+      "works": 4
     },
     {
       "source": "benvenutti|r",
@@ -460,116 +570,6 @@
       "works": 4
     },
     {
-      "source": "benvenutti|r",
-      "target": "giongo|f",
-      "works": 2
-    },
-    {
-      "source": "bastos|l",
-      "target": "sachett|a",
-      "works": 4
-    },
-    {
-      "source": "bastos|l",
-      "target": "marcon|m",
-      "works": 2
-    },
-    {
-      "source": "bastos|l",
-      "target": "muller|d",
-      "works": 8
-    },
-    {
-      "source": "bastos|l",
-      "target": "chitolina|r",
-      "works": 5
-    },
-    {
-      "source": "bastos|l",
-      "target": "reis|c",
-      "works": 5
-    },
-    {
-      "source": "bastos|l",
-      "target": "buss|t|thailana",
-      "works": 7
-    },
-    {
-      "source": "bastos|l",
-      "target": "alves|a",
-      "works": 6
-    },
-    {
-      "source": "bastos|l",
-      "target": "arbo|b",
-      "works": 3
-    },
-    {
-      "source": "bastos|l",
-      "target": "villarroel|f",
-      "works": 6
-    },
-    {
-      "source": "bastos|l",
-      "target": "siebel|a",
-      "works": 2
-    },
-    {
-      "source": "bastos|l",
-      "target": "aguiar|g",
-      "works": 2
-    },
-    {
-      "source": "bastos|l",
-      "target": "oliveira|j",
-      "works": 2
-    },
-    {
-      "source": "bastos|l",
-      "target": "abreu|m|mariana",
-      "works": 3
-    },
-    {
-      "source": "bastos|l",
-      "target": "calcagnotto|m",
-      "works": 1
-    },
-    {
-      "source": "bastos|l",
-      "target": "portela|s",
-      "works": 4
-    },
-    {
-      "source": "bastos|l",
-      "target": "zurchimitten|g",
-      "works": 2
-    },
-    {
-      "source": "bastos|l",
-      "target": "zanona|q",
-      "works": 2
-    },
-    {
-      "source": "bastos|l",
-      "target": "becker|s",
-      "works": 4
-    },
-    {
-      "source": "bastos|l",
-      "target": "rosa|d",
-      "works": 1
-    },
-    {
-      "source": "bastos|l",
-      "target": "stein|d",
-      "works": 1
-    },
-    {
-      "source": "bastos|l",
-      "target": "giongo|f",
-      "works": 2
-    },
-    {
       "source": "sachett|a",
       "target": "marcon|m",
       "works": 6
@@ -605,11 +605,6 @@
       "works": 6
     },
     {
-      "source": "sachett|a",
-      "target": "giongo|f",
-      "works": 2
-    },
-    {
       "source": "marcon|m",
       "target": "muller|d",
       "works": 4
@@ -621,17 +616,22 @@
     },
     {
       "source": "marcon|m",
-      "target": "reis|c",
-      "works": 2
-    },
-    {
-      "source": "marcon|m",
       "target": "alves|a",
       "works": 1
     },
     {
       "source": "marcon|m",
+      "target": "reis|c",
+      "works": 2
+    },
+    {
+      "source": "marcon|m",
       "target": "arbo|b",
+      "works": 4
+    },
+    {
+      "source": "marcon|m",
+      "target": "abreu|m|mariana",
       "works": 4
     },
     {
@@ -651,18 +651,8 @@
     },
     {
       "source": "marcon|m",
-      "target": "abreu|m|mariana",
-      "works": 4
-    },
-    {
-      "source": "marcon|m",
       "target": "reschke|c",
       "works": 1
-    },
-    {
-      "source": "marcon|m",
-      "target": "zurchimitten|g",
-      "works": 4
     },
     {
       "source": "marcon|m",
@@ -670,8 +660,8 @@
       "works": 2
     },
     {
-      "source": "muller|d",
-      "target": "buss|t|thailana",
+      "source": "marcon|m",
+      "target": "zurchimitten|g",
       "works": 4
     },
     {
@@ -681,8 +671,13 @@
     },
     {
       "source": "muller|d",
+      "target": "buss|t|thailana",
+      "works": 4
+    },
+    {
+      "source": "muller|d",
       "target": "arbo|b",
-      "works": 7
+      "works": 8
     },
     {
       "source": "muller|d",
@@ -692,7 +687,17 @@
     {
       "source": "muller|d",
       "target": "abreu|m|mariana",
-      "works": 5
+      "works": 6
+    },
+    {
+      "source": "muller|d",
+      "target": "rosa|d",
+      "works": 4
+    },
+    {
+      "source": "muller|d",
+      "target": "stein|d",
+      "works": 2
     },
     {
       "source": "muller|d",
@@ -703,16 +708,6 @@
       "source": "muller|d",
       "target": "becker|s",
       "works": 2
-    },
-    {
-      "source": "muller|d",
-      "target": "rosa|d",
-      "works": 3
-    },
-    {
-      "source": "muller|d",
-      "target": "stein|d",
-      "works": 1
     },
     {
       "source": "chitolina|r",
@@ -731,13 +726,13 @@
     },
     {
       "source": "chitolina|r",
-      "target": "calcagnotto|m",
-      "works": 3
+      "target": "portela|s",
+      "works": 2
     },
     {
       "source": "chitolina|r",
-      "target": "portela|s",
-      "works": 2
+      "target": "calcagnotto|m",
+      "works": 3
     },
     {
       "source": "chitolina|r",
@@ -748,6 +743,51 @@
       "source": "chitolina|r",
       "target": "becker|s",
       "works": 2
+    },
+    {
+      "source": "alves|a",
+      "target": "buss|t|thailana",
+      "works": 3
+    },
+    {
+      "source": "alves|a",
+      "target": "arbo|b",
+      "works": 2
+    },
+    {
+      "source": "alves|a",
+      "target": "villarroel|f",
+      "works": 3
+    },
+    {
+      "source": "alves|a",
+      "target": "abreu|m|mariana",
+      "works": 2
+    },
+    {
+      "source": "alves|a",
+      "target": "portela|s",
+      "works": 2
+    },
+    {
+      "source": "alves|a",
+      "target": "rosa|d",
+      "works": 2
+    },
+    {
+      "source": "alves|a",
+      "target": "stein|d",
+      "works": 1
+    },
+    {
+      "source": "alves|a",
+      "target": "zurchimitten|g",
+      "works": 1
+    },
+    {
+      "source": "alves|a",
+      "target": "rosa|g",
+      "works": 3
     },
     {
       "source": "reis|c",
@@ -786,8 +826,8 @@
     },
     {
       "source": "buss|t|thailana",
-      "target": "alves|a",
-      "works": 2
+      "target": "portela|s",
+      "works": 4
     },
     {
       "source": "buss|t|thailana",
@@ -796,8 +836,8 @@
     },
     {
       "source": "buss|t|thailana",
-      "target": "portela|s",
-      "works": 3
+      "target": "rosa|g",
+      "works": 1
     },
     {
       "source": "buss|t|thailana",
@@ -805,39 +845,19 @@
       "works": 2
     },
     {
-      "source": "alves|a",
-      "target": "arbo|b",
-      "works": 2
-    },
-    {
-      "source": "alves|a",
-      "target": "villarroel|f",
-      "works": 3
-    },
-    {
-      "source": "alves|a",
+      "source": "arbo|b",
       "target": "abreu|m|mariana",
-      "works": 2
-    },
-    {
-      "source": "alves|a",
-      "target": "zurchimitten|g",
-      "works": 1
-    },
-    {
-      "source": "alves|a",
-      "target": "rosa|d",
-      "works": 2
-    },
-    {
-      "source": "alves|a",
-      "target": "stein|d",
-      "works": 1
+      "works": 6
     },
     {
       "source": "arbo|b",
-      "target": "abreu|m|mariana",
-      "works": 5
+      "target": "rosa|d",
+      "works": 4
+    },
+    {
+      "source": "arbo|b",
+      "target": "stein|d",
+      "works": 2
     },
     {
       "source": "arbo|b",
@@ -845,19 +865,34 @@
       "works": 4
     },
     {
-      "source": "arbo|b",
-      "target": "rosa|d",
-      "works": 3
-    },
-    {
-      "source": "arbo|b",
-      "target": "stein|d",
+      "source": "villarroel|f",
+      "target": "portela|s",
       "works": 1
     },
     {
       "source": "villarroel|f",
-      "target": "portela|s",
-      "works": 1
+      "target": "rosa|g",
+      "works": 2
+    },
+    {
+      "source": "abreu|m|mariana",
+      "target": "rosa|d",
+      "works": 4
+    },
+    {
+      "source": "abreu|m|mariana",
+      "target": "stein|d",
+      "works": 2
+    },
+    {
+      "source": "abreu|m|mariana",
+      "target": "zurchimitten|g",
+      "works": 4
+    },
+    {
+      "source": "portela|s",
+      "target": "rosa|g",
+      "works": 3
     },
     {
       "source": "siebel|a",
@@ -875,28 +910,18 @@
       "works": 6
     },
     {
-      "source": "abreu|m|mariana",
-      "target": "zurchimitten|g",
-      "works": 4
-    },
-    {
-      "source": "abreu|m|mariana",
-      "target": "rosa|d",
-      "works": 3
-    },
-    {
-      "source": "abreu|m|mariana",
-      "target": "stein|d",
-      "works": 1
-    },
-    {
       "source": "calcagnotto|m",
       "target": "zanona|q",
       "works": 2
     },
     {
-      "source": "zurchimitten|g",
-      "target": "rosa|d",
+      "source": "rosa|d",
+      "target": "stein|d",
+      "works": 2
+    },
+    {
+      "source": "rosa|d",
+      "target": "zurchimitten|g",
       "works": 2
     },
     {
@@ -918,11 +943,6 @@
       "source": "zanette|r",
       "target": "duarte|t",
       "works": 4
-    },
-    {
-      "source": "rosa|d",
-      "target": "stein|d",
-      "works": 1
     }
   ],
   "countries": [
